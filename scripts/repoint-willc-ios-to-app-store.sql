@@ -20,16 +20,20 @@
 -- apps.apple.com is already in ALLOWED_HOSTS (api/resolve.ts), so no reps-web deploy is
 -- needed.
 --
--- ROLLBACK (exact statement, run after this file has committed):
+-- ROLLBACK (exact statement, run after this file has committed). updated_at is stamped
+-- by a trigger on every update, so the rollback moves it too; the updated_at shown by the
+-- step 1 SELECT is the row's pre-change timestamp — record it when you run this.
 --   update public.links
 --      set destination = jsonb_set(destination, '{ios}',
 --            to_jsonb('https://repsapp.onelink.me/1zdF?pid=organic_social&c=willc_qr'::text))
 --    where slug = 'willc';
 --
--- PREREQUISITE THAT IS NOT SQL
--- Apple reports nothing for ct=willc until an App Store Connect campaign named exactly
--- `willc` exists (Apps -> REPS -> Analytics -> Acquisition -> Campaigns). The redirect
--- works immediately either way; the counter does not.
+-- NO APP STORE CONNECT STEP IS NEEDED
+-- pt=128464401 is our account's existing provider token (the only part Apple makes you
+-- generate in App Store Connect), and any ct= value is counted. Apple already reports
+-- ct=willc (discovery report, week of 30 Oct: 5 product-page views). Apple shows campaign
+-- numbers only once a metric reaches 5 in the chosen date range, and credits a download
+-- only within 24 hours of the tap.
 --
 -- HOW TO RUN IT SAFELY
 --   psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f scripts/repoint-willc-ios-to-app-store.sql
@@ -40,7 +44,7 @@ begin;
 
 -- 1. Before. Expect exactly ONE row, with ios = the OneLink above. If the ios value is
 --    anything else, STOP: the row has changed since this was prepared.
-select slug, destination, channel, variant, is_archived
+select slug, destination, channel, variant, is_archived, updated_at
 from public.links
 where slug = 'willc';
 

@@ -46,14 +46,11 @@
 -- by maria/enzo's own android key. The standing "add the host and deploy reps-web FIRST"
 -- trap in reps-growth/docs/truth/QR_GATEWAY.md does not apply here.
 --
--- PREREQUISITE THAT IS NOT SQL — NOT YET DONE
--- The matching App Store Connect campaigns for nicks, carolj and redheadr are NOT YET
--- CREATED. Creating them (Apps -> REPS -> Analytics -> Acquisition -> Campaigns, named
--- exactly `nicks`, `carolj`, `redheadr`) is a separate attended ASC step Cleo will batch
--- across all three at once. Until that happens, ct=<slug> will not count any downloads
--- for these links even after this insert is run and the links are live — the redirect
--- works immediately, the counter does not. These destinations are repointable later at
--- no cost if that changes.
+-- NO APP STORE CONNECT STEP IS NEEDED
+-- pt=128464401 is our existing provider token (the only part generated in App Store
+-- Connect) and any ct= value is counted; no campaign needs to be created first. Apple
+-- shows campaign numbers only once a metric reaches 5 in the chosen date range, and
+-- credits a download only within 24 hours of the tap.
 --
 -- HOW TO RUN IT SAFELY
 -- Run the whole file as one unit with psql and ON_ERROR_STOP, so a failed assertion
@@ -205,7 +202,6 @@ commit;
 --    by the host allowlist. A 302 to https://getreps.io/?ref=<name> means the row is
 --    not there at all.
 --
--- 5. Apple will not report any downloads against ct=nicks / ct=carolj / ct=redheadr
---    until Cleo's batched App Store Connect campaign-creation step (see the
---    prerequisite note above) is done. The redirect works immediately regardless.
+-- 5. No App Store Connect setup is needed for ct=nicks / ct=carolj / ct=redheadr; Apple
+--    counts any campaign token alongside our provider token (pt=128464401).
 -- ---------------------------------------------------------------------------
