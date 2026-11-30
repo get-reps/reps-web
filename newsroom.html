@@ -342,7 +342,7 @@
               <h3>Founder</h3>
               <ul class="assets">
                 <li>
-                  <button class="clip" type="button" data-src="https://vciosaulrfvddcenblmo.supabase.co/storage/v1/object/public/web-media/angel/intro-film-v2.mp4" data-dl="https://vciosaulrfvddcenblmo.supabase.co/storage/v1/object/public/web-media/angel/intro-film-v2.mp4?download=REPS-founder-story-film.mp4" data-file="REPS-founder-story-film.mp4" data-title="Founder story film">
+                  <button class="clip" id="founder-film" type="button" data-src="https://vciosaulrfvddcenblmo.supabase.co/storage/v1/object/public/web-media/angel/intro-film-v2.mp4" data-dl="https://vciosaulrfvddcenblmo.supabase.co/storage/v1/object/public/web-media/angel/intro-film-v2.mp4?download=REPS-founder-story-film.mp4" data-file="REPS-founder-story-film.mp4" data-title="Founder story film">
                     <div class="thumb vid"><img src="media/newsroom/founder-film-poster.jpg" alt="" loading="lazy" style="object-position:center 40%"><span class="play"></span></div>
                     <div class="label">Founder story film</div>
                     <div class="meta">1:09 · MP4</div>
@@ -468,6 +468,9 @@
             vid.play().catch(function () {});
           });
         });
+        // deep link: /newsroom#founder-film (or any clip's id) opens that film on arrival
+        var deep = location.hash && document.getElementById(location.hash.slice(1));
+        if (deep && deep.classList.contains('clip')) { deep.scrollIntoView({ block: 'center' }); deep.click(); }
         function shut() { dlg.close(); }
         dlg.addEventListener('close', function () { vid.pause(); vid.removeAttribute('src'); vid.load(); });
         document.getElementById('viewerClose').addEventListener('click', shut);

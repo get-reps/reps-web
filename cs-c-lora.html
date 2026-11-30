@@ -362,6 +362,8 @@ html.still .v-card{scroll-snap-align:center}
 .after{padding:48px clamp(20px,5vw,72px) 56px;display:flex;justify-content:space-between;align-items:center;gap:16px 28px;flex-wrap:wrap;font-size:13px;color:var(--ink-3);border-top:1px solid var(--line)}
 .after .wordmark{font-size:15px;color:var(--ink)}
 .after .fine{font-family:var(--sans);font-size:13px}
+.after .featured{flex-basis:100%;width:100%;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;padding-top:12px}
+.after .featured img{display:block;max-width:100%;height:auto}
 .foot-links{display:flex;gap:18px;flex-wrap:wrap}
 .after a:hover{color:var(--ink)}
 
@@ -490,6 +492,15 @@ html.still .v-card{scroll-snap-align:center}
     <a href="/support">Support</a>
   </nav>
   <span class="fine">© REPS · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></span>
+  <div class="featured" aria-label="Featured on">
+    <a href="https://neeed.directory" target="_blank" rel="noopener">
+      <img src="https://neeed.directory/badges/neeed-badge-light.svg" alt="Featured on neeed.directory" width="139" />
+    </a>
+    <a href="https://startupfa.me/s/reps?utm_source=www.getreps.io" target="_blank"><img src="https://startupfa.me/badges/featured-badge-small.webp" alt="REPS - Featured on Startup Fame" width="224" height="36" /></a>
+    <a href="https://showmebest.ai" target="_blank"><img src="https://showmebest.ai/badge/feature-badge-white.webp" alt="Featured on ShowMeBestAI" width="220" height="60"></a>
+    <a href="https://fazier.com/launches/www.getreps.io" target="_blank"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=neutral" width=120 alt="Fazier badge" /></a>
+    <a href="https://nicklaunches.com/products/reps/" target="_blank" rel="noopener"><img src="https://nicklaunches.com/badges/featured.png" alt="REPS on Nick Launches" width="244" height="56" /></a>
+  </div>
 </footer>
 
 <template id="tpl">
