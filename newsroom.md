@@ -4,7 +4,7 @@ Newsroom
 
 # Newsroom
 
-Letters and launches. The press kit, with films and screen recordings you can download, is at the bottom.
+Letters and launches. The press kit, with films and app screens you can download, is at the bottom.
 
 - Letter · 26 July 2026
 
@@ -65,7 +65,99 @@ Mike McGraw comes from a family of entrepreneurs. He spent 12 years in finance, 
 
   JPG
 
-### Play & Remember
+### App screens
+
+- ![REPS app: Home](https://www.getreps.io/media/newsroom/screens/REPS-01-home-thumb.jpg)
+
+  Home
+
+  PNG, 1290 × 2796
+
+  [Home PNG, 1290 × 2796](https://www.getreps.io/media/newsroom/screens/REPS-01-home.png)
+- ![REPS app: Discover feed](https://www.getreps.io/media/newsroom/screens/REPS-02-discover-feed-thumb.jpg)
+
+  Discover feed
+
+  PNG, 1290 × 2796
+
+  [Discover feed PNG, 1290 × 2796](https://www.getreps.io/media/newsroom/screens/REPS-02-discover-feed.png)
+- ![REPS app: Pick what to remember](https://www.getreps.io/media/newsroom/screens/REPS-03-curate-thumb.jpg)
+
+  Pick what to remember
+
+  PNG, 1290 × 2796
+
+  [Pick what to remember PNG, 1290 × 2796](https://www.getreps.io/media/newsroom/screens/REPS-03-curate.png)
+- ![REPS app: Save anything](https://www.getreps.io/media/newsroom/screens/REPS-04-save-knowledge-thumb.jpg)
+
+  Save anything
+
+  PNG, 1290 × 2796
+
+  [Save anything PNG, 1290 × 2796](https://www.getreps.io/media/newsroom/screens/REPS-04-save-knowledge.png)
+- ![REPS app: Your Library](https://www.getreps.io/media/newsroom/screens/REPS-05-library-thumb.jpg)
+
+  Your Library
+
+  PNG, 1290 × 2796
+
+  [Your Library PNG, 1290 × 2796](https://www.getreps.io/media/newsroom/screens/REPS-05-library.png)
+- ![REPS app: Your Brain](https://www.getreps.io/media/newsroom/screens/REPS-06-your-brain-thumb.jpg)
+
+  Your Brain
+
+  PNG, 1290 × 2796
+
+  [Your Brain PNG, 1290 × 2796](https://www.getreps.io/media/newsroom/screens/REPS-06-your-brain.png)
+- ![REPS app: Games](https://www.getreps.io/media/newsroom/screens/REPS-07-games-thumb.jpg)
+
+  Games
+
+  PNG, 1290 × 2796
+
+  [Games PNG, 1290 × 2796](https://www.getreps.io/media/newsroom/screens/REPS-07-games.png)
+- ![REPS app: Crossword](https://www.getreps.io/media/newsroom/screens/REPS-08-crossword-thumb.jpg)
+
+  Crossword
+
+  PNG, 1290 × 2796
+
+  [Crossword PNG, 1290 × 2796](https://www.getreps.io/media/newsroom/screens/REPS-08-crossword.png)
+- ![REPS app: Quotle](https://www.getreps.io/media/newsroom/screens/REPS-09-quotle-thumb.jpg)
+
+  Quotle
+
+  PNG, 1290 × 2796
+
+  [Quotle PNG, 1290 × 2796](https://www.getreps.io/media/newsroom/screens/REPS-09-quotle.png)
+- ![REPS app: Daily review](https://www.getreps.io/media/newsroom/screens/REPS-10-daily-review-question-thumb.jpg)
+
+  Daily review
+
+  PNG, 1290 × 2796
+
+  [Daily review PNG, 1290 × 2796](https://www.getreps.io/media/newsroom/screens/REPS-10-daily-review-question.png)
+- ![REPS app: Daily review: correct](https://www.getreps.io/media/newsroom/screens/REPS-11-daily-review-correct-thumb.jpg)
+
+  Daily review: correct
+
+  PNG, 1290 × 2796
+
+  [Daily review: correct PNG, 1290 × 2796](https://www.getreps.io/media/newsroom/screens/REPS-11-daily-review-correct.png)
+- ![REPS app: Streak](https://www.getreps.io/media/newsroom/screens/REPS-12-streak-thumb.jpg)
+
+  Streak
+
+  PNG, 1290 × 2796
+
+  [Streak PNG, 1290 × 2796](https://www.getreps.io/media/newsroom/screens/REPS-12-streak.png)
+- ![REPS app: You and your squad](https://www.getreps.io/media/newsroom/screens/REPS-13-you-and-your-squad-thumb.jpg)
+
+  You and your squad
+
+  PNG, 1290 × 2796
+
+  [You and your squad PNG, 1290 × 2796](https://www.getreps.io/media/newsroom/screens/REPS-13-you-and-your-squad.png)
 
 **Press**
 

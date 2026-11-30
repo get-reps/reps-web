@@ -3,7 +3,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Newsroom · REPS</title>
-    <meta name="description" content="Letters and launches from REPS, films and screen recordings you can download, and a press kit you can quote. REPS is your knowledge companion.">
+    <meta name="description" content="Letters and launches from REPS, films and app screens you can download, and a press kit you can quote. REPS is your knowledge companion.">
     <link rel="canonical" href="https://www.getreps.io/newsroom">
     <meta property="og:title" content="Newsroom · REPS">
     <meta property="og:description" content="Letters and launches from REPS, and a press kit you can quote.">
@@ -39,7 +39,7 @@
         "@id": "https://www.getreps.io/newsroom#page",
         "name": "Newsroom · REPS",
         "url": "https://www.getreps.io/newsroom",
-        "description": "Letters and launches from REPS, films and screen recordings you can download, and a press kit you can quote.",
+        "description": "Letters and launches from REPS, films and app screens you can download, and a press kit you can quote.",
         "inLanguage": "en",
         "isPartOf": {
           "@id": "https://www.getreps.io/#website"
@@ -208,6 +208,9 @@
         border: 1px solid var(--hairline); border-radius: 14px; padding: 12px; background: #fff;
       }
       .assets .clip:hover { transform: translateY(-2px); }
+      .assets.screens { grid-template-columns: repeat(3, 1fr); }
+      .thumb.shot { aspect-ratio: 1290 / 2796; background: transparent; }
+      .thumb.shot img { object-fit: cover; }
       .thumb.vid { position: relative; }
       .thumb.vid img { object-fit: cover; object-position: top center; }
       .thumb .play {
@@ -271,7 +274,7 @@
       <div class="wrap">
         <div class="eyebrow">Newsroom</div>
         <h1>Newsroom</h1>
-        <p class="lede">Letters and launches. The press kit, with films and screen recordings you can download, is at the bottom.</p>
+        <p class="lede">Letters and launches. The press kit, with films and app screens you can download, is at the bottom.</p>
         <ul class="stories">
           <li>
             <a class="story" href="https://mikemcgr.substack.com/p/the-anti-brain-rot-manifesto">
@@ -356,69 +359,98 @@
                   </button>
                 </li>
               </ul>
-              <h3>Save &amp; Discover</h3>
-              <ul class="assets">
+              <h3 id="app-screens">App screens</h3>
+              <ul class="assets screens">
                 <li>
-                  <button class="clip" type="button" data-src="media/newsroom/feed-scroll.mp4" data-file="REPS-bloom-feed.mp4" data-title="The Bloom Feed">
-                    <div class="thumb vid"><img src="media/newsroom/feed-scroll-poster.jpg" alt="" loading="lazy"><span class="play"></span></div>
-                    <div class="label">The Bloom Feed</div>
-                    <div class="meta">0:09 · MP4</div>
-                  </button>
+                  <a href="media/newsroom/screens/REPS-01-home.png" download="">
+                    <div class="thumb shot"><img src="media/newsroom/screens/REPS-01-home-thumb.jpg" alt="REPS app: Home" loading="lazy" width="480" height="1040"></div>
+                    <div class="label">Home</div>
+                    <div class="meta">PNG, 1290 × 2796</div>
+                  </a>
                 </li>
                 <li>
-                  <button class="clip" type="button" data-src="beats/2026-09/share-anywhere.mp4" data-file="REPS-save-from-anywhere.mp4" data-title="Save from anywhere">
-                    <div class="thumb vid"><img src="beats/2026-09/share-anywhere-poster.jpg" alt="" loading="lazy"><span class="play"></span></div>
-                    <div class="label">Save from anywhere</div>
-                    <div class="meta">0:21 · MP4</div>
-                  </button>
-                </li>
-              </ul>
-              <h3>Organize</h3>
-              <ul class="assets">
-                <li>
-                  <button class="clip" type="button" data-src="media/organise-your-knowledge-sped.mp4" data-file="REPS-your-knowledge.mp4" data-title="Your Knowledge">
-                    <div class="thumb vid"><img src="media/newsroom/your-knowledge-poster.jpg" alt="" loading="lazy"><span class="play"></span></div>
-                    <div class="label">Your Knowledge</div>
-                    <div class="meta">0:09 · MP4</div>
-                  </button>
+                  <a href="media/newsroom/screens/REPS-02-discover-feed.png" download="">
+                    <div class="thumb shot"><img src="media/newsroom/screens/REPS-02-discover-feed-thumb.jpg" alt="REPS app: Discover feed" loading="lazy" width="480" height="1040"></div>
+                    <div class="label">Discover feed</div>
+                    <div class="meta">PNG, 1290 × 2796</div>
+                  </a>
                 </li>
                 <li>
-                  <button class="clip" type="button" data-src="media/newsroom/second-brain-zoomed-out.mp4" data-file="REPS-how-it-connects.mp4" data-title="How it connects">
-                    <div class="thumb vid"><img src="media/newsroom/second-brain-zoomed-out-poster.jpg" alt="" loading="lazy"><span class="play"></span></div>
-                    <div class="label">How it connects</div>
-                    <div class="meta">0:18 · MP4</div>
-                  </button>
-                </li>
-              </ul>
-              <h3>Play &amp; Remember</h3>
-              <ul class="assets">
-                <li>
-                  <button class="clip" type="button" data-src="media/newsroom/quiz.mp4" data-file="REPS-daily-knowledge-quiz.mp4" data-title="Daily Knowledge Quiz">
-                    <div class="thumb vid"><img src="media/newsroom/quiz-poster.jpg" alt="" loading="lazy"><span class="play"></span></div>
-                    <div class="label">Daily Knowledge Quiz</div>
-                    <div class="meta">0:06 · MP4</div>
-                  </button>
+                  <a href="media/newsroom/screens/REPS-03-curate.png" download="">
+                    <div class="thumb shot"><img src="media/newsroom/screens/REPS-03-curate-thumb.jpg" alt="REPS app: Pick what to remember" loading="lazy" width="480" height="1040"></div>
+                    <div class="label">Pick what to remember</div>
+                    <div class="meta">PNG, 1290 × 2796</div>
+                  </a>
                 </li>
                 <li>
-                  <button class="clip" type="button" data-src="media/newsroom/crossword.mp4" data-file="REPS-crossword.mp4" data-title="Crossword">
-                    <div class="thumb vid"><img src="media/newsroom/crossword-poster.jpg" alt="" loading="lazy"><span class="play"></span></div>
+                  <a href="media/newsroom/screens/REPS-04-save-knowledge.png" download="">
+                    <div class="thumb shot"><img src="media/newsroom/screens/REPS-04-save-knowledge-thumb.jpg" alt="REPS app: Save anything" loading="lazy" width="480" height="1040"></div>
+                    <div class="label">Save anything</div>
+                    <div class="meta">PNG, 1290 × 2796</div>
+                  </a>
+                </li>
+                <li>
+                  <a href="media/newsroom/screens/REPS-05-library.png" download="">
+                    <div class="thumb shot"><img src="media/newsroom/screens/REPS-05-library-thumb.jpg" alt="REPS app: Your Library" loading="lazy" width="480" height="1040"></div>
+                    <div class="label">Your Library</div>
+                    <div class="meta">PNG, 1290 × 2796</div>
+                  </a>
+                </li>
+                <li>
+                  <a href="media/newsroom/screens/REPS-06-your-brain.png" download="">
+                    <div class="thumb shot"><img src="media/newsroom/screens/REPS-06-your-brain-thumb.jpg" alt="REPS app: Your Brain" loading="lazy" width="480" height="1040"></div>
+                    <div class="label">Your Brain</div>
+                    <div class="meta">PNG, 1290 × 2796</div>
+                  </a>
+                </li>
+                <li>
+                  <a href="media/newsroom/screens/REPS-07-games.png" download="">
+                    <div class="thumb shot"><img src="media/newsroom/screens/REPS-07-games-thumb.jpg" alt="REPS app: Games" loading="lazy" width="480" height="1040"></div>
+                    <div class="label">Games</div>
+                    <div class="meta">PNG, 1290 × 2796</div>
+                  </a>
+                </li>
+                <li>
+                  <a href="media/newsroom/screens/REPS-08-crossword.png" download="">
+                    <div class="thumb shot"><img src="media/newsroom/screens/REPS-08-crossword-thumb.jpg" alt="REPS app: Crossword" loading="lazy" width="480" height="1040"></div>
                     <div class="label">Crossword</div>
-                    <div class="meta">0:07 · MP4</div>
-                  </button>
+                    <div class="meta">PNG, 1290 × 2796</div>
+                  </a>
                 </li>
                 <li>
-                  <button class="clip" type="button" data-src="media/newsroom/quotle.mp4" data-file="REPS-quotle.mp4" data-title="Quotle">
-                    <div class="thumb vid"><img src="media/newsroom/quotle-poster.jpg" alt="" loading="lazy"><span class="play"></span></div>
+                  <a href="media/newsroom/screens/REPS-09-quotle.png" download="">
+                    <div class="thumb shot"><img src="media/newsroom/screens/REPS-09-quotle-thumb.jpg" alt="REPS app: Quotle" loading="lazy" width="480" height="1040"></div>
                     <div class="label">Quotle</div>
-                    <div class="meta">0:10 · MP4</div>
-                  </button>
+                    <div class="meta">PNG, 1290 × 2796</div>
+                  </a>
                 </li>
                 <li>
-                  <button class="clip" type="button" data-src="media/newsroom/echo-voice.mp4" data-file="REPS-talk-with-echo.mp4" data-title="Talk it through with Echo">
-                    <div class="thumb vid"><img src="media/newsroom/echo-voice-poster.jpg" alt="" loading="lazy"><span class="play"></span></div>
-                    <div class="label">Talk it through with Echo</div>
-                    <div class="meta">0:31 · MP4</div>
-                  </button>
+                  <a href="media/newsroom/screens/REPS-10-daily-review-question.png" download="">
+                    <div class="thumb shot"><img src="media/newsroom/screens/REPS-10-daily-review-question-thumb.jpg" alt="REPS app: Daily review" loading="lazy" width="480" height="1040"></div>
+                    <div class="label">Daily review</div>
+                    <div class="meta">PNG, 1290 × 2796</div>
+                  </a>
+                </li>
+                <li>
+                  <a href="media/newsroom/screens/REPS-11-daily-review-correct.png" download="">
+                    <div class="thumb shot"><img src="media/newsroom/screens/REPS-11-daily-review-correct-thumb.jpg" alt="REPS app: Daily review: correct" loading="lazy" width="480" height="1040"></div>
+                    <div class="label">Daily review: correct</div>
+                    <div class="meta">PNG, 1290 × 2796</div>
+                  </a>
+                </li>
+                <li>
+                  <a href="media/newsroom/screens/REPS-12-streak.png" download="">
+                    <div class="thumb shot"><img src="media/newsroom/screens/REPS-12-streak-thumb.jpg" alt="REPS app: Streak" loading="lazy" width="480" height="1040"></div>
+                    <div class="label">Streak</div>
+                    <div class="meta">PNG, 1290 × 2796</div>
+                  </a>
+                </li>
+                <li>
+                  <a href="media/newsroom/screens/REPS-13-you-and-your-squad.png" download="">
+                    <div class="thumb shot"><img src="media/newsroom/screens/REPS-13-you-and-your-squad-thumb.jpg" alt="REPS app: You and your squad" loading="lazy" width="480" height="1040"></div>
+                    <div class="label">You and your squad</div>
+                    <div class="meta">PNG, 1290 × 2796</div>
+                  </a>
                 </li>
               </ul>
               <div class="contact">
