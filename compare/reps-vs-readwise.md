@@ -64,7 +64,7 @@ Honest checkmarks in both directions. "Reader" refers to Readwise Reader, which 
 | Feels like play | Yes, games and challenges | A review, not a game |
 | Knowledge graph | Yes, the Second Brain graph | Lists and folders, not a graph |
 | Maturity | Newer | Mature, established ecosystem |
-| Price | On the App Store | ~$5.59/mo Lite, $9.99/mo Full (annual); 30-day trial |
+| Price | Free | ~$5.59/mo Lite, $9.99/mo Full (annual); 30-day trial |
 
 Readwise pricing reflects its live pricing page: Lite around $5.59 per month billed annually (review plus highlights, no Reader), Full at $9.99 per month billed annually or $12.99 monthly (adds Reader). No permanent free tier; there is a 30-day trial and a 50% academic discount by email.
 

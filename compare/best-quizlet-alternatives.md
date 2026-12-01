@@ -36,7 +36,7 @@ At a glance
 
 | App | Best at | Price | Tests recall? | Does it for you? |
 | --- | --- | --- | --- | --- |
-| REPS | Save anything and play to remember it | On the App Store | Yes, as a daily game | Yes. Save it, REPS does the rest |
+| REPS | Save anything and play to remember it | Free | Yes, as a daily game | Yes. Save it, REPS does the rest |
 | Quizlet | The huge library of ready-made study sets | Free tier (ads); Plus ~$35.99/yr | Yes, but Learn and Test are paid | No, you find or make the set |
 | Anki | Deep scheduling and control, free | Free (iOS app is a one-time purchase) | Yes | No, you make every card |
 | Notion | Organizing and filing everything | Free; paid from ~$10/member/mo | No | No, you build the system |

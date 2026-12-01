@@ -36,7 +36,7 @@ At a glance
 
 | App | Best at | Price | Tests recall? | Does it for you? |
 | --- | --- | --- | --- | --- |
-| REPS | Save anything and play to remember it | On the App Store | Yes, as a daily game | Yes. Save it, REPS does the rest |
+| REPS | Save anything and play to remember it | Free | Yes, as a daily game | Yes. Save it, REPS does the rest |
 | Readwise + Reader | All-in-one reading and recall on your highlights | ~$120/yr (Full); Lite from ~$5.59/mo | Yes, via Mastery (opt-in) | Partly. You highlight; it resurfaces |
 | Matter | Reading and listening, best audio | Free tier; premium ~$8/mo or ~$60/yr | No | No |
 | Notion | Organizing and filing everything | Free; paid from ~$10/member/mo | No | No, you build the system |

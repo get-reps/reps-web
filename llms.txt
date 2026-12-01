@@ -1,6 +1,6 @@
 # REPS
 
-> REPS is an iPhone app, your knowledge companion. It turns what you read, watch and listen to into short quizzes built from that material, plus daily word games, and brings them back over the following days and weeks so you remember it. Made by REPS AI Ltd (England and Wales). Available on the App Store; there is no Android or web app.
+> REPS is an iPhone and iPad app, your knowledge companion, with a Chrome extension for saving. It is free, with no paid plan. It turns what you read, watch and listen to into short quizzes built from that material, plus daily word games, and brings them back over the following days and weeks so you remember it. Made by REPS AI Ltd (England and Wales). Available on the App Store; there is no Android or web app.
 
 Links ending in `.md` are Markdown copies of getreps.io pages; drop the `.md` for the page itself (the homepage copy is /home.md). The facts page is the most precise summary and is updated with every app release.
 

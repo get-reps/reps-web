@@ -39,7 +39,7 @@ At a glance
 
 | App | Best at | Price | Tests recall? | Does it for you? |
 | --- | --- | --- | --- | --- |
-| REPS | Remembering, played as a game | On the App Store | Yes | Yes, it makes the cards for you |
+| REPS | Remembering, played as a game | Free | Yes | Yes, it makes the cards for you |
 | Anki | Algorithm depth, free decks | Free (iOS app one-time paid) | Yes | No, you build every card |
 | Readwise | Highlight sync plus recall | From about $5.59/mo | Yes (Mastery) | From highlights you make |
 | Matter | Reading plus audio | Free tier, Premium about $8/mo | No | No |
