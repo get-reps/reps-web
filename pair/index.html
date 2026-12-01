@@ -98,7 +98,7 @@
   <div class="card" id="root">
     <div class="emoji">&#128279;</div>
     <h1 id="title">Pair this browser</h1>
-    <p class="subtitle" id="subtitle">Scan the code in the REPS Chrome extension with your iPhone camera.</p>
+    <p class="subtitle" id="subtitle">Scan the code in the REPS Chrome extension with your iPhone or iPad camera.</p>
     <div id="code-area">
       <div class="code-block" id="code-display">--------</div>
       <div>
@@ -161,11 +161,11 @@
 
       if (isIOS) {
         // With REPS installed, iOS opens the app straight from the QR (universal
-        // link on /pair) and this page never loads. Reaching it on an iPhone almost
+        // link on /pair) and this page never loads. Reaching it on an iPhone or iPad almost
         // always means REPS is not installed, so lead with the App Store.
         title.textContent = 'Get REPS to finish pairing';
         subtitle.textContent =
-          'Pairing your browser needs the REPS iPhone app. Download it, sign up, ' +
+          'Pairing your browser needs the REPS app on iPhone or iPad. Download it, sign up, ' +
           'then scan the code on your computer again.';
         codeArea.classList.add('hidden');
         openLink.href = 'reps://pair?code=' + encodeURIComponent(code);
@@ -182,17 +182,17 @@
           }, 1500);
         }
       } else if (isAndroid) {
-        title.textContent = 'REPS is an iPhone app';
+        title.textContent = 'REPS is an iPhone and iPad app';
         subtitle.textContent =
-          'Pairing your browser needs the REPS iPhone app, so scan the code with an iPhone.';
+          'Pairing your browser needs the REPS app on iPhone or iPad, so scan the code with an iPhone or iPad.';
         codeArea.classList.add('hidden');
         storeLink.classList.add('hidden');
         note.classList.add('hidden');
       } else {
         // Desktop: the link was opened on a computer, not scanned with a phone.
         subtitle.textContent =
-          'Scan the code in the REPS Chrome extension with your iPhone camera. ' +
-          'New to REPS? Get the iPhone app first.';
+          'Scan the code in the REPS Chrome extension with your iPhone or iPad camera. ' +
+          'New to REPS? Get the iPhone or iPad app first.';
       }
 
       copyBtn.addEventListener('click', function() {

@@ -10,4 +10,4 @@ Short, honest writing on how memory actually works, how to get more out of every
 
 The first pieces are being written. In the meantime, our honest, side-by-side breakdowns of the apps people use to remember what they read live on the [compare page](https://www.getreps.io/compare).
 
-Want the writing in your inbox as it lands? [Get early access to REPS](https://www.getreps.io/) and you will be the first to see it.
+Want to try REPS? [Get the app](https://apps.apple.com/app/id6759216018) on the App Store.
