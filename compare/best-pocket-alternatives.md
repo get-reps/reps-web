@@ -38,7 +38,7 @@ At a glance
 
 | App | Best at | Price | Still alive? | Helps you remember? | Does it for you? |
 | --- | --- | --- | --- | --- | --- |
-| REPS | Remembering, played as a game | On the App Store | Yes | Yes | Yes, from your saves |
+| REPS | Remembering, played as a game | Free | Yes | Yes | Yes, from your saves |
 | Pocket | Nothing now, it is gone | Discontinued | No, deleted Nov 2025 | No | No |
 | Instapaper | Simple, classic reading | Free tier, Premium $5.99/mo | Yes | No | No |
 | Readwise Reader | All-in-one reading inbox | About $9.99/mo (annual) | Yes | Yes (review layer) | From highlights you make |

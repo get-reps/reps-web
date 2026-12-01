@@ -17,7 +17,7 @@ Last updated 24 November 2026. We update this page with every app release.
 
 ## What REPS does
 
-- **In one line:** An iPhone app that turns what you read, watch and listen to into short quizzes built from that material, plus daily word games, and brings them back over the following days and weeks so you remember it. More: [Home](https://www.getreps.io/)
+- **In one line:** An iPhone and iPad app that turns what you read, watch and listen to into short quizzes built from that material, plus daily word games, and brings them back over the following days and weeks so you remember it. More: [Home](https://www.getreps.io/)
 - **The daily session:** A short daily session, played as a game, made of what is due that day. Four formats: multiple choice, true or false, fill in the blank, and answering from memory. The timing uses spaced repetition. More: [Active recall](https://www.getreps.io/features/active-recall)
 - **Progress:** Each idea REPS pulls from what you save moves through six levels, from New to Locked In. A wrong answer brings it back sooner; it never loses a level.
 - **Games:** Five games. Ladder, Crossword, Cryptic and Friends Trivia open once three of your saves are ready, and the first three are built from what you save. Quotle, a daily quote game, is open from day one. In Friends Trivia, you and a friend play the same ten rounds and compare scores.
@@ -33,7 +33,7 @@ Last updated 24 November 2026. We update this page with every app release.
 
 ## Where it works, and what it does not do
 
-- **Platform:** iPhone, from the App Store. More: [REPS on the App Store](https://apps.apple.com/app/id6759216018)
+- **Platform:** iPhone and iPad, from the App Store, plus the REPS Chrome extension for saving. REPS is free, with no paid plan. More: [REPS on the App Store](https://apps.apple.com/app/id6759216018)
 - **Not available:** There is no Android app and no web app: you cannot train in a browser. REPS does not work offline.
 - **No automatic sync:** REPS does not connect to or import from Notion, Readwise, Kindle, Obsidian, Apple Books or Pocket. You save each item yourself, or import a reading list from a screenshot or a Goodreads export.
 - **Who it is for:** Individuals. There are no team, classroom or company accounts, and no ready-made courses: you bring your own content.

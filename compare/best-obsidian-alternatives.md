@@ -38,7 +38,7 @@ At a glance
 
 | App | Best at | Price | Local-first? | Built-in recall? | Setup effort |
 | --- | --- | --- | --- | --- | --- |
-| REPS | Remembering, played as a game | On the App Store | No (cloud) | Yes, done for you | Low |
+| REPS | Remembering, played as a game | Free | No (cloud) | Yes, done for you | Low |
 | Obsidian | Owning your notes, plugins | Free personal; Sync from about $4/mo | Yes | Plugin only, manual cards | High |
 | Notion | Easy all-purpose workspace | Free tier, paid plans available | No (cloud) | No | Low to medium |
 | Anki | Deep free drilling of facts | Free (iOS app one-time paid) | Yes | Yes, but manual cards | High |

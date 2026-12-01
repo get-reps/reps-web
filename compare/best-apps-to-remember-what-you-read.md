@@ -38,7 +38,7 @@ The only questions worth asking of a "remember what you read" app: what is it ac
 
 | App | Best at | Price | Tests recall? | Does it for you? | Platforms |
 | --- | --- | --- | --- | --- | --- |
-| REPS | Save anything, remember it as a game | On the App Store | Yes, generated for you | Yes. It makes the cards for you | iPhone |
+| REPS | Save anything, remember it as a game | Free | Yes, generated for you | Yes. It makes the cards for you | iPhone, iPad, Chrome extension |
 | Readwise + Reader | All-in-one reading and highlight sync | Around $8 to $10 a month | Yes, via the Mastery feature | Partly, from your highlights | iOS, Android, web, browser |
 | Matter | Reading plus best-in-class audio | Generous free tier; paid upgrade | No | No | iPhone, iPad, web |
 | Notion | Organizing and filing anything | Free tier; paid plans per user | No | No | Desktop, mobile, web |
@@ -68,7 +68,7 @@ Our pick, done for you
 
 Then the part we care about most: remembering does not feel like homework. What you saved comes back as quick daily games and challenges, timed to the moment you would otherwise forget, so the good ideas stick without a chore. Everything you save also links into your Second Brain, a living map of what you know that grows as you do. It works across what you read, watch, and hear, using your own content, not someone else's course. The goal is not just better memory. It is walking into the room as the person who remembers.
 
-To be fair to the rest of this list: REPS is newer and iPhone-only today, so if you need Anki's decades of algorithm tuning or Readwise's mature sync-everywhere pipeline right now, those are the mature picks. REPS is the better pick when you want less work, not more control.
+To be fair to the rest of this list: REPS is newer, runs on iPhone and iPad with a Chrome extension for saving, and has no Android or web app yet, so if you need Anki's decades of algorithm tuning or Readwise's mature sync-everywhere pipeline right now, those are the mature picks. REPS is the better pick when you want less work, not more control.
 
 Save an article, video, or book. REPS builds the recall for you.
 

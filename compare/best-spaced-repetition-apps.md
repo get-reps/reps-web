@@ -38,7 +38,7 @@ Prices verified in July 2026. Confirm current pricing on each site before you co
 
 | App | Best at | Price | Tests recall? | Does the work for you? |
 | --- | --- | --- | --- | --- |
-| REPS | Remembering what you save, played as a game | On the App Store | Yes, spaced repetition on generated questions | Yes, save anything and it makes the recall for you |
+| REPS | Remembering what you save, played as a game | Free | Yes, spaced repetition on generated questions | Yes, save anything and it makes the recall for you |
 | Anki | Algorithm depth and free, deep customization | Free on desktop and Android; one-time paid iOS app | Yes, SM-2 and FSRS scheduling | No, you build every card |
 | Readwise | Syncing and reviewing your highlights | Lite around $5.59/mo; Full around $9.99/mo annual | Yes, Mastery adds recall to highlights | Partly, from highlights you make yourself |
 | Matter | Reading and listening, best-in-class audio | Generous free tier; Premium around $8/mo | No recall engine | No, it is a read-and-listen app |
