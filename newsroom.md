@@ -23,7 +23,7 @@ A description you can quote, and media you can download. Tap a film to watch it 
 - **Name:** REPS (pronounced like the gym word)
 - **Tagline:** Your knowledge companion
 - **What it is:** A knowledge companion. What you read, watch, and listen to stays with you.
-- **Platform:** iPhone, on the App Store. Interface in English. [App Store listing](https://apps.apple.com/app/id6759216018)
+- **Platform:** iPhone and iPad, on the App Store, plus a Chrome extension for saving. REPS is free, with no paid plan. Interface in English. [App Store listing](https://apps.apple.com/app/id6759216018)
 - **Founder:** Mike McGraw. Twelve years in finance, investing more than a billion dollars across technology and private equity. He helped launch CDPQ's technology investment team, then joined Inovia Capital, where he opened the European office. Full-time on REPS since July 2026.
 - **Family:** Both of his parents are founders. His mother published a wellness magazine. His father started a graph database company. REPS is where the two meet.
 - **Company:** REPS AI Ltd, a UK company
@@ -37,7 +37,7 @@ REPS is a knowledge companion. It holds what you read, watch, and listen to, so 
 
 ## A paragraph
 
-REPS is a knowledge companion for people who consume high quality content. You save from the apps you already use. REPS draws out the ideas and holds them in one library that is yours. You can spend a few minutes a day with what you saved, ask questions of it, and see how it connects. Mike McGraw comes from a family of entrepreneurs. He spent 12 years in finance, investing more than a billion dollars across technology and private equity, and turned down a partner promotion to go full-time on it in June 2026. It is on the App Store for iPhone.
+REPS is a knowledge companion for people who consume high quality content. You save from the apps you already use. REPS draws out the ideas and holds them in one library that is yours. You can spend a few minutes a day with what you saved, ask questions of it, and see how it connects. Mike McGraw comes from a family of entrepreneurs. He spent 12 years in finance, investing more than a billion dollars across technology and private equity, and turned down a partner promotion to go full-time on it in June 2026. It is free on the App Store for iPhone and iPad, with a Chrome extension for saving.
 
 ## Founder, in brief
 
