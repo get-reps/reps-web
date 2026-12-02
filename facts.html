@@ -1,17 +1,15 @@
 <!doctype html>
-<!-- REPS facts page ("entity map" for AI search engines), 2026-11-24.
-     EVERY line here must match reps-app/docs/truth/PRODUCT_TRUTH.md §1-§4 (live today, built-but-dark excluded,
-     the not-built list stated as "not available"). Never add a price, plan, "free" or "premium" line while
-     PAYWALL_ENABLED is false (PRODUCT_TRUTH §3). Refresh on every App Store release (the release flow already
-     diffs PRODUCT_TRUTH) and bump "Last updated" + dateModified + sitemap-pages.xml lastmod together. -->
+<!-- REPS facts page (entity map for people, search engines and AI assistants), 2026-12-02.
+     Every line must match what is true of the live app. Refresh on every App Store release
+     and bump "Last updated" + dateModified + sitemap-pages.xml lastmod together. -->
 <html lang="en"><head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>REPS facts: what REPS is, who makes it, what it does</title>
-    <meta name="description" content="The plain facts about REPS: the iPhone and iPad app, the company behind it, what you can save, how the daily games work, and what it does not do.">
+    <meta name="description" content="The entity map for REPS: the iPhone and iPad app and Chrome extension, the company behind it, the price, what you can save, how it works, and what it does not do. Every fact is linked or quoted from getreps.io.">
     <link rel="canonical" href="https://www.getreps.io/facts">
     <meta property="og:title" content="REPS facts">
-    <meta property="og:description" content="The plain facts about REPS: the app, the company, what it does and what it does not do.">
+    <meta property="og:description" content="The plain facts about REPS: the app, the company, what it does and what it does not do. Every fact is linked or quoted from getreps.io.">
     <meta property="og:url" content="https://www.getreps.io/facts">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.getreps.io/og-card-v3.png?v=2">
@@ -27,9 +25,12 @@
         "@id": "https://www.getreps.io/facts#page",
         "url": "https://www.getreps.io/facts",
         "name": "REPS facts",
-        "dateModified": "2026-11-24",
+        "dateModified": "2026-12-02",
         "about": { "@id": "https://www.getreps.io/#organization" },
-        "mainEntity": { "@id": "https://www.getreps.io/#app" }
+        "mainEntity": [
+          { "@id": "https://www.getreps.io/#app" },
+          { "@id": "https://www.getreps.io/facts#faq" }
+        ]
       }
     </script>
     <script type="application/ld+json">
@@ -38,12 +39,18 @@
         "@type": "Organization",
         "@id": "https://www.getreps.io/#organization",
         "name": "REPS",
-        "legalName": "REPS AI Ltd",
+        "legalName": "REPS AI LTD",
         "url": "https://www.getreps.io/",
         "logo": "https://www.getreps.io/logo.png",
         "sameAs": ["https://apps.apple.com/app/id6759216018", "https://www.instagram.com/getreps.io/", "https://www.tiktok.com/@getreps.io", "https://www.youtube.com/@getrepsapp", "https://x.com/getreps_io"],
         "founder": { "@id": "https://www.getreps.io/#mike" },
-        "address": { "@type": "PostalAddress", "addressCountry": "GB" },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "71-75 Shelton Street, Covent Garden",
+          "addressLocality": "London",
+          "postalCode": "WC2H 9JQ",
+          "addressCountry": "GB"
+        },
         "contactPoint": { "@type": "ContactPoint", "contactType": "customer support", "email": "support@getreps.io" }
       }
     </script>
@@ -61,14 +68,100 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "MobileApplication",
+        "@type": ["SoftwareApplication", "MobileApplication"],
         "@id": "https://www.getreps.io/#app",
         "name": "REPS",
         "operatingSystem": "iOS, iPadOS",
         "applicationCategory": "EducationalApplication",
-        "url": "https://apps.apple.com/app/id6759216018",
+        "url": "https://www.getreps.io/",
+        "downloadUrl": "https://apps.apple.com/app/id6759216018",
+        "installUrl": "https://apps.apple.com/app/id6759216018",
         "publisher": { "@id": "https://www.getreps.io/#organization" },
-        "description": "An iPhone and iPad app that turns what you read, watch and listen to into short quizzes built from that material, plus daily word games, and brings them back over the following days and weeks so you remember it."
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" },
+        "description": "An iPhone and iPad app that turns what you read, watch and listen to into short quizzes built from that material, plus daily word games, and brings them back over the following days and weeks so you remember it. It is free, with no paid plan. A Chrome extension is available for saving.",
+        "featureList": [
+          "AI summaries and a written summary of each save",
+          "Daily games built with spaced repetition",
+          "Your Brain topic map",
+          "Your own notes, folders and highlights",
+          "Echo, which can search the open web and shows which saves it used",
+          "API and MCP access to your library"
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "@id": "https://www.getreps.io/#chrome-extension",
+        "name": "REPS Chrome extension",
+        "applicationCategory": "BrowserApplication",
+        "operatingSystem": "Chrome",
+        "url": "https://www.getreps.io/chrome",
+        "installUrl": "https://chromewebstore.google.com/detail/reps-%E2%80%94-save-play-remember/pkklccghmhejmjilhlpokbkdoejhjnbg",
+        "publisher": { "@id": "https://www.getreps.io/#organization" },
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" },
+        "description": "A Chrome extension for saving articles, videos and pages to REPS. You play your sessions in the iPhone and iPad app."
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": "https://www.getreps.io/facts#faq",
+        "url": "https://www.getreps.io/facts",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is REPS?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "REPS is an iPhone and iPad app, your knowledge companion, with a Chrome extension for saving. It turns what you read, watch and listen to into short quizzes built from that material, plus daily word games, and brings them back over the following days and weeks so you remember it. It is made by REPS AI LTD, a company registered in England and Wales (company number 17271160) with its registered office at 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, trading as REPS."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What platforms does REPS work on?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "REPS is an iPhone and iPad app from the App Store, with a Chrome extension for saving pages from a computer. There is no Android app or web app, and it does not work offline. You play your sessions on your iPhone or iPad."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is REPS free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. REPS is free, with no paid plan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What can you save in REPS?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Web articles and links, YouTube videos, Instagram and TikTok links, podcast episode links (Spotify, Apple Podcasts or a feed), PDFs, Word, Pages, Markdown and text documents, photos and screenshots, a photo of a book page, a reading list (a screenshot, a pasted list or a Goodreads export), and your own notes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does REPS not do?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is no Android app and no web app, and REPS does not work offline. It does not import your library from Notion, Readwise, Kindle, Obsidian, Apple Books or Pocket, and you cannot export your library yet. You cannot choose the AI model, and you cannot capture a moment during podcast playback. There are no team, classroom or company accounts, and no ready-made courses."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who makes REPS?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "REPS is made by REPS AI LTD, a company registered in England and Wales (company number 17271160) with its registered office at 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, trading as REPS. The founder is Mike McGraw, full-time on REPS since July 2026. For help, email support@getreps.io."
+            }
+          }
+        ]
       }
     </script>
 
@@ -109,6 +202,10 @@
       dd { font-size: 16px; }
       dd .src { display: block; margin-top: 4px; font-size: 13px; color: var(--muted); }
       dd .src a { color: var(--coral-ink); }
+      dd .quote { display: block; margin-top: 8px; padding: 0 0 0 12px; border-left: 2px solid var(--hairline); font-size: 15px; font-style: italic; }
+      .pages { margin-top: 14px; padding: 0; list-style: none; }
+      .pages li { padding: 10px 0; border-bottom: 1px solid var(--hairline); }
+      .pages a { color: var(--coral-ink); }
       @media (min-width: 680px) { .fact { grid-template-columns: 200px 1fr; gap: 24px; } }
       footer { border-top: 1px solid var(--hairline); padding: 32px 24px 44px; text-align: center; font-size: 14px; color: var(--muted); }
       footer .motto { display: block; font-weight: 600; color: var(--ink); font-size: 16px; margin-bottom: 10px; }
@@ -127,55 +224,152 @@
     <main>
       <div class="eyebrow">REPS facts</div>
       <h1>What REPS is, who makes it, and what it does.</h1>
-      <p class="lede">The plain version, one fact at a time. Where another page covers a fact in more depth, it is linked.</p>
-      <p class="updated">Last updated 24 November 2026. We update this page with every app release.</p>
+      <p class="lede">The plain version, one fact at a time. This is the entity map for REPS: every core fact is stated once, and linked or quoted from a page on getreps.io.</p>
+      <p class="updated">Last updated 2 December 2026. We update this page with every app release.</p>
 
       <section aria-labelledby="company">
         <h2 id="company">The company</h2>
         <dl>
-          <div class="fact"><dt>Name</dt><dd>REPS, at getreps.io.</dd></div>
-          <div class="fact"><dt>Company</dt><dd>REPS AI Ltd, registered in England and Wales (company number 17271160).<span class="src">More: <a href="/terms">Terms of service</a></span></dd></div>
-          <div class="fact"><dt>Founder</dt><dd>Mike McGraw, full-time on REPS since July 2026.<span class="src">More: <a href="/about">About REPS</a></span></dd></div>
-          <div class="fact"><dt>Contact</dt><dd>support@getreps.io for help, privacy@getreps.io for privacy requests.<span class="src">More: <a href="/support">Support</a></span></dd></div>
+          <div class="fact" id="name"><dt>Name</dt><dd>REPS, at getreps.io. The motto is &ldquo;Your knowledge companion.&rdquo; <span class="src">More: <a href="/">Home</a></span></dd></div>
+          <div class="fact" id="legal"><dt>Company</dt><dd>The Platform is operated by REPS AI LTD, a company registered in England and Wales (company number 17271160) with its registered office at 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, trading as REPS ("REPS," "we," "us," or "our").
+            <span class="quote">&ldquo;The Platform is operated by REPS AI LTD, a company registered in England and Wales (company number 17271160) with its registered office at 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, trading as REPS ("REPS," "we," "us," or "our").&rdquo;</span>
+            <span class="src">Quoted from <a href="/terms">Terms of service</a></span>
+          </dd></div>
+          <div class="fact" id="contact"><dt>Contact</dt><dd>support@getreps.io for help, privacy@getreps.io for privacy requests.<span class="src">More: <a href="/support">Support</a></span></dd></div>
+          <div class="fact" id="planet"><dt>Trees</dt><dd>The AI that powers REPS uses a little energy, so every month REPS plants real, countable trees for it, far more than it uses, with JUST ONE Tree.<span class="src">More: <a href="/planet">Planet</a> · <a href="/about">About REPS</a></span></dd></div>
+        </dl>
+      </section>
+
+      <section aria-labelledby="people">
+        <h2 id="people">The people</h2>
+        <dl>
+          <div class="fact" id="founder"><dt>Founder</dt><dd>Mike McGraw, founder of REPS, full-time on REPS since July 2026. He left his finance job on 30 June 2026 to do this full-time.
+            
+            <span class="quote">&ldquo;I left my finance job on the 30th of June 2026 to do this full-time.&rdquo;</span>
+            <span class="src">Quoted from <a href="/about">About REPS</a></span>
+          </dd></div>
         </dl>
       </section>
 
       <section aria-labelledby="product">
-        <h2 id="product">What REPS does</h2>
+        <h2 id="product">What REPS is</h2>
         <dl>
-          <div class="fact"><dt>In one line</dt><dd>An iPhone and iPad app that turns what you read, watch and listen to into short quizzes built from that material, plus daily word games, and brings them back over the following days and weeks so you remember it.<span class="src">More: <a href="/">Home</a></span></dd></div>
-          <div class="fact"><dt>The daily session</dt><dd>A short daily session, played as a game, made of what is due that day. Four formats: multiple choice, true or false, fill in the blank, and answering from memory. The timing uses spaced repetition.<span class="src">More: <a href="/features/active-recall">Active recall</a></span></dd></div>
-          <div class="fact"><dt>Progress</dt><dd>Each idea REPS pulls from what you save moves through six levels, from New to Locked In. A wrong answer brings it back sooner; it never loses a level.</dd></div>
-          <div class="fact"><dt>Games</dt><dd>Five games. Ladder, Crossword, Cryptic and Friends Trivia open once three of your saves are ready, and the first three are built from what you save. Quotle, a daily quote game, is open from day one. In Friends Trivia, you and a friend play the same ten rounds and compare scores.</dd></div>
-          <div class="fact"><dt>Your Brain</dt><dd>An interactive map of everything you have saved, coloured by topic, that you can explore.<span class="src">More: <a href="/features/second-brain">Your Brain</a></span></dd></div>
-          <div class="fact"><dt>Ask Echo</dt><dd>A chat with Echo, the REPS guide, about what you have saved. Echo can also recommend and add sets other people have published.</dd></div>
-          <div class="fact"><dt>Friends</dt><dd>Add friends, see their recent activity, play Friends Trivia together and compare progress on a leaderboard.</dd></div>
-          <div class="fact"><dt>Voice sessions</dt><dd>Spoken sessions in English, French, German, Spanish, Italian and Portuguese. The app's screens are in English.</dd></div>
+          <div class="fact" id="one-line"><dt>In one line</dt><dd>An iPhone and iPad app that turns what you read, watch and listen to into short quizzes built from that material, plus daily word games, and brings them back over the following days and weeks so you remember it. A Chrome extension is available for saving. REPS is free, with no paid plan.<span class="src">More: <a href="/">Home</a> · <a href="/llms.txt">llms.txt</a></span></dd></div>
+        </dl>
+      </section>
+
+      <section aria-labelledby="platforms">
+        <h2 id="platforms">Platforms and price</h2>
+        <dl>
+          <div class="fact" id="platform"><dt>Platforms</dt><dd>iPhone and iPad, from the App Store, plus the REPS Chrome extension for saving. There is no Android app and no web app: you cannot train in a browser. REPS does not work offline. You play your sessions on your iPhone or iPad.
+            
+            <span class="quote">&ldquo;iPhone and iPad app and Chrome extension (for saving); no Android, no web app, no offline use&rdquo;</span>
+            <span class="src">Quoted from <a href="/compare/reps-vs-recall">REPS vs Recall</a></span>
+            <span class="src">More: <a href="https://apps.apple.com/app/id6759216018">REPS on the App Store</a> · <a href="/chrome">Chrome extension</a></span>
+          </dd></div>
+          <div class="fact" id="price"><dt>Price</dt><dd>REPS is free, with no paid plan.
+            
+            <span class="quote">&ldquo;It is free, with no paid plan.&rdquo;</span>
+            <span class="src">Quoted from <a href="/llms.txt">llms.txt</a></span>
+            <span class="src">More: <a href="https://apps.apple.com/app/id6759216018">REPS on the App Store</a></span>
+          </dd></div>
+          <div class="fact" id="chrome"><dt>Chrome extension</dt><dd>The REPS Chrome extension is live. You can save a page, a passage or a tab to REPS, then play your sessions in the iPhone or iPad app.
+            
+            <span class="quote">&ldquo;The REPS Chrome extension is live.&rdquo;</span>
+            <span class="src">Quoted from <a href="/chrome">the Chrome extension page</a></span>
+            <span class="src">More: <a href="https://chromewebstore.google.com/detail/reps-%E2%80%94-save-play-remember/pkklccghmhejmjilhlpokbkdoejhjnbg">Chrome Web Store</a></span>
+          </dd></div>
+        </dl>
+      </section>
+
+      <section aria-labelledby="features">
+        <h2 id="features">What it does</h2>
+        <dl>
+          <div class="fact" id="daily-session"><dt>The daily session</dt><dd>A short daily session, played as a game, made of what is due that day. Four formats: multiple choice, true or false, fill in the blank, and answering from memory. The timing uses spaced repetition.
+            
+            <span class="quote">&ldquo;REPS is the active recall app that builds the recall cards for you from anything you save, then serves them back as a short daily game.&rdquo;</span>
+            <span class="src">Quoted from <a href="/features/active-recall">Active recall</a></span>
+          </dd></div>
+          <div class="fact" id="progress"><dt>Progress</dt><dd>Each idea REPS pulls from what you save moves through six levels, from New to Locked In. A wrong answer brings it back sooner; it never loses a level.<span class="src">More: <a href="/compare/reps-vs-recall">REPS vs Recall</a></span></dd></div>
+          <div class="fact" id="games"><dt>Games</dt><dd>Five games. Ladder, Crossword, Cryptic and Friends Trivia open once three of your saves are ready, and the first three are built from what you save. Quotle, a daily quote game, is open from day one. In Friends Trivia, you and a friend play the same ten rounds and compare scores.<span class="src">More: <a href="/compare/reps-vs-recall">REPS vs Recall</a></span></dd></div>
+          <div class="fact" id="summaries"><dt>AI summaries</dt><dd>REPS has AI summaries: it extracts the core ideas from what you save, and you get a written summary of each save that you can read back.
+            
+            <span class="quote">&ldquo;In REPS, you save the thing and get a written summary you can read back. REPS pulls out the ideas worth keeping.&rdquo;</span>
+            <span class="src">Quoted from <a href="/compare/reps-vs-recall">REPS vs Recall</a></span>
+          </dd></div>
+          <div class="fact" id="your-brain"><dt>Your Brain</dt><dd>An interactive map of everything you have saved, coloured by topic, that you can explore.<span class="src">More: <a href="/features/second-brain">Your Brain</a></span></dd></div>
+          <div class="fact" id="notes-folders-highlights"><dt>Notes, folders and highlights</dt><dd>You can write your own notes. REPS has folders, and highlights you can organize and review.
+            
+            <span class="quote">&ldquo;REPS lets you write your own notes, has folders and highlights you can organize and review, and has Your Brain, a map of your saved ideas coloured by topic.&rdquo;</span>
+            <span class="src">Quoted from <a href="/compare/reps-vs-recall">REPS vs Recall</a></span>
+          </dd></div>
+          <div class="fact" id="echo"><dt>Ask Echo</dt><dd>A chat with Echo, the REPS guide, about what you have saved. Echo can search the open web and shows which of your saves an answer used. Echo can also recommend and add sets other people have published.
+            
+            <span class="quote">&ldquo;Echo can search the open web and shows which of your saves it used&rdquo;</span>
+            <span class="src">Quoted from <a href="/compare/reps-vs-recall">REPS vs Recall</a></span>
+          </dd></div>
+          <div class="fact" id="mcp"><dt>API and MCP access</dt><dd>REPS has API and MCP access to your library.
+            
+            <span class="quote">&ldquo;API and MCP access: Yes, to your library&rdquo;</span>
+            <span class="src">Quoted from <a href="/compare/reps-vs-recall">REPS vs Recall</a></span>
+          </dd></div>
+          <div class="fact" id="friends"><dt>Friends</dt><dd>Add friends, see their recent activity, play Friends Trivia together and compare progress on a leaderboard.<span class="src">More: <a href="/compare/reps-vs-recall">REPS vs Recall</a></span></dd></div>
+          <div class="fact" id="voice"><dt>Voice sessions</dt><dd>Spoken sessions in English, French, German, Spanish, Italian and Portuguese. The app's screens are in English.<span class="src">More: <a href="/compare/reps-vs-recall">REPS vs Recall</a></span></dd></div>
         </dl>
       </section>
 
       <section aria-labelledby="save">
         <h2 id="save">What you can save</h2>
         <dl>
-          <div class="fact"><dt>Sources</dt><dd>Web articles and links, YouTube videos, Instagram and TikTok links, podcast episode links (Spotify, Apple Podcasts or a feed), PDFs, Word, Pages, Markdown and text documents, photos and screenshots, a photo of a book page, a reading list (a screenshot, a pasted list or a Goodreads export), and your own notes.</dd></div>
-          <div class="fact"><dt>Ways to save</dt><dd>In the app, from the iPhone share sheet (a link, text or a single image), with the REPS Chrome extension, or by texting a link or note to Echo over iMessage or emailing it, once connected in the app's settings.</dd></div>
+          <div class="fact" id="sources"><dt>Sources</dt><dd>Web articles and links, YouTube videos, Instagram and TikTok links, podcast episode links (Spotify, Apple Podcasts or a feed), PDFs, Word, Pages, Markdown and text documents, photos and screenshots, a photo of a book page, a reading list (a screenshot, a pasted list or a Goodreads export), and your own notes.<span class="src">More: <a href="/features/read-it-later">Read it later</a> · <a href="/compare/best-apps-to-remember-what-you-watch">Remember what you watch</a></span></dd></div>
+          <div class="fact" id="ways-to-save"><dt>Ways to save</dt><dd>In the app, from the iPhone share sheet (a link, text or a single image), with the REPS Chrome extension, or by texting a link or note to Echo over iMessage or emailing it, once connected in the app's settings.<span class="src">More: <a href="/chrome">Chrome extension</a></span></dd></div>
         </dl>
       </section>
 
       <section aria-labelledby="where">
-        <h2 id="where">Where it works, and what it does not do</h2>
+        <h2 id="where">What it does not do</h2>
         <dl>
-          <div class="fact"><dt>Platform</dt><dd>iPhone and iPad, from the App Store, plus the REPS Chrome extension for saving. REPS is free, with no paid plan.<span class="src">More: <a href="https://apps.apple.com/app/id6759216018">REPS on the App Store</a></span></dd></div>
-          <div class="fact"><dt>Not available</dt><dd>There is no Android app and no web app: you cannot train in a browser. REPS does not work offline.</dd></div>
-          <div class="fact"><dt>No automatic sync</dt><dd>REPS does not connect to or import from Notion, Readwise, Kindle, Obsidian, Apple Books or Pocket. You save each item yourself, or import a reading list from a screenshot or a Goodreads export.</dd></div>
-          <div class="fact"><dt>Who it is for</dt><dd>Individuals. There are no team, classroom or company accounts, and no ready-made courses: you bring your own content.</dd></div>
+          <div class="fact" id="not-platforms"><dt>Not on other platforms</dt><dd>There is no Android app and no web app: you cannot train in a browser. REPS does not work offline.<span class="src">More: <a href="/compare/reps-vs-recall">REPS vs Recall</a></span></dd></div>
+          <div class="fact" id="no-sync"><dt>No automatic sync</dt><dd>REPS does not connect to or import from Notion, Readwise, Kindle, Obsidian, Apple Books or Pocket. You save each item yourself, or import a reading list from a screenshot or a Goodreads export.<span class="src">More: <a href="/compare/reps-vs-recall">REPS vs Recall</a></span></dd></div>
+          <div class="fact" id="no-export"><dt>No export yet</dt><dd>You cannot export your library yet.</dd></div>
+          <div class="fact" id="no-model-choice"><dt>No choice of AI model</dt><dd>You cannot choose the AI model.</dd></div>
+          <div class="fact" id="no-podcast-moments"><dt>No podcast-moment capture</dt><dd>You cannot capture a moment during podcast playback. You save a podcast episode link (Spotify, Apple Podcasts or a feed), and REPS turns the ideas you pick into questions.<span class="src">More: <a href="/compare/best-apps-to-remember-what-you-watch">Remember what you watch</a></span></dd></div>
+          <div class="fact" id="who"><dt>Who it is for</dt><dd>Individuals. There are no team, classroom or company accounts, and no ready-made courses: you bring your own content.</dd></div>
         </dl>
+      </section>
+
+      <section aria-labelledby="comparisons">
+        <h2 id="comparisons">Comparisons</h2>
+        <dl>
+          <div class="fact" id="compare-hub"><dt>Honest comparisons</dt><dd>We publish side-by-side guides for people who want to remember what they read, watch or hear. Where a rival genuinely beats us, we say so.
+            
+            <span class="quote">&ldquo;Where a rival genuinely beats us, we say so: Readwise has the deepest highlight sync in the category, Anki has the best free algorithm and community decks, Matter has the most generous free tier and the best audio.&rdquo;</span>
+            <span class="src">Quoted from <a href="/compare">the compare hub</a></span>
+          </dd></div>
+          <div class="fact" id="where-reps-fits"><dt>Where REPS fits</dt><dd>REPS is the pick if you want to save anything you read, watch or listen to, and have remembering it become a quick daily game, without building cards or maintaining a library by hand.<span class="src">More: <a href="/compare">Compare</a> · <a href="/compare/best-apps-to-remember-what-you-read">Best apps to remember what you read</a> · <a href="/compare/reps-vs-recall">REPS vs Recall</a> · <a href="/compare/reps-vs-readwise">REPS vs Readwise</a></span></dd></div>
+        </dl>
+      </section>
+
+      <section aria-labelledby="pages">
+        <h2 id="pages">Key pages</h2>
+        <ul class="pages">
+          <li><a href="/">Home</a> &mdash; what REPS does, in the words on the homepage</li>
+          <li><a href="/about">About REPS</a> &mdash; why REPS exists and who built it</li>
+          <li><a href="/facts">REPS facts</a> &mdash; this page, the entity map</li>
+          <li><a href="https://apps.apple.com/app/id6759216018">REPS on the App Store</a> &mdash; download, ratings and reviews</li>
+          <li><a href="/chrome">Chrome extension</a> &mdash; saving from a computer</li>
+          <li><a href="/features/active-recall">Active recall</a>, <a href="/features/second-brain">Your Brain</a> and <a href="/features/read-it-later">Read it later</a></li>
+          <li><a href="/compare">Compare</a> &mdash; honest side-by-side guides</li>
+          <li><a href="/llms.txt">llms.txt</a> &mdash; a plain summary for AI assistants, pointing here for the precise facts</li>
+          <li><a href="/support">Support</a>, <a href="/privacy">Privacy policy</a>, <a href="/terms">Terms of service</a> and <a href="/fair-use">Fair use policy</a></li>
+          <li><a href="/newsroom">Newsroom</a> and <a href="/planet">Planet</a></li>
+        </ul>
       </section>
 
       <section aria-labelledby="reviews">
         <h2 id="reviews">What people say on the App Store</h2>
         <dl>
-          <div class="fact"><dt>Rating</dt><dd>4.8 out of 5 on the US App Store and 4.95 out of 5 on the UK App Store, as of 24 November 2026.<span class="src">More: <a href="https://apps.apple.com/app/id6759216018">REPS on the App Store</a></span></dd></div>
+          <div class="fact"><dt>Rating</dt><dd>4.8 out of 5 (86 ratings) on the US App Store and 5.0 out of 5 (20 ratings) on the UK App Store, as of 2 December 2026.<span class="src">More: <a href="https://apps.apple.com/app/id6759216018">REPS on the App Store</a></span></dd></div>
           <div class="fact"><dt>24601_London, UK, July 2026</dt><dd>&ldquo;It&rsquo;s replaced scrolling Instagram on my phone, and it&rsquo;s helping me re-engage with books I read years ago&hellip;&rdquo;</dd></div>
           <div class="fact"><dt>jsdldn, UK, July 2026</dt><dd>&ldquo;Really enjoying using this app as a better way to spend 5/10 minutes at bus stop etc. vs brain rotting on Insta/X.&rdquo;</dd></div>
           <div class="fact"><dt>Mooselake4, UK, July 2026</dt><dd>&ldquo;As a non techy over 60 year old, this app is simple and intuitive to navigate.&rdquo;</dd></div>
@@ -195,7 +389,7 @@
 
     <footer>
       <span class="motto">Your knowledge companion.</span>
-      <div class="row"><a href="/">Home</a> · <a href="/about">About</a> · <a href="/newsroom">Newsroom</a> · <a href="/support">Support</a></div>
+      <div class="row"><a href="/">Home</a> · <a href="/about">About</a> · <a href="/facts">Facts</a> · <a href="/compare">Compare</a> · <a href="/newsroom">Newsroom</a> · <a href="/support">Support</a></div>
       <div class="row">REPS · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></div>
     </footer>
 </body></html>
