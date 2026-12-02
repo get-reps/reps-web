@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Unsubscribe — REPS</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#FFFAF7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/pages.css">
+<style>
+  #go{background:none;border:0;border-bottom:1px solid rgba(194,69,64,.4);padding:0;font:inherit;font-size:18px;font-weight:600;cursor:pointer}
+  #go:disabled{opacity:.5;cursor:default}
+</style>
+</head>
+<body>
+<!--
+  Target of the "Unsubscribe" link in every REPS email footer (2026-12-01).
+  The link carries ?t=<token>; the button POSTs it to the email-unsubscribe edge function.
+  Loading this page never unsubscribes anyone: mail scanners open links on their own.
+  Gmail/Apple one-click unsubscribe POSTs straight to the function (List-Unsubscribe).
+  Trail: reps-backend/work/email-unsubscribe-dead-link-261201/FINDINGS.md.
+-->
+<header class="top">
+  <a class="brand" href="/" aria-label="REPS home"><img src="/product/assets/app-icon-512.png" alt="" width="30" height="30"><span class="wordmark">REPS</span></a>
+</header>
+<main class="ask">
+  <section id="confirm">
+    <h1>Unsubscribe from REPS emails?</h1>
+    <p class="lede">You'll stop getting reminders and updates from us by email.</p>
+    <button id="go" class="email-cta" type="button">Unsubscribe me</button>
+  </section>
+  <section id="done" hidden>
+    <h1>You're unsubscribed.</h1>
+    <p class="lede">No more reminders or updates from REPS. You'll still get sign-in emails when you ask for one. Changed your mind? Turn emails back on in the app, under Settings.</p>
+  </section>
+  <section id="failed" hidden>
+    <h1>That link didn't work.</h1>
+    <p class="lede">Email <a href="mailto:support@getreps.io?subject=Unsubscribe">support@getreps.io</a> and we'll take you off the list today.</p>
+  </section>
+</main>
+<script>
+(function () {
+  var ENDPOINT = "https://vciosaulrfvddcenblmo.supabase.co/functions/v1/email-unsubscribe";
+  var token = new URLSearchParams(location.search).get("t");
+  var go = document.getElementById("go");
+  function show(id) {
+    ["confirm", "done", "failed"].forEach(function (s) { document.getElementById(s).hidden = s !== id; });
+  }
+  if (!token) { show("failed"); return; }
+  go.addEventListener("click", function () {
+    go.disabled = true;
+    fetch(ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ t: token })
+    })
+      .then(function (r) { show(r.ok ? "done" : "failed"); })
+      .catch(function () { show("failed"); });
+  });
+})();
+</script>
+</body>
+</html>

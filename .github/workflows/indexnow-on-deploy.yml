@@ -9,6 +9,8 @@ on:
       - "blog/**"
       - "*.html"
       - "sitemap.xml"
+      # Markdown twins (scripts/build-markdown.mjs) are not canonical pages; a twin-only push must not run this
+      - "!**/*.md"
 
 jobs:
   ping-indexnow:
@@ -33,13 +35,16 @@ jobs:
           if [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
             BEFORE="$(git rev-parse "$AFTER^")"
           fi
+          # fetch-depth 2 only holds BEFORE when the push was a single commit;
+          # a multi-commit push left it missing ("bad object", run 45190859245).
+          git cat-file -e "${BEFORE}^{commit}" 2>/dev/null || git fetch -q --no-tags --depth=1 origin "$BEFORE"
 
           mapfile -t FILES < <(git diff --name-only "$BEFORE" "$AFTER" -- 'compare/**' 'features/**' 'blog/**' '*.html' 'sitemap.xml')
           urls=()
           for file in "${FILES[@]}"; do
             case "$file" in
               sitemap.xml) continue ;;
-              v3c.html) urls+=("https://www.getreps.io/") ;;
+              cs-c-lora.html) urls+=("https://www.getreps.io/") ;;
               *.html)
                 clean="${file%.html}"
                 clean="${clean%/index}"
