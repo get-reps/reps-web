@@ -52,6 +52,14 @@ Here is where Readwise genuinely beats everything else, us included. Its highlig
 
 And it does test recall. Its **Mastery** feature turns your highlights into active-recall questions and cloze prompts on a spaced schedule. So the honest wedge is not that Readwise cannot make you remember. It is a matter of degree and default. Out of the box the daily experience is passive resurfacing of highlights you already made; Mastery is a layer you opt into and set up yourself. It works on highlights, so the quality of your recall depends on the quality of your highlighting habit. If that habit is strong, Readwise is hard to beat. If it is not, you are paying full price for a system you are not fully using.
 
+Reader
+
+## Readwise Reader alternatives, if the inbox is what you use
+
+Some people looking for a Readwise alternative really mean Readwise Reader, the all-in-one inbox for articles, newsletters, RSS, EPUBs, and YouTube transcripts. The Full Readwise bundle costs $9.99 a month, billed yearly, so the real question is whether you need all of it. If you just want a calm place to save and read, Matter and Instapaper are the honest alternatives.
+
+If the real problem is that you forget what you saved, REPS is a different kind of answer. It is free, saves articles, videos, podcasts, and PDFs, pulls out the core ideas, and brings them back as a quick daily game on iPhone and iPad. It is not a reading inbox and does not try to be one. For the wider read-later field, see our [read it later app guide](https://www.getreps.io/features/read-it-later).
+
 The alternatives
 
 ## Our pick, and the honest alternatives
