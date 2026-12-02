@@ -1818,6 +1818,34 @@ body.still .deck-controls{display:none!important;}
 
 .people{margin-top:74px;gap:88px;}
 
+/* === v28 (2026-11-04, Mike): each advisor gets their company's mark in a
+   small circle overlapping the bottom-right of their portrait, so the
+   pedigree reads at a glance. Marks are the companies' own App Store icons
+   (iTunes lookup, trackName asserted: "Duolingo: Learn Languages",
+   "Strava: Run, Bike, Walk", "NYTimes: US and World News",
+   "Hopper: Flights, Hotels & Cars"). Visa (Kendra -- Featurespace's own
+   boxed wordmark was unreadable at badge size; Mike chose Visa): the VISA
+   wordmark cropped, not redrawn, from Visa Inc.'s "Visa Pay" icon, "Pay"
+   cut. Twitter (Patrick, Mike's pick over Google): the pre-X bird, Twitter's
+   own iOS icon from abs.twimg.com as archived by the Wayback Machine on
+   2022-12-02. Never redraw a mark by hand. The cream ring separates the
+   badge from the photo it overlaps. */
+.av-wrap{position:relative;width:132px;height:132px;}
+.av-badge{position:absolute;right:-6px;bottom:-4px;width:54px;height:54px;border-radius:50%;
+  overflow:hidden;background:#fff;border:4px solid #FFFAF7;
+  box-shadow:0 6px 16px rgba(33,26,20,.22);}
+.av-badge img{width:100%;height:100%;object-fit:cover;display:block;max-width:none;max-height:none;}
+/* the job title is bold, the company is not -- the badge already carries the
+   company (Mike, 2026-11-04) */
+.person .role b{font-weight:700;}
+/* finale: Mike's contact details pinned to the bottom of the quote panel,
+   out of the flex flow so the Camus quote stays vertically centred (2026-11-04) */
+.finale .panel{position:relative;}
+.finale .contact{position:absolute;left:76px;right:76px;bottom:64px;
+  font-family:var(--sans);font-size:21px;line-height:1.7;}
+.finale .contact .label{display:block;font-size:16px;color:rgba(255,250,247,.5);margin-bottom:6px;}
+.finale .contact a{color:rgba(255,250,247,.88);text-decoration:none;display:block;}
+
 /* === v27 round-3 board response ===
 
    s08 "The moat": two fixes, both measured before being applied (not
@@ -2186,7 +2214,7 @@ body.still .cc-line,body.still .cc-line-halo,body.still .cc-arrow-line{animation
       <div class="name reveal r2">REPS</div>
       <p class="line reveal r3">The <span class="u-human">Human<svg class="u-line" viewBox="0 0 120 10" preserveAspectRatio="none" aria-hidden="true"><path pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" d="M4 7.2 Q 60 2.8 116 7.2"/></svg></span> Knowledge Engine</p>
       <p class="what reveal r4">Turning media consumption into lasting knowledge<br>so that human intelligence isn&rsquo;t left behind.</p>
-      <div class="round v6 reveal r5"><b>Angel round</b><span>September 2026</span></div>
+      <div class="round v6 reveal r5"><b>Angel round</b><span>November 2026</span></div>
     </div>
     <div class="cover-foot reveal r5">Confidential</div>
   </div>
@@ -2196,7 +2224,7 @@ body.still .cc-line,body.still .cc-line-halo,body.still .cc-arrow-line{animation
 <section class="slide night" aria-label="The test">
   <header class="masthead chrome-fade">
     <div class="brandlock"><img src="/angel/assets/logos/app-mark.png" alt="" /><div class="wordmark">REPS</div></div>
-    <div class="masthead-meta">Angel round &middot; September 2026</div>
+    <div class="masthead-meta">Angel round &middot; November 2026</div>
   </header>
   <div class="canvas">
     <p class="kicker reveal r1">Before we start</p>
@@ -2311,7 +2339,7 @@ body.still .cc-line,body.still .cc-line-halo,body.still .cc-arrow-line{animation
         <div class="vphone">
           <button class="sound-btn" id="soundBtn" title="Turn sound on (S)" aria-label="Turn sound on">&#128263;</button>
           <div class="screen">
-            <video id="demoVertical" src="https://vciosaulrfvddcenblmo.supabase.co/storage/v1/object/public/web-media/angel/demo-vertical-v9.mp4" poster="/angel/assets/demo-vertical-poster.jpg" muted loop playsinline></video>
+            <video id="demoVertical" src="https://vciosaulrfvddcenblmo.supabase.co/storage/v1/object/public/web-media/angel/demo-vertical-v20c.mp4" poster="/angel/assets/demo-vertical-poster-v20c.jpg" muted loop playsinline></video>
           </div>
           <button class="demo-play" id="demoPlay" aria-label="Play the product demo with sound" title="Play">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.6 L18.4 12 L8 18.4 Z"/></svg>
@@ -2482,25 +2510,24 @@ body.still .cc-line,body.still .cc-line-halo,body.still .cc-arrow-line{animation
       <figcaption>Meet Sam</figcaption>
     </figure>
     <div class="pv-bullets">
-      <div class="pv-b"><b>Profile</b><p><strong>45&ndash;64</strong>, with decades of accumulated knowledge and <strong>free time on their hands</strong>: kids are independent, retirement approaching.</p></div>
+      <div class="pv-b"><b>Profile</b><p><strong>45+</strong>, with decades of accumulated knowledge and <strong>free time on their hands</strong>: kids are independent, retirement approaching.</p></div>
       <div class="pv-b"><b>Wants &amp; desires</b><p>To <strong>remember what they read</strong> and bring it into the conversation &mdash; at dinner, in the book club, with friends. Values <strong>staying sharp with age</strong>, not productivity.</p></div>
       <div class="pv-b"><b>Pain points</b><p>Finish a book or podcast and <strong>months later, it&rsquo;s gone</strong>. Systems feel like work, and <strong>bookmarks aren&rsquo;t helpful</strong>.</p></div>
     </div>
     <div class="pv-stats">
       <div class="pv-tri" aria-hidden="true"></div>
       <div class="pv-stat-col">
-        <div class="pv-stat"><div class="pv-num">2.3&times;</div><div class="pv-lab">more likely to click our ads than under-35s</div></div>
+        <div class="pv-stat"><div class="pv-num">2.2&times;</div><div class="pv-lab">more likely to click our ads at ages 65+ than under-35s</div></div>
         <div class="pv-stat"><div class="pv-num">2.5&times;</div><div class="pv-lab">more likely to build a recurring habit than under-45s</div></div>
-        <div class="pv-src">REPS + Meta data, cold-user cohorts</div>
+        <div class="pv-src">Clicks: Meta ad data<br>Habit: REPS cold-user retention data</div>
       </div>
     </div>
   </div>
   <div class="pv-bottom reveal r4">
     <div class="pv-explore">
-      <div class="pv-h">Testing Older &amp; Younger</div>
+      <div class="pv-h">Also testing</div>
       <div class="pv-grid">
         <div class="pv-item"><b>Millennial professionals</b><span>Last generation pre-smartphones and used to the information firehose.</span></div>
-        <div class="pv-item"><b>Lifelong learners</b><span>Engaged, but require more user-friendly activation.</span></div>
       </div>
     </div>
     <div class="pv-notfocus">
@@ -2516,7 +2543,7 @@ body.still .cc-line,body.still .cc-line-halo,body.still .cc-arrow-line{animation
   </div>
   <footer class="footrule chrome-fade">
     <span>The Human Knowledge Engine</span>
-    <span class="disclaim">Unaudited internal figures as at September 2026. Forward-looking statements are not guarantees.</span>
+    <span class="disclaim">Unaudited internal figures. Forward-looking statements are not guarantees.<br>Meta ad data, 24 Jun to 17 Aug 2026; cold-user retention cohort computed 19 Aug 2026.</span>
     <span class="folio">08 <span>/ 17</span></span>
   </footer>
 </section>
@@ -2536,7 +2563,7 @@ body.still .cc-line,body.still .cc-line-halo,body.still .cc-arrow-line{animation
     <div class="trac">
       <div class="reveal r3">
         <div class="sigs">
-          <div class="sig"><b>19%</b><p>D30 for onboarded users<small>People are building a habit around knowledge, training, and games</small></p></div>
+          <div class="sig"><b>19%</b><p>of onboarded users came back in days 28&ndash;35<small>People are building a habit around knowledge, training, and games</small></p></div>
           <div class="sig"><b>30%+</b><p>DAU/WAU<small>Real habit formation that mirrors users&rsquo; content consumption patterns</small></p></div>
           <div class="sig"><b>14&times;</b><p>jump in return rate for users who start one daily training<small>Identifying our equivalent of Facebook&rsquo;s &ldquo;7 friends in 10 days&rdquo;</small></p></div>
         </div>
@@ -2559,7 +2586,7 @@ body.still .cc-line,body.still .cc-line-halo,body.still .cc-arrow-line{animation
   </div>
   <footer class="footrule chrome-fade">
     <span>The Human Knowledge Engine</span>
-    <span class="disclaim">Unaudited internal figures as at September 2026. Forward-looking statements are not guarantees.</span>
+    <span class="disclaim">Unaudited internal figures. Forward-looking statements are not guarantees.<br>19% and DAU/WAU: as of 19 October 2026. 14&times;: 17 August 2026. Rating and quotes: August 2026.</span>
     <span class="folio">09 <span>/ 17</span></span>
   </footer>
 </section>
@@ -2786,6 +2813,7 @@ body.still .cc-line,body.still .cc-line-halo,body.still .cc-arrow-line{animation
   </div>
   <footer class="footrule chrome-fade">
     <span>The Human Knowledge Engine</span>
+    <span class="disclaim">Internal counts as of October 2026.</span>
     <span class="folio">13 <span>/ 17</span></span>
   </footer>
 </section>
@@ -2803,12 +2831,12 @@ body.still .cc-line,body.still .cc-line-halo,body.still .cc-arrow-line{animation
     <div class="fc">
       <div class="fc-left reveal r3">
         <div class="film">
-          <video id="founderFilm" src="https://vciosaulrfvddcenblmo.supabase.co/storage/v1/object/public/web-media/angel/intro-film.mp4"
+          <video id="founderFilm" src="https://vciosaulrfvddcenblmo.supabase.co/storage/v1/object/public/web-media/angel/intro-film-v2.mp4"
                  poster="/angel/assets/founder/intro-film-poster.jpg" playsinline preload="none"></video>
           <button class="film-play" id="filmPlay" aria-label="Play the founder film" title="Play">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.6 L18.4 12 L8 18.4 Z"/></svg>
           </button>
-          <div class="film-len">1:23</div>
+          <div class="film-len">1:09</div>
         </div>
         <div class="founder-cap"><b>Michael Mc Graw</b>Founder &middot; hear it in his own words</div>
       </div>
@@ -2847,35 +2875,41 @@ body.still .cc-line,body.still .cc-line-halo,body.still .cc-arrow-line{animation
     <div class="people">
       <div class="people-row r1">
       <div class="person reveal r2">
-        <div class="av"><img src="/angel/assets/sourced/mark-gainey-final.jpg" alt="Mark Gainey" /></div>
-        <div><h3>Mark Gainey</h3>
-        <div class="role">Co-founder, Strava</div>
-        <p>Built the daily-habit category from zero.</p></div>
+        <div class="av-wrap"><div class="av"><img src="/angel/assets/sourced/emmanuel-orssaud-theorg.jpg" alt="Emmanuel Orssaud" /></div><span class="av-badge"><img src="/angel/assets/logos/advisor-duolingo.png" alt="Duolingo" /></span></div>
+        <div><h3>Emmanuel Orssaud</h3>
+        <div class="role"><b>CMO</b>, Duolingo</div>
+        <p>Runs global growth for the world&rsquo;s biggest daily&#8209;learning habit.</p></div>
       </div>
       <div class="person reveal r3">
-        <div class="av"><img src="/angel/assets/sourced/patrick-pichette-inovia.png" alt="Patrick Pichette" /></div>
-        <div><h3>Patrick Pichette</h3>
-        <div class="role">Former CFO, Google &middot; former Chair, Twitter</div>
-        <p>Always sought the 1B+ user outcomes.</p></div>
+        <div class="av-wrap"><div class="av"><img src="/angel/assets/sourced/mark-gainey-sequoia.jpg" alt="Mark Gainey" /></div><span class="av-badge"><img src="/angel/assets/logos/advisor-strava.png" alt="Strava" /></span></div>
+        <div><h3>Mark Gainey</h3>
+        <div class="role"><b>Co-founder</b>, Strava</div>
+        <p>Built the daily-habit category from zero.</p></div>
       </div>
       <div class="person reveal r4">
-        <div class="av"><img src="/angel/assets/sourced/matthew-lloyd-thomas-tcg.jpg" alt="Matthew Lloyd-Thomas" /></div>
-        <div><h3>Matthew Lloyd-Thomas</h3>
-        <div class="role">Former Exec Director, Corporate Development, NYT</div>
-        <p>Turned a viral word game into NYT Games&rsquo; cornerstone.</p></div>
+        <div class="av-wrap"><div class="av"><img src="/angel/assets/sourced/patrick-pichette-inovia.png" alt="Patrick Pichette" /></div><span class="av-badge"><img src="/angel/assets/logos/advisor-twitter.png" alt="Twitter" /></span></div>
+        <div><h3>Patrick Pichette</h3>
+        <div class="role"><b>Former CFO</b>, Google &middot; <b>former Chair</b>, Twitter</div>
+        <p>Always sought the 1B+ user outcomes.</p></div>
       </div>
       </div>
       <div class="people-row r2">
       <div class="person reveal r5">
-        <div class="av"><img src="/angel/assets/sourced/kendra-rogers-headshot-2023.jpg" alt="Kendra Rogers" /></div>
+        <div class="av-wrap"><div class="av"><img src="/angel/assets/sourced/matthew-lloyd-thomas-tcg.jpg" alt="Matthew Lloyd-Thomas" /></div><span class="av-badge"><img src="/angel/assets/logos/advisor-nyt.png" alt="The New York Times" /></span></div>
+        <div><h3>Matthew Lloyd-Thomas</h3>
+        <div class="role"><b>Former Exec Director, Corporate Development</b>, NYT</div>
+        <p>Turned a viral word game into NYT Games&rsquo; cornerstone.</p></div>
+      </div>
+      <div class="person reveal r6">
+        <div class="av-wrap"><div class="av"><img src="/angel/assets/sourced/kendra-rogers-headshot-2023.jpg" alt="Kendra Rogers" /></div><span class="av-badge"><img src="/angel/assets/logos/advisor-visa.png" alt="Visa" /></span></div>
         <div><h3>Kendra Rogers</h3>
-        <div class="role">Chief Communications &amp; Marketing Officer, Featurespace (acquired by Visa)</div>
+        <div class="role"><b>Chief Communications &amp; Marketing Officer</b>, Featurespace (acquired by Visa)</div>
         <p>Voracious polymath and creative brand-builder.</p></div>
       </div>
       <div class="person reveal r6">
-        <div class="av"><img src="/angel/assets/sourced/dakota-smith-hopper.jpg" alt="Dakota Smith" /></div>
+        <div class="av-wrap"><div class="av"><img src="/angel/assets/sourced/dakota-smith-hopper.jpg" alt="Dakota Smith" /></div><span class="av-badge"><img src="/angel/assets/logos/advisor-hopper.png" alt="Hopper" /></span></div>
         <div><h3>Dakota Smith</h3>
-        <div class="role">Co-founder, Hopper &middot; CEO, Hopper Technology Solutions</div>
+        <div class="role"><b>Co-founder</b>, Hopper &middot; <b>CEO</b>, Hopper Technology Solutions</div>
         <p>120M downloads on the app, then a B2B arm powering multinationals such as Uber, Capital One and Air Canada.</p></div>
       </div>
       </div>
@@ -2939,17 +2973,18 @@ body.still .cc-line,body.still .cc-line-halo,body.still .cc-arrow-line{animation
     <div class="panel">
       <blockquote class="reveal r2">The only way to deal with an unfree world is to become <span class="hot">so absolutely free</span> that your very existence is an act of rebellion.</blockquote>
       <cite class="reveal r3">Albert Camus</cite>
+      <div class="contact reveal r4"><span class="label">Reach me:</span><a href="mailto:mike@getreps.io">mike@getreps.io</a><a href="tel:+447365873546">+44 7365 873546</a></div>
     </div>
     <div class="shot reveal r1"><img src="/angel/assets/generated/tube-reader.jpg" alt="A woman reading a book on the underground while every other passenger looks at a phone" /></div>
   </div>
-  <p class="legal-bar">This presentation has been prepared by REPS AI Ltd for information purposes only and is confidential. It does not constitute an offer or invitation to subscribe for or buy shares. Figures are unaudited management estimates as at September 2026 and may be revised. Forward-looking statements reflect current expectations and are not guarantees of future performance. No representation or warranty is given as to the accuracy or completeness of this information, and no liability is accepted for any loss arising from reliance on it. Recipients should make their own assessment and seek independent advice.</p>
+  <p class="legal-bar">This presentation has been prepared by REPS AI Ltd for information purposes only and is confidential. It does not constitute an offer or invitation to subscribe for or buy shares. Figures are unaudited management estimates; each metrics page states the date of its data. Figures may be revised. Forward-looking statements reflect current expectations and are not guarantees of future performance. No representation or warranty is given as to the accuracy or completeness of this information, and no liability is accepted for any loss arising from reliance on it. Recipients should make their own assessment and seek independent advice.</p>
 </section>
 
 </main>
 </div>
 
 <div id="progress" style="width:6.66%"></div>
-<div class="deck-controls" id="deckControls">&larr; &rarr; to move &middot; S for sound</div>
+<div class="deck-controls" id="deckControls">&larr; &rarr; to move<span id="deckSoundHint" hidden> &middot; S for sound</span></div>
 <!-- edit hotzone removed for web -->
 <button class="edit-toggle" id="editToggle" title="Edit mode (E)">Edit text</button>
 <!-- editor export button removed for web -->
@@ -3058,6 +3093,9 @@ class SlidePresentation {
       s.classList.toggle('visible', n === this.current);
     });
     this.progress.style.width = ((this.current + 1) / this.slides.length * 100) + '%';
+    /* "S for sound" is only advertised on slides that actually have a video */
+    const soundHint = document.getElementById('deckSoundHint');
+    if (soundHint) soundHint.hidden = !this.slides[this.current].querySelector('video');
     if (history.replaceState) history.replaceState(null, '', '#' + (this.current + 1));
     /* Leaving a slide always pauses its video, so no audio carries over.
        ARRIVING on one only starts the video if the video ASKED to be started --
@@ -3100,9 +3138,15 @@ function setupFounderFilm(){
   v.addEventListener('ended', function(){ wrap.classList.remove('playing'); v.currentTime = 0; });
   /* leaving the slide stops the voice track rather than letting it play on
      underneath the next argument */
-  document.addEventListener('keydown', function(){
+  document.addEventListener('keydown', function(e){
     var slide = v.closest('.slide');
     if (slide && !slide.classList.contains('active') && !v.paused) v.pause();
+    /* S on the film slide: start it with sound, or mute/unmute while playing */
+    if ((e.key === 's' || e.key === 'S') && !e.metaKey && !e.ctrlKey && !e.altKey
+        && !(e.target.getAttribute && e.target.getAttribute('contenteditable') === 'true')
+        && slide && slide.classList.contains('active')){
+      if (v.paused) play(); else v.muted = !v.muted;
+    }
   });
 }
 
@@ -3137,8 +3181,15 @@ function setupSound(){
   if (playBtn) playBtn.addEventListener('click', function(e){ e.stopPropagation(); playWithSound(); });
   v.addEventListener('pause', function(){ if (wrap) wrap.classList.remove('playing'); });
   v.addEventListener('ended', function(){ if (wrap) wrap.classList.remove('playing'); });
+  /* S only means anything on the slide that holds this video. Anywhere else it
+     must do nothing -- it used to unmute and start the demo from any slide. */
   document.addEventListener('keydown', function(e){
-    if ((e.key === 's' || e.key === 'S') && e.target.getAttribute && e.target.getAttribute('contenteditable') !== 'true') toggle();
+    if (e.key !== 's' && e.key !== 'S') return;
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.target.getAttribute && e.target.getAttribute('contenteditable') === 'true') return;
+    var slide = v.closest('.slide');
+    if (!slide || !slide.classList.contains('active')) return;
+    toggle();
   });
   paint();
 }
@@ -3587,9 +3638,57 @@ setupFounderFilm();
     } catch(e){}
   }
 
+  /* ══ 1b. first-party reading record ══════════════════════════════════
+     The same slide clock, reported to OUR server (not PostHog) so the Slack alert
+     can be followed up, 30 minutes later, with what that visitor actually read.
+     Only slide name, index, milliseconds, and for video the played milliseconds
+     and length. The server reads who it is from the session cookie, so nothing
+     identifying travels in the body. A heartbeat reports the open slide every
+     45s, so someone parked on one slide still shows up inside the 30 minutes.
+     Invisible, and must never be able to break the deck.
+     ═══════════════════════════════════════════════════════════════════ */
+  var BC_URL = '/api/deck-track', BC_TICK_MS = 45000, BC_MAX_BATCH = 8;
+  var bcLast = 0, bcQueue = [], bcVideoSince = {};
+
+  function bcSlide(i, now){
+    var ms = now - Math.max(dwellFrom, bcLast);
+    bcLast = now;
+    if (ms >= 900) bcQueue.push({kind: 'slide', slide: slideName(i), slide_index: i + 1, ms: Math.min(Math.round(ms), 7200000)});
+  }
+  function bcVideo(i, v, now, keepPlaying){
+    var since = bcVideoSince[i];
+    if (!since) return;
+    bcVideoSince[i] = keepPlaying ? now : 0;
+    var ms = now - since;
+    if (ms < 900) return;
+    var len = isFinite(v.duration) ? Math.round(v.duration * 1000) : 0;
+    bcQueue.push({kind: 'video', slide: slideName(i), slide_index: i + 1, ms: Math.min(Math.round(ms), 7200000), duration_ms: len});
+  }
+  function bcVideoAll(now, keepPlaying){
+    slides.forEach(function(s, i){
+      var v = bcVideoSince[i] && s.querySelector('video');
+      if (v) bcVideo(i, v, now, keepPlaying && !v.paused);
+    });
+  }
+  function bcSend(){
+    try {
+      while (bcQueue.length) {
+        var body = JSON.stringify({events: bcQueue.splice(0, BC_MAX_BATCH)});
+        if (navigator.sendBeacon) navigator.sendBeacon(BC_URL, new Blob([body], {type: 'application/json'}));
+        else fetch(BC_URL, {method: 'POST', headers: {'Content-Type': 'application/json'}, credentials: 'same-origin', keepalive: true, body: body}).catch(function(){});
+      }
+    } catch(e){ bcQueue = []; }
+  }
+  setInterval(function(){
+    if (document.visibilityState !== 'visible' || dwellIndex < 0) return;
+    var now = Date.now();
+    bcSlide(dwellIndex, now); bcVideoAll(now, true); bcSend();
+  }, BC_TICK_MS);
+
   function closeDwell(){
     if (dwellIndex < 0) return;
     var ms = Date.now() - dwellFrom;
+    try { var bcNow = Date.now(); bcSlide(dwellIndex, bcNow); bcVideoAll(bcNow, false); bcSend(); } catch(e){}
     /* Sub-second visits are someone holding the arrow key down, not reading.
        Counting them would drag every average toward zero. */
     if (ms >= 900) {
@@ -3665,6 +3764,10 @@ setupFounderFilm();
       if (!v) return;
       v.addEventListener('play', function(){
         track('deck_video_play', {slide: slideName(i), slide_index: i + 1});
+        bcVideoSince[i] = Date.now();
+      });
+      ['pause', 'ended'].forEach(function(t){
+        v.addEventListener(t, function(){ try { bcVideo(i, v, Date.now(), false); bcSend(); } catch(e){} });
       });
     });
   }

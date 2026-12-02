@@ -1,5 +1,11 @@
 {
   "cleanUrls": true,
+  "crons": [
+    {
+      "path": "/api/deck-followup",
+      "schedule": "*/5 * * * *"
+    }
+  ],
   "rewrites": [
     {
       "source": "/echo-set",
@@ -7,7 +13,7 @@
     },
     {
       "source": "/",
-      "destination": "/v3c"
+      "destination": "/cs-c-lora"
     },
     {
       "source": "/r/:slug",
@@ -16,6 +22,22 @@
     {
       "source": "/i/:path*",
       "destination": "/invite"
+    },
+    {
+      "source": "/mcp",
+      "destination": "https://vciosaulrfvddcenblmo.supabase.co/functions/v1/mcp"
+    },
+    {
+      "source": "/mcp/:path*",
+      "destination": "https://vciosaulrfvddcenblmo.supabase.co/functions/v1/mcp/:path*"
+    },
+    {
+      "source": "/.well-known/oauth-protected-resource",
+      "destination": "https://vciosaulrfvddcenblmo.supabase.co/functions/v1/mcp/oauth-protected-resource"
+    },
+    {
+      "source": "/.well-known/oauth-protected-resource/mcp",
+      "destination": "https://vciosaulrfvddcenblmo.supabase.co/functions/v1/mcp/oauth-protected-resource"
     }
   ],
   "redirects": [
@@ -64,6 +86,348 @@
     {
       "source": "/.well-known/apple-app-site-association",
       "headers": [{ "key": "Content-Type", "value": "application/json" }]
+    },
+    {
+      "source": "/",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/home.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/blog",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/blog.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/planet",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/planet.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/about",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/about.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/newsroom",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/newsroom.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/facts",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/facts.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/compare",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/compare.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/compare/best-apps-to-remember-what-you-read",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/compare/best-apps-to-remember-what-you-read.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/compare/best-readwise-alternatives",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/compare/best-readwise-alternatives.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/compare/best-spaced-repetition-apps",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/compare/best-spaced-repetition-apps.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/compare/best-anki-alternatives",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/compare/best-anki-alternatives.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/compare/reps-vs-readwise",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/compare/reps-vs-readwise.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/compare/best-pocket-alternatives",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/compare/best-pocket-alternatives.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/compare/best-obsidian-alternatives",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/compare/best-obsidian-alternatives.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/compare/reps-vs-recall",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/compare/reps-vs-recall.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/compare/best-recall-alternatives",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/compare/best-recall-alternatives.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/compare/reps-vs-recl",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/compare/reps-vs-recl.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/compare/best-apps-to-remember-what-you-watch",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/compare/best-apps-to-remember-what-you-watch.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/compare/best-quizlet-alternatives",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/compare/best-quizlet-alternatives.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/features/active-recall",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/features/active-recall.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/features/second-brain",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/features/second-brain.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/features/read-it-later",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/features/read-it-later.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/home.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/blog.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/blog>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/planet.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/planet>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/about.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/about>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/newsroom.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/newsroom>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/facts.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/facts>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/compare.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/compare>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/compare/best-apps-to-remember-what-you-read.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/compare/best-apps-to-remember-what-you-read>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/compare/best-readwise-alternatives.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/compare/best-readwise-alternatives>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/compare/best-spaced-repetition-apps.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/compare/best-spaced-repetition-apps>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/compare/best-anki-alternatives.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/compare/best-anki-alternatives>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/compare/reps-vs-readwise.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/compare/reps-vs-readwise>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/compare/best-pocket-alternatives.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/compare/best-pocket-alternatives>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/compare/best-obsidian-alternatives.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/compare/best-obsidian-alternatives>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/compare/reps-vs-recall.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/compare/reps-vs-recall>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/compare/best-recall-alternatives.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/compare/best-recall-alternatives>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/compare/reps-vs-recl.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/compare/reps-vs-recl>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/compare/best-apps-to-remember-what-you-watch.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/compare/best-apps-to-remember-what-you-watch>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/compare/best-quizlet-alternatives.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/compare/best-quizlet-alternatives>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/features/active-recall.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/features/active-recall>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/features/second-brain.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/features/second-brain>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/features/read-it-later.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/features/read-it-later>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/oauth/((?!vendor/).*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "frame-ancestors 'none'"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/oauth/vendor/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
     }
   ]
 }
