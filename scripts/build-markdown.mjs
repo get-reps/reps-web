@@ -27,7 +27,7 @@ import { fileURLToPath } from 'node:url';
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 export const ORIGIN = 'https://www.getreps.io';
-const SITEMAPS = ['sitemap-pages.xml', 'sitemap-compare.xml', 'sitemap-features.xml'];
+const SITEMAPS = ['sitemap-pages.xml', 'sitemap-compare.xml', 'sitemap-features.xml', 'sitemap-know.xml'];
 
 // ---------------------------------------------------------------------------------------------- page set
 

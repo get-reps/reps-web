@@ -12,6 +12,7 @@ Static marketing site for REPS. Hosted on Vercel with auto-deploy on push to `ma
 - `vercel.json` — Route config (clean URLs, referral redirects)
 - `support.html` — Support page (form + FAQ + mailto fallback)
 - `api/support.ts` — Edge function for support form submissions
+- `know/`, `fr/savoir/`, `sitemap-know.xml` — the 15 topic starter packs as pages (EN + FR) plus an index each. **Generated, never hand-edited:** `node scripts/build-know.mjs` from `work/topic-starter-packs-261204/packs.json` (sha256-pinned to the approved copy in reps-backend), then `node scripts/build-markdown.mjs`.
 
 ## Routes
 

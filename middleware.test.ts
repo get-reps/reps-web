@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import { config, handle, MARKDOWN_TWINS, wantsMarkdown } from "./middleware.ts";
 
 const BROWSER = "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8";
-const sitemapPaths = ["sitemap-pages.xml", "sitemap-compare.xml", "sitemap-features.xml"]
+const sitemapPaths = ["sitemap-pages.xml", "sitemap-compare.xml", "sitemap-features.xml", "sitemap-know.xml"]
   .flatMap((f) => [...readFileSync(f, "utf8").matchAll(/<loc>https:\/\/www\.getreps\.io([^<]*)<\/loc>/g)].map((m) => m[1] || "/"))
   .sort();
 
