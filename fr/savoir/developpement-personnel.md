@@ -53,7 +53,7 @@ Chaque livre de productivité, chaque bonne résolution du Nouvel An et chaque d
    Pour aller plus loin : [Wikipédia, « Loi de Hofstadter »](https://fr.wikipedia.org/wiki/Loi_de_Hofstadter)
 10. ## Les plans « si... alors »
 
-    « Je ferai plus de sport » marche rarement. « Si c'est lundi 7 h, alors je vais courir » marche bien mieux. Le psychologue Peter Gollwitzer appelle ces plans des implémentations d'intention : on décide d'avance quand et où l'on va agir, et le moment lui-même déclenche l'action. Les résultats peuvent être frappants. Dans une étude, toutes les femmes qui avaient prévu quand et où faire leur autopalpation mammaire mensuelle l'ont faite, contre 53 % de celles qui n'avaient rien prévu. Des plans semblables ont aussi poussé davantage de gens à se faire vacciner contre la grippe et à aller voter.
+    « Je ferai plus de sport » marche rarement. « Si c'est lundi 7 h, alors je vais courir » marche bien mieux. Le psychologue Peter Gollwitzer appelle ces plans des implémentations d'intention : on décide d'avance quand et où l'on va agir, et le moment lui-même déclenche l'action. Les résultats peuvent être frappants. Dans une étude, toutes les femmes qui avaient prévu quand et où faire leur autopalpation mammaire mensuelle l'ont faite, contre 53 % de celles qui n'avaient rien prévu. La même idée fonctionne pour le vote. Dans une étude, les électeurs qui ont reçu un appel téléphonique leur demandant à quelle heure ils iraient voter, d'où ils partiraient et ce qu'ils feraient juste avant avaient 4,1 points de pourcentage de chances de plus de voter que ceux qui n'avaient reçu aucun appel.
 
     Pour aller plus loin : [Wikipédia, « Implémentation d'intention »](https://fr.wikipedia.org/wiki/Impl%C3%A9mentation_d%27intention)
 

@@ -53,7 +53,7 @@ Every productivity book, every New Year's resolution and every pep talk borrows 
    Read more: [Wikipedia, "Hofstadter's law"](https://en.wikipedia.org/wiki/Hofstadter%27s_law)
 10. ## If-then plans
 
-    "I'll exercise more" rarely works. "If it's 7 am on Monday, then I go for a run" works much better. Psychologist Peter Gollwitzer called these plans implementation intentions: you decide in advance exactly when and where you will act, so the moment itself triggers the action. The results can be striking. In one study, every woman who planned when and where she would do a monthly breast check actually did it, compared with 53% of those who made no plan. Similar plans have nudged more people to get a flu jab and to vote.
+    "I'll exercise more" rarely works. "If it's 7 am on Monday, then I go for a run" works much better. Psychologist Peter Gollwitzer called these plans implementation intentions: you decide in advance exactly when and where you will act, so the moment itself triggers the action. The results can be striking. In one study, every woman who planned when and where she would do a monthly breast check actually did it, compared with 53% of those who made no plan. The same idea works for voting. In one study, voters who got a phone call asking what time they would vote, where they would be coming from and what they would be doing just before were 4.1 percentage points more likely to vote than those who got no call.
 
     Read more: [Wikipedia, "Implementation intention"](https://en.wikipedia.org/wiki/Implementation_intention)
 
