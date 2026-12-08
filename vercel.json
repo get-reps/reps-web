@@ -396,6 +396,454 @@
       ]
     },
     {
+      "source": "/know",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/know.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/know/business",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/know/business.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/know/philosophy",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/know/philosophy.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/know/health",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/know/health.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/know/science",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/know/science.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/know/technology",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/know/technology.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/know/history",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/know/history.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/know/geography",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/know/geography.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/know/psychology",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/know/psychology.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/know/arts",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/know/arts.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/know/spirituality",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/know/spirituality.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/know/economics",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/know/economics.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/know/food",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/know/food.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/know/governance",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/know/governance.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/know/sports",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/know/sports.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/know/self-improvement",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/know/self-improvement.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/fr/savoir",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/entreprise",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/entreprise.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/philosophie",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/philosophie.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/sante",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/sante.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/sciences",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/sciences.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/technologie",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/technologie.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/histoire",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/histoire.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/geographie",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/geographie.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/psychologie",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/psychologie.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/arts",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/arts.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/spiritualite",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/spiritualite.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/economie",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/economie.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/gastronomie",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/gastronomie.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/politique",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/politique.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/sport",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/sport.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/developpement-personnel",
+      "headers": [
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/developpement-personnel.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+        { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/know.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/know>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/know/business.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/know/business>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/know/philosophy.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/know/philosophy>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/know/health.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/know/health>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/know/science.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/know/science>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/know/technology.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/know/technology>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/know/history.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/know/history>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/know/geography.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/know/geography>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/know/psychology.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/know/psychology>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/know/arts.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/know/arts>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/know/spirituality.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/know/spirituality>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/know/economics.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/know/economics>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/know/food.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/know/food>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/know/governance.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/know/governance>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/know/sports.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/know/sports>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/know/self-improvement.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/know/self-improvement>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/fr/savoir.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/entreprise.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/entreprise>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/philosophie.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/philosophie>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/sante.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/sante>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/sciences.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/sciences>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/technologie.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/technologie>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/histoire.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/histoire>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/geographie.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/geographie>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/psychologie.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/psychologie>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/arts.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/arts>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/spiritualite.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/spiritualite>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/economie.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/economie>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/gastronomie.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/gastronomie>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/politique.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/politique>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/sport.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/sport>; rel=\"canonical\"" }
+      ]
+    },
+    {
+      "source": "/fr/savoir/developpement-personnel.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "Link", "value": "<https://www.getreps.io/fr/savoir/developpement-personnel>; rel=\"canonical\"" }
+      ]
+    },
+    {
       "source": "/oauth/((?!vendor/).*)",
       "headers": [
         {

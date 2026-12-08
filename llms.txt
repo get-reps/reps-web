@@ -33,6 +33,43 @@ Links ending in `.md` are Markdown copies of getreps.io pages; drop the `.md` fo
 - [REPS vs Recl](https://www.getreps.io/compare/reps-vs-recl.md): where each one fits
 - [Best apps to remember what you watch and learn](https://www.getreps.io/compare/best-apps-to-remember-what-you-watch.md): what happens after you save a video, podcast or reel
 
+## Know
+
+Fifteen topics, ten ideas each, in plain language with a link to read more. English first, then French (the app itself is English only).
+
+- [Ten ideas worth knowing, on 15 topics](https://www.getreps.io/know.md): the English index
+- [Business: 10 ideas everyone should know](https://www.getreps.io/know/business.md)
+- [Philosophy: 10 ideas everyone should know](https://www.getreps.io/know/philosophy.md)
+- [Health: 10 ideas everyone should know](https://www.getreps.io/know/health.md)
+- [Science: 10 ideas everyone should know](https://www.getreps.io/know/science.md)
+- [Technology: 10 ideas everyone should know](https://www.getreps.io/know/technology.md)
+- [History: 10 ideas everyone should know](https://www.getreps.io/know/history.md)
+- [Geography: 10 ideas everyone should know](https://www.getreps.io/know/geography.md)
+- [Psychology: 10 ideas everyone should know](https://www.getreps.io/know/psychology.md)
+- [Arts: 10 ideas everyone should know](https://www.getreps.io/know/arts.md)
+- [Spirituality: 10 ideas everyone should know](https://www.getreps.io/know/spirituality.md)
+- [Economics: 10 ideas everyone should know](https://www.getreps.io/know/economics.md)
+- [Food: 10 ideas everyone should know](https://www.getreps.io/know/food.md)
+- [Governance: 10 ideas everyone should know](https://www.getreps.io/know/governance.md)
+- [Sports: 10 ideas everyone should know](https://www.getreps.io/know/sports.md)
+- [Self-Improvement: 10 ideas everyone should know](https://www.getreps.io/know/self-improvement.md)
+- [Dix idées à connaître, dans 15 domaines](https://www.getreps.io/fr/savoir.md): the French index
+- [Entreprise : 10 idées à connaître](https://www.getreps.io/fr/savoir/entreprise.md)
+- [Philosophie : 10 idées à connaître](https://www.getreps.io/fr/savoir/philosophie.md)
+- [Santé : 10 idées à connaître](https://www.getreps.io/fr/savoir/sante.md)
+- [Sciences : 10 idées à connaître](https://www.getreps.io/fr/savoir/sciences.md)
+- [Technologie : 10 idées à connaître](https://www.getreps.io/fr/savoir/technologie.md)
+- [Histoire : 10 idées à connaître](https://www.getreps.io/fr/savoir/histoire.md)
+- [Géographie : 10 idées à connaître](https://www.getreps.io/fr/savoir/geographie.md)
+- [Psychologie : 10 idées à connaître](https://www.getreps.io/fr/savoir/psychologie.md)
+- [Arts : 10 idées à connaître](https://www.getreps.io/fr/savoir/arts.md)
+- [Spiritualité : 10 idées à connaître](https://www.getreps.io/fr/savoir/spiritualite.md)
+- [Économie : 10 idées à connaître](https://www.getreps.io/fr/savoir/economie.md)
+- [Gastronomie : 10 idées à connaître](https://www.getreps.io/fr/savoir/gastronomie.md)
+- [Politique et institutions : 10 idées à connaître](https://www.getreps.io/fr/savoir/politique.md)
+- [Sport : 10 idées à connaître](https://www.getreps.io/fr/savoir/sport.md)
+- [Développement personnel : 10 idées à connaître](https://www.getreps.io/fr/savoir/developpement-personnel.md)
+
 ## Optional
 
 - [Newsroom](https://www.getreps.io/newsroom.md): letters, launches and a press kit
