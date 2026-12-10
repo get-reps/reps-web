@@ -46,11 +46,11 @@ History is full of phrases we use every day without knowing where they came from
    Told that the peasants had no bread, Queen Marie Antoinette is supposed to have replied: "Let them eat cake." She almost certainly never said it. The story appears in the memoirs of the philosopher Jean-Jacques Rousseau, who wrote it down around 1765 about an unnamed "great princess". At the time, Marie Antoinette was about nine years old and still living in Austria. The line was later pinned on her because it fitted her image as an out-of-touch queen. In the original French, the princess suggests not cake but brioche, a rich bread made with eggs and butter.
 
    Read more: [Wikipedia, "Let them eat cake"](https://en.wikipedia.org/wiki/Let_them_eat_cake)
-9. ## The Thucydides trap
+9. ## The horned Viking helmet myth
 
-   About 2,400 years ago the Greek historian Thucydides wrote that the war between Athens and Sparta was made inevitable by the rise of Athens and the fear it caused in Sparta. In the 2010s the political scientist Graham Allison made a name for the pattern popular: the Thucydides trap. When a rising power threatens to overtake a ruling one, war becomes likely. A study he led at Harvard looked at 16 such cases from history and found that 12 ended in war. The four that didn't show that war is not certain. The idea is now a common lens for discussing the rivalry between the United States and China.
+   Picture a Viking and you probably see a helmet with two big horns. Real Vikings almost certainly never wore one. No horned helmet has ever been found from the Viking Age; the best-preserved Viking helmet ever found, in Norway, is a rounded cap with no horns. Horns would have been impractical in a fight, too easy for an enemy to grab. The image came about a thousand years later, from 19th-century painters and especially from the costumes for Richard Wagner's opera cycle The Ring of the Nibelung in 1876. It stuck, and today cartoon Vikings, sports mascots and fancy-dress costumes nearly all wear horns.
 
-   Read more: [Wikipedia, "Thucydides Trap"](https://en.wikipedia.org/wiki/Thucydides_Trap)
+   Read more: [Wikipedia, "Horned helmet"](https://en.wikipedia.org/wiki/Horned_helmet)
 10. ## The Napoleon complex
 
     The "Napoleon complex" is the idea that short men make up for their height by being bossy and aggressive. It is named after Napoleon Bonaparte, the French emperor famous for being tiny, except that he wasn't. He stood about 1.67 to 1.70 metres, close to average for a Frenchman of his time. The myth owes a lot to British cartoonists such as James Gillray, who drew him as a tantrum-throwing little man to mock him, and to confusion between old French and British inches. Studies of the "complex" itself have found mixed results, so the short-man stereotype may be no truer than the short-Napoleon one.

@@ -4,7 +4,7 @@ Source: https://www.getreps.io/fr/savoir/technologie
 
 # Technologie : 10 idées à connaître
 
-La technologie va vite, mais les idées qui l'expliquent changent lentement. En voici dix. Vous en connaissez la plupart de nom, quelques-unes vont vous surprendre, et chacune se lit en une minute. Ensemble, elles expliquent pourquoi votre téléphone ne cesse de s'améliorer, pourquoi ce SMS suspect est une arnaque, et pourquoi chaque nouvelle invention est à la fois surestimée et sous-estimée.
+La technologie va vite, mais les idées qui l'expliquent changent lentement. En voici dix. Vous en connaissez la plupart de nom, quelques-unes vont vous surprendre, et chacune se lit en une minute. Ensemble, elles expliquent pourquoi votre téléphone ne cesse de s'améliorer, pourquoi ce SMS suspect est une arnaque, et pourquoi les sites vous demandent sans cesse si vous êtes un robot.
 
 1. ## La loi de Moore
 
@@ -41,11 +41,11 @@ La technologie va vite, mais les idées qui l'expliquent changent lentement. En 
    L'hameçonnage est une arnaque où des escrocs se font passer pour quelqu'un de confiance, votre banque, un livreur ou votre patron, afin de vous soutirer des mots de passe, des données bancaires ou de l'argent. Il arrive en général par courriel ou par SMS, avec un lien et une raison de se dépêcher : un colis bloqué, un compte suspendu, un paiement refusé. Le mot anglais « phishing » s'écrit avec « ph » en clin d'œil au « phreaking », le piratage des réseaux téléphoniques. La meilleure défense est simple : ne cliquez pas sur le lien, allez vous-même sur le site ou l'application de l'entreprise. Une vraie banque ne demande jamais votre mot de passe par message.
 
    Pour aller plus loin : [Wikipédia, « Hameçonnage »](https://fr.wikipedia.org/wiki/Hame%C3%A7onnage)
-8. ## La loi d'Amara
+8. ## Le CAPTCHA, le test « Je ne suis pas un robot »
 
-   « Nous avons tendance à surestimer l'effet d'une technologie à court terme et à le sous-estimer à long terme. » C'est la loi d'Amara, du nom du futurologue américain Roy Amara. Elle décrit un scénario qui se répète avec presque chaque grande invention : l'enthousiasme du début promet trop, trop tôt, les investisseurs se ruent, puis vient la déception. Pendant ce temps, la technologie continue de s'améliorer discrètement, jusqu'à tout changer. Internet en est l'exemple type : la bulle a éclaté en 2000, puis, en vingt ans, le Web a transformé le commerce, l'information, le travail et les rencontres. À garder en tête chaque fois qu'une nouveauté est qualifiée de révolution, ou de flop.
+   Recopiez les lettres déformées. Cliquez sur toutes les cases avec un feu rouge. Cochez « Je ne suis pas un robot ». Ces petites énigmes sont des CAPTCHA, un sigle anglais qui signifie en gros « test public et automatique pour distinguer les ordinateurs des humains ». Ils existent parce que des programmes automatiques, les robots, peuvent remplir des formulaires des milliers de fois plus vite que nous, pour rafler des places de concert ou inonder un site de spam. Le CAPTCHA pose une tâche facile pour une personne et difficile pour une machine. La surprise : une version très répandue affichait des mots tirés de vieux livres et journaux numérisés que les ordinateurs ne savaient pas lire. Des millions de personnes ont ainsi aidé à les numériser sans le savoir.
 
-   Pour aller plus loin : [Wikipédia, « Roy Amara »](https://fr.wikipedia.org/wiki/Roy_Amara)
+   Pour aller plus loin : [Wikipédia, « CAPTCHA »](https://fr.wikipedia.org/wiki/CAPTCHA)
 9. ## L'effet Streisand
 
    En 2003, la chanteuse Barbra Streisand poursuit un photographe pour faire retirer d'un site consacré à la côte californienne une photo aérienne de sa maison perchée sur une falaise à Malibu. Avant la plainte, l'image avait été téléchargée six fois, dont deux par ses propres avocats. Une fois l'affaire connue, plus de 420 000 personnes ont visité le site en un mois. Deux ans plus tard, le journaliste Mike Masnick baptise le phénomène « effet Streisand » : vouloir cacher quelque chose en ligne le fait souvent voir par beaucoup plus de monde. Entreprises et célébrités s'y laissent encore prendre, d'où l'intérêt d'une réponse discrète plutôt que d'une menace en justice.

@@ -31,26 +31,26 @@ Some ideas come up in every meeting, every business book and every pub argument 
    A product has a network effect when each new user makes it more valuable to everyone else. One telephone is useless; a million telephones are a network. The same logic powers messaging apps, marketplaces and social networks: you join because your friends, buyers or sellers are already there, not because the software is the best. That is why these markets often end up with one giant and few rivals, and why start-ups spend fortunes chasing early users. Next time you stay on an app you don't love, notice the reason: leaving it means leaving everyone who is on it.
 
    Read more: [Wikipedia, "Network effect"](https://en.wikipedia.org/wiki/Network_effect)
-6. ## The innovator's dilemma
+6. ## Shrinkflation
 
-   Why do successful companies get beaten by scrappy newcomers? Harvard professor Clayton Christensen's answer, in his 1997 book The Innovator's Dilemma, is surprising: not through laziness, but by doing exactly what good management says. Leaders listen to their best customers and invest in better, pricier products. Meanwhile a rival offers something cheaper and simpler that those customers don't want yet. The rival keeps improving until it is good enough for everyone, and by then it is too late. Kodak built one of the first digital cameras in 1975, then stuck with film because film was where the profit was.
+   Shrinkflation is when a product gets smaller while its price stays the same: fewer crisps in the bag, a thinner chocolate bar, a smaller bottle of shampoo. It is a price rise in disguise, because you now pay more for every gram. Makers like it because shoppers notice a higher price tag far more than a slightly lighter pack. One famous case came in 2016, when Toblerone widened the gaps between its chocolate peaks. The easiest way to spot it is the small "price per kilo" figure on the shelf label, which shows what you are really paying.
 
-   Read more: [Wikipedia, "The Innovator's Dilemma"](https://en.wikipedia.org/wiki/The_Innovator%27s_Dilemma)
+   Read more: [Wikipedia, "Shrinkflation"](https://en.wikipedia.org/wiki/Shrinkflation)
 7. ## Planned obsolescence
 
    Planned obsolescence is designing things to wear out, break or go out of date sooner than they need to, so you buy again. It sounds like a conspiracy theory, but there is a famous real case. In 1925 the world's biggest lightbulb makers formed the Phoebus cartel and agreed to cap bulb life at 1,000 hours, down from as much as 2,500 hours, and they fined members whose bulbs lasted too long. Today the argument is about batteries you can't replace and software updates that stop arriving. In 2015 France made deliberately shortening a product's life a criminal offence.
 
    Read more: [Wikipedia, "Planned obsolescence"](https://en.wikipedia.org/wiki/Planned_obsolescence)
-8. ## Goodhart's law
+8. ## The loss leader
 
-   When a measure becomes a target, it ceases to be a good measure. The economist Charles Goodhart made the point about monetary policy in 1975; the snappy wording came later, from the anthropologist Marilyn Strathern. People chase the number, not the thing it was meant to track. Reward a call centre for short calls and staff start ending calls before problems are solved. Judge schools only on test scores and lessons turn into test practice. The classic, possibly invented, example is a bounty on dead cobras in colonial Delhi, which reportedly led people to breed cobras for the reward.
+   A loss leader is a product a shop sells very cheaply, sometimes for less than it cost, just to get you through the door. The bet is that once you are inside you will fill your basket with other things the shop does make money on. Supermarkets do it with milk, eggs or bananas; game console makers have done it by selling the console cheaply and earning on the games. It works because few of us walk out with only the bargain. The trick has limits: in France, shops are generally not allowed to sell goods for less than they paid for them.
 
-   Read more: [Wikipedia, "Goodhart's law"](https://en.wikipedia.org/wiki/Goodhart%27s_law)
-9. ## Brooks's law
+   Read more: [Wikipedia, "Loss leader"](https://en.wikipedia.org/wiki/Loss_leader)
+9. ## Economies of scale
 
-   Adding more people to a software project that is already running late usually delays it even further. Fred Brooks, who ran IBM's giant System/360 project, set this out in his 1975 book The Mythical Man-Month. New people need time to learn the work, and someone already busy has to teach them. Worse, every extra person adds more conversations: a team of 4 has 6 possible pairs, a team of 10 has 45. Brooks's own image was that having a baby takes nine months, no matter how many women are assigned. It applies well beyond software, from kitchen renovations to wedding planning.
+   The more of something a business makes, the cheaper each one usually becomes. That is economies of scale. A factory, a machine or an advert costs roughly the same whether you make ten items or ten thousand, so the more you make, the smaller each item's share of those costs. Big buyers also get better prices from their suppliers. Henry Ford showed it with the Model T: as he built more of them, the price fell from about $850 in 1908 to about $260 in the mid-1920s. It is why giant supermarket chains can often undercut the corner shop.
 
-   Read more: [Wikipedia, "Brooks's law"](https://en.wikipedia.org/wiki/Brooks%27s_law)
+   Read more: [Wikipedia, "Economies of scale"](https://en.wikipedia.org/wiki/Economies_of_scale)
 10. ## The decoy effect
 
     Add a third option that nobody should pick, and more people pick the option it sits next to. That is the decoy effect, and once you see it you'll find it on every menu. In a well-known classroom experiment by the behavioural economist Dan Ariely, a magazine offered web-only for $59, print-only for $125 and print plus web for $125. Nobody chose print-only, but it made the bundle look like a steal, and most people chose it. Take the decoy away and most people chose the cheap web-only deal instead. Cinema popcorn works the same way: the medium is there to sell the large.
