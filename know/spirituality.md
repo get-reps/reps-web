@@ -46,11 +46,11 @@ Every culture has asked how to live well, how to face suffering and what connect
    Ubuntu is an idea from Southern Africa, a word from the Bantu languages that is often summed up as "I am because we are". It holds that a person becomes fully human through other people: through kindness, sharing and belonging to a community. After apartheid ended, Nelson Mandela and Archbishop Desmond Tutu helped make the word known around the world. Many see its spirit in South Africa's Truth and Reconciliation Commission, which Tutu chaired. The Ubuntu computer operating system, first released in 2004, is named after it. Think of the neighbour who brings soup when you're ill, simply because that is what neighbours do.
 
    Read more: [Wikipedia, "Ubuntu philosophy"](https://en.wikipedia.org/wiki/Ubuntu_philosophy)
-9. ## The dark night of the soul
+9. ## Ikigai
 
-   The dark night of the soul is a long spell in which a believer feels empty, dry and far from God. The phrase comes from a poem written around 1578 by the Spanish mystic John of the Cross. He saw this darkness not as a failure of faith but as a painful stage on the way to a deeper one. The best-known modern case surprised the world. After Mother Teresa died in 1997, her letters were made public. They revealed that she had felt God's absence for nearly 50 years, while she worked among the poor. Today the phrase is used far beyond religion, for any long stretch of doubt before a turning point.
+   Ikigai is a Japanese word that roughly means "a reason for being": the thing that makes you glad to get up in the morning. In the West it is often drawn as four overlapping circles, what you love, what you're good at, what the world needs and what you can be paid for, with ikigai in the middle. That chart is a Western addition. In Japan, an ikigai doesn't have to be a grand mission or a job at all. It can be tending a garden, cooking for friends or seeing your grandchildren. The idea is a gentle one: notice what makes your days feel worth living, and make room for it.
 
-   Read more: [Wikipedia, "Dark Night of the Soul"](https://en.wikipedia.org/wiki/Dark_Night_of_the_Soul)
+   Read more: [Wikipedia, "Ikigai"](https://en.wikipedia.org/wiki/Ikigai)
 10. ## The overview effect
 
     Astronauts often come home changed. Seeing the whole Earth hanging in the dark, wrapped in a strikingly thin atmosphere, many describe a sudden sense that humanity is one and that the planet is fragile. The writer Frank White named this the overview effect in the 1980s, after interviewing astronauts. Apollo 14's Edgar Mitchell called it an "explosion of awareness" and went on to found an institute to study consciousness. Michael Collins of Apollo 11 said Earth "projected an air of fragility". You can catch a faint version at home. Look at the famous "Earthrise" photograph and notice how small your worries become.

@@ -4,7 +4,7 @@ Source: https://www.getreps.io/know/technology
 
 # Technology: 10 ideas everyone should know
 
-Technology moves fast, but the ideas that explain it change slowly. Here are ten of them. Most you've heard of, a few will surprise you, and each one takes about a minute to read. Together they explain why your phone keeps getting better, why that suspicious text is a scam, and why every new gadget is both overhyped and underrated.
+Technology moves fast, but the ideas that explain it change slowly. Here are ten of them. Most you've heard of, a few will surprise you, and each one takes about a minute to read. Together they explain why your phone keeps getting better, why that suspicious text is a scam, and why websites keep asking whether you're a robot.
 
 1. ## Moore's law
 
@@ -41,11 +41,11 @@ Technology moves fast, but the ideas that explain it change slowly. Here are ten
    Phishing is a scam in which criminals pretend to be someone you trust, such as your bank, a delivery firm or your boss, to get you to hand over passwords, card details or money. It usually arrives as an email or a text with a link and a reason to hurry: a parcel is stuck, an account is locked, a payment failed. The odd spelling is a nod to "phreaking", the old hobby of hacking telephone networks. The best defence is simple. Don't use the link in the message; go to the company's site or app yourself. Real banks never ask for your password by email or text.
 
    Read more: [Wikipedia, "Phishing"](https://en.wikipedia.org/wiki/Phishing)
-8. ## Amara's law
+8. ## CAPTCHA, the "I'm not a robot" test
 
-   "We tend to overestimate the effect of a technology in the short run and underestimate the effect in the long run." That is Amara's law, named after the American futurist Roy Amara. It describes a pattern that repeats with almost every big invention. Early hype promises too much too soon, investors pile in, and disappointment follows. Meanwhile the technology keeps improving quietly until it changes everything. The internet is the classic case: the dot-com bubble burst in 2000, and over the next twenty years the web reshaped shopping, news, work and dating. It is worth remembering whenever a new technology is called either a revolution or a flop.
+   Type the wobbly letters. Click every square with a traffic light. Tick "I'm not a robot". These little puzzles are CAPTCHAs, short for "Completely Automated Public Turing test to tell Computers and Humans Apart". They exist because automatic programs, called bots, can fill in forms thousands of times faster than people, to snap up concert tickets or flood a site with spam. A CAPTCHA sets a task that is easy for a person and hard for a machine. The surprise: one popular version showed words from scanned old books and newspapers that computers couldn't read, so millions of people helped digitise them without knowing it.
 
-   Read more: [Wikipedia, "Roy Amara"](https://en.wikipedia.org/wiki/Roy_Amara)
+   Read more: [Wikipedia, "CAPTCHA"](https://en.wikipedia.org/wiki/CAPTCHA)
 9. ## The Streisand effect
 
    In 2003 the singer Barbra Streisand sued a photographer to remove an aerial photo of her clifftop house in Malibu from a website recording the California coast. Before the lawsuit, the picture had been downloaded six times, and two of those were by her own lawyers. After the news broke, more than 420,000 people visited the site within a month. Two years later the writer Mike Masnick named the pattern the Streisand effect: trying to hide something online often makes far more people see it. Companies and celebrities still fall for it, which is why a quiet reply usually works better than a legal threat.

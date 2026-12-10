@@ -51,11 +51,11 @@ Certaines idées reviennent dans chaque commentaire de match, chaque débat entr
    Les yips, c'est la perte soudaine d'un geste simple chez un joueur qui l'a réussi des milliers de fois : le golfeur qui tremble sur un putt court, le lanceur de baseball qui ne lance plus droit, le joueur de fléchettes atteint de « dartitis ». Le golfeur Tommy Armour, triple vainqueur en tournoi majeur, a popularisé le mot et leur attribuait la fin de sa carrière en tournoi. Le phénomène est bien plus fréquent qu'on ne le croit : des chercheurs de la Mayo Clinic ont trouvé que 33 % à 48 % des golfeurs réguliers l'ont déjà connu, et les plus expérimentés semblent les plus exposés.
 
    Pour aller plus loin : [Wikipédia, « Yips »](https://fr.wikipedia.org/wiki/Yips)
-10. ## L'arrêt Bosman
+10. ## Le marathon et sa légende grecque
 
-    Jean-Marc Bosman était un footballeur belge dont le contrat avec le RFC Liège avait pris fin en 1990. Il voulait rejoindre le club français de Dunkerque, mais Liège réclamait une indemnité de transfert et a bloqué son départ. Il a saisi la justice, et le 15 décembre 1995, la Cour de justice européenne lui a donné raison. Depuis l'arrêt Bosman, un footballeur de l'UE en fin de contrat peut rejoindre un nouveau club sans indemnité, et les championnats ne peuvent plus limiter le nombre de joueurs venus d'autres pays de l'UE. C'est l'une des grandes raisons pour lesquelles les effectifs européens sont si internationaux aujourd'hui.
+    Le marathon est une course à pied de 42,195 km. Son nom vient d'une légende grecque : après la victoire des Athéniens sur l'armée perse à Marathon, en 490 avant notre ère, un messager aurait couru jusqu'à Athènes pour annoncer la nouvelle, avant de s'effondrer, mort. Lors des premiers Jeux olympiques modernes, à Athènes en 1896, les organisateurs ont créé une longue course sur route en hommage à ce récit. La distance si précise est venue plus tard, des Jeux de Londres en 1908 : le parcours aurait été fixé pour partir du château de Windsor et arriver devant la loge royale. Aujourd'hui, des centaines de marathons urbains se courent chaque année.
 
-    Pour aller plus loin : [Wikipédia, « Arrêt Bosman »](https://fr.wikipedia.org/wiki/Arr%C3%AAt_Bosman)
+    Pour aller plus loin : [Wikipédia, « Marathon (sport) »](https://fr.wikipedia.org/wiki/Marathon_(sport%29)
 
 Les lire une fois, c'est facile. **Retenez ces 10 idées avec REPS :** nous les transformons en un petit jeu quotidien, pour que la prochaine fois que l'une d'elles surgit, ce soit vous qui sachiez l'expliquer.
 

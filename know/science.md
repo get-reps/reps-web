@@ -51,11 +51,11 @@ Science is full of ideas that everyone has heard of and few people could explain
    Our galaxy has hundreds of billions of stars, many with planets, and billions of years in which life could have arisen and spread. So where is everyone? At lunch in Los Alamos in 1950, the physicist Enrico Fermi suddenly asked that very question, and it became the Fermi paradox. Suggested answers range from the hopeful (aliens are out there but far away, or quiet) to the gloomy (civilisations destroy themselves before they travel) to the humbling (life like ours is extremely rare). Nobody knows. Scientists keep listening for signals from other stars, and so far they have heard nothing.
 
    Read more: [Wikipedia, "Fermi paradox"](https://en.wikipedia.org/wiki/Fermi_paradox)
-10. ## The Leidenfrost effect
+10. ## Pluto, the dwarf planet
 
-    Flick water onto a warm pan and it hisses away. Flick it onto a very hot pan and something odd happens: the drops bead up and skate around like marbles, lasting much longer. That is the Leidenfrost effect, described by the German doctor Johann Leidenfrost in 1756. Above about 190 °C, the bottom of the drop turns to steam the instant it touches the metal, and the drop floats on that thin cushion, which slows its boiling. Cooks use it to tell when a pan is hot enough. It is also why drops of spilled liquid nitrogen, for which even a room-temperature floor is scorching hot, skitter across the floor.
+    For 76 years, schoolchildren learned that our solar system had nine planets, with little Pluto, found in 1930, at the far end. Then, in 2006, the world's astronomers agreed on a proper definition of a planet. A planet must orbit the Sun, be big enough to pull itself into a ball, and have cleared its path of other objects. Pluto fails the last test: it shares its orbit with many other icy bodies. So it became a dwarf planet, and the solar system was left with eight. Pluto is smaller than our own Moon, yet many people still miss it as a planet.
 
-    Read more: [Wikipedia, "Leidenfrost effect"](https://en.wikipedia.org/wiki/Leidenfrost_effect)
+    Read more: [Wikipedia, "Pluto"](https://en.wikipedia.org/wiki/Pluto)
 
 Reading these once is the easy part. **Remember these 10 with REPS:** we turn them into a quick daily game, so next time one comes up, you're the one who can explain it.
 

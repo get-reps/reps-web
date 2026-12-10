@@ -46,11 +46,11 @@ You don't need an art degree to enjoy a painting, a film or a play, but a few id
    In April 1917 an ordinary porcelain urinal, signed "R. Mutt", was entered in an art exhibition in New York under the title Fountain. It was never put on display, and a photograph of it became famous instead. The artist behind it, Marcel Duchamp, called such works "readymades": everyday objects that become art because an artist chooses them. That question, what makes something art, has shaped art ever since. In 2004 a poll of 500 British art professionals named Fountain the most influential artwork of the 20th century, ahead of Picasso. The original was lost; the versions in museums are copies Duchamp approved decades later.
 
    Read more: [Wikipedia, "Fountain (Duchamp)"](https://en.wikipedia.org/wiki/Fountain_(Duchamp%29)
-9. ## Stendhal syndrome
+9. ## The theft that made the Mona Lisa famous
 
-   In 1817 the French writer Stendhal visited the church of Santa Croce in Florence, where Michelangelo and Galileo are buried. He was so overwhelmed by its art and history that, as he wrote, his heart pounded and he walked in fear of falling. Stendhal syndrome is the name later given to this reaction to overwhelming beauty: a racing heart, dizziness, confusion, even fainting. An Italian psychiatrist in Florence named it after seeing more than a hundred similar cases among tourists. It is not an official medical diagnosis, and some doubt it is a real condition at all, but visitors to the great galleries of Florence still report it.
+   Today the Mona Lisa is the most famous painting in the world, but in 1910 it was simply one admired work among many at the Louvre in Paris. Then, one morning in August 1911, it vanished. A handyman who had worked at the museum had walked out with it under his clothes. Newspapers everywhere printed its face, and crowds queued just to stare at the empty space on the wall. The painting turned up in Florence two years later, when the thief tried to sell it. By then everyone knew Leonardo da Vinci's smiling woman, and she has drawn crowds ever since.
 
-   Read more: [Wikipedia, "Stendhal syndrome"](https://en.wikipedia.org/wiki/Stendhal_syndrome)
+   Read more: [Wikipedia, "Mona Lisa"](https://en.wikipedia.org/wiki/Mona_Lisa)
 10. ## Kintsugi
 
     When a bowl breaks, most of us glue it and hope nobody notices. Kintsugi, Japanese for "golden joinery", does the opposite. The pieces are mended with lacquer mixed with or dusted in powdered gold, so every crack becomes a shining line. The break isn't hidden; it becomes part of the object's story. One theory is that it began in the late 15th century, when the shogun Ashikaga Yoshimasa sent a broken Chinese tea bowl back to China for repair, and it came back held together with ugly metal staples. Today kintsugi is often used as an image for people too: scars and repaired mistakes can be part of what makes something beautiful.

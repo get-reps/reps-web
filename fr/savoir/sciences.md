@@ -51,11 +51,11 @@ La science regorge d'idées dont tout le monde a entendu parler, mais que peu de
    Notre galaxie compte des centaines de milliards d'étoiles, dont beaucoup ont des planètes, et des milliards d'années pendant lesquelles la vie aurait pu apparaître et se répandre. Alors, où sont-ils tous ? En 1950, à table avec des collègues à Los Alamos, le physicien Enrico Fermi a soudain posé cette question, devenue le paradoxe de Fermi. Les réponses proposées vont de l'optimiste (ils existent, mais loin ou discrets) au sombre (les civilisations s'autodétruisent avant de voyager) en passant par l'humble (une vie comme la nôtre est extrêmement rare). Personne ne sait. Les scientifiques écoutent le ciel, et pour l'instant, rien.
 
    Pour aller plus loin : [Wikipédia, « Paradoxe de Fermi »](https://fr.wikipedia.org/wiki/Paradoxe_de_Fermi)
-10. ## L'effet Leidenfrost
+10. ## Pluton, devenue planète naine
 
-    Jetez de l'eau sur une poêle tiède, elle grésille et disparaît. Jetez-en sur une poêle très chaude, et il se passe quelque chose d'étrange : les gouttes forment des billes qui glissent et durent bien plus longtemps. C'est l'effet Leidenfrost, décrit par le médecin allemand Johann Leidenfrost en 1756. Au-dessus d'environ 190 °C, le dessous de la goutte se vaporise dès qu'il touche le métal, et la goutte flotte sur ce mince coussin de vapeur, qui ralentit son évaporation. En cuisine, on s'en sert pour savoir si la poêle est assez chaude. C'est aussi pourquoi des gouttes d'azote liquide renversées, pour lesquelles même un sol à température ambiante est brûlant, filent sur le sol.
+    Pendant 76 ans, les écoliers ont appris que le système solaire comptait neuf planètes, avec la petite Pluton, découverte en 1930, tout au bout. Puis, en 2006, les astronomes du monde entier se sont mis d'accord sur une vraie définition de la planète. Elle doit tourner autour du Soleil, être assez grosse pour prendre une forme de boule, et avoir fait le vide sur son orbite. Pluton échoue au dernier critère : elle partage son chemin avec de nombreux corps glacés. Elle est donc devenue une planète naine, et il n'en reste que huit. Pluton est plus petite que notre Lune, mais beaucoup la regrettent encore.
 
-    Pour aller plus loin : [Wikipédia, « Effet Leidenfrost »](https://fr.wikipedia.org/wiki/Effet_Leidenfrost)
+    Pour aller plus loin : [Wikipédia, « Pluton (planète naine) »](https://fr.wikipedia.org/wiki/Pluton_(plan%C3%A8te_naine%29)
 
 Les lire une fois, c'est facile. **Retenez ces 10 idées avec REPS :** nous les transformons en un petit jeu quotidien, pour que la prochaine fois que l'une d'elles surgit, ce soit vous qui sachiez l'expliquer.
 

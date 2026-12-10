@@ -31,11 +31,11 @@ Philosophy has a reputation for being dense. These ten ideas are the opposite: s
    The Greek writer Plutarch described a ship kept in Athens for centuries as a memorial to the hero Theseus. As each plank rotted it was replaced with new timber, and philosophers argued over whether it was still the same ship. The philosopher Thomas Hobbes later added a twist: suppose someone collected all the old planks and rebuilt them. Which one is the real ship now? The puzzle is about identity, what makes something the same thing over time, and it applies to you, since your body replaces many of its cells over the years. Is a band with no original members still the same band?
 
    Read more: [Wikipedia, "Ship of Theseus"](https://en.wikipedia.org/wiki/Ship_of_Theseus)
-6. ## Pascal's wager
+6. ## Socrates: "I know that I know nothing"
 
-   Blaise Pascal, the 17th-century French mathematician who helped found probability theory, turned the question of God into a bet. If God exists and you believe, you gain everything, forever. If God does not exist and you believe, you lose little. So, he argued, belief is the rational bet, much like paying a small insurance premium against an enormous loss. Notice that it is not a proof that God exists; it is an argument about how to act when you can't know. Its best-known objection: which God? Bet on the wrong one and the sums change completely.
+   Socrates, the philosopher of ancient Athens, is remembered for a surprising boast: the only thing he knew was that he knew nothing. The story goes that the Oracle at Delphi declared no one was wiser than him. Puzzled, Socrates questioned politicians, poets and craftsmen, and found they all believed they knew things they didn't. He concluded he was wiser only because he knew his own ignorance. The lesson still works: people who are sure they know everything stop asking questions. A doctor who says "I'm not sure, let's run a test" is often the one to trust. Socrates wrote nothing himself; we know him through his pupil Plato.
 
-   Read more: [Wikipedia, "Pascal's wager"](https://en.wikipedia.org/wiki/Pascal%27s_wager)
+   Read more: [Wikipedia, "I know that I know nothing"](https://en.wikipedia.org/wiki/I_know_that_I_know_nothing)
 7. ## Stoicism: focus on what you can control
 
    The Stoics split everything into two piles: things that are up to us, meaning our own judgments, choices and actions, and things that are not, such as the weather, other people, our reputation, even our health. Peace of mind comes from putting your energy only into the first pile. The idea is best known from Epictetus, a Greek teacher who was born into slavery, which gives his advice weight: he knew what it was to control almost nothing. If your flight is cancelled, the storm is not up to you. How you spend the next three hours is.
@@ -46,11 +46,11 @@ Philosophy has a reputation for being dense. These ten ideas are the opposite: s
    Imagine a machine that could give you any experiences you wanted, a brilliant career, love, adventure, all indistinguishable from real life. You would float in a tank, convinced it was all happening. Would you plug in for life? The philosopher Robert Nozick asked this in 1974, and most people say no. That is the surprise: if pleasure were all we cared about, everyone would plug in. Refusing suggests we want to actually do things and be someone, not just feel as if we are. Some studies found a twist: told their current life is already the machine, almost half chose to stay plugged in.
 
    Read more: [Wikipedia, "Experience machine"](https://en.wikipedia.org/wiki/Experience_machine)
-9. ## The Chinese room
+9. ## If a tree falls in a forest
 
-   Picture someone who speaks no Chinese, locked in a room with a giant rulebook. Notes in Chinese come in under the door; by following the rules, they send back perfect Chinese replies. To people outside, the room understands Chinese. But the person inside understands nothing; they are just matching symbols. The philosopher John Searle used this 1980 thought experiment to argue that running a program, however convincing, is not the same as understanding. Written decades before modern chatbots, it now comes up every time an AI sounds clever.
+   "If a tree falls in a forest and no one is around to hear it, does it make a sound?" It is probably the most famous riddle in philosophy, and the answer depends on what you mean by sound. If sound is air shaking, the tree certainly makes one. If sound is something heard, then with no ears around, it doesn't. Behind the riddle is a bigger question: do things exist when nobody perceives them? It is often credited to the philosopher George Berkeley, who argued that things exist only when perceived, but he never wrote it. A version first appeared as a puzzle in a magazine in 1883.
 
-   Read more: [Wikipedia, "Chinese room"](https://en.wikipedia.org/wiki/Chinese_room)
+   Read more: [Wikipedia, "If a tree falls in a forest"](https://en.wikipedia.org/wiki/If_a_tree_falls_in_a_forest)
 10. ## The veil of ignorance
 
     How would you design a fair society if you didn't know who you would be in it: rich or poor, healthy or sick, which country, which background? That is the veil of ignorance, from the philosopher John Rawls's 1971 book A Theory of Justice. Behind the veil you can't rig the rules in your own favour, because you might end up at the bottom. Rawls argued that people would then choose to protect the worst-off. It is the grown-up version of a rule every family knows for sharing cake: one person cuts, the other chooses.

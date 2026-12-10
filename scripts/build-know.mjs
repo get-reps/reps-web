@@ -21,7 +21,7 @@ import { fileURLToPath } from 'node:url';
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 export const ORIGIN = 'https://www.getreps.io';
 export const PACKS_FILE = 'work/topic-starter-packs-261204/packs.json';
-export const PACKS_SHA256 = '941404a953fc83df7bf63ae2556b780cabe36eecfc93c0c7b96db3811300653b';
+export const PACKS_SHA256 = '1ee21c572accd4af12f91e69e31f447fdd2be53413ad96dc35f7997f73405e16';
 export const LASTMOD = '2026-12-06';
 const APP_STORE = 'https://apps.apple.com/app/id6759216018';
 // Rendered text that differs from packs.json on purpose (documented in the file header).

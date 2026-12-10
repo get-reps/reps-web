@@ -18,7 +18,7 @@ Pick a topic and get ten ideas everyone should know. Each one is explained in pl
 - [**Spirituality** Ten spiritual ideas worth knowing, from karma to the overview effect, each explained in plain English with a link to read more.](https://www.getreps.io/know/spirituality)
 - [**Economics** Ten economic ideas worth knowing, from the invisible hand to Veblen goods, each explained in plain English with a link to read more.](https://www.getreps.io/know/economics)
 - [**Food** Ten food ideas worth knowing, from umami to the Columbian exchange, each explained in plain English with a link to read more.](https://www.getreps.io/know/food)
-- [**Governance** Ten ideas about power and voting, from the separation of powers to Duverger's law, each explained in plain English with a link to read more.](https://www.getreps.io/know/governance)
+- [**Governance** Ten ideas about power and voting, from the separation of powers to votes for women, each explained in plain English with a link to read more.](https://www.getreps.io/know/governance)
 - [**Sports** Ten sports ideas worth knowing, from home advantage to the yips, each explained in plain English with a link to read more.](https://www.getreps.io/know/sports)
 - [**Self-Improvement** Ten self-improvement ideas worth knowing, from the Pomodoro Technique to if-then plans, each explained in plain English with a link to read more.](https://www.getreps.io/know/self-improvement)
 

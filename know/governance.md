@@ -16,11 +16,11 @@ Every news story about an election, a court ruling or a scandal leans on a few b
    The rule of law means one set of clear, public laws for everyone, applied by independent judges, with no exception for the people in charge. It is often summed up as "no one is above the law". In 1974, during the Watergate scandal, President Richard Nixon refused to hand over his secret White House tapes. The US Supreme Court ordered him to, unanimously, and 16 days later he resigned. The opposite is rule \*by\* law, where the law is just a tool the powerful use on everyone else. A minister caught speeding who pays the same fine as anyone else is the rule of law in miniature.
 
    Read more: [Wikipedia, "Rule of law"](https://en.wikipedia.org/wiki/Rule_of_law)
-3. ## Gerrymandering
+3. ## Democracy, born in ancient Athens
 
-   Gerrymandering is drawing the borders of voting districts to help one party. Pack your rivals' voters into a few districts they win by huge margins, spread your own voters thinly across many more, and you can win most of the seats with fewer than half of the votes. The word dates from 1812, when Governor Elbridge Gerry of Massachusetts signed a map with one district so twisted that a Boston newspaper said it looked like a salamander: a "Gerry-mander". Independent boundary commissions exist in many countries for exactly this reason.
+   Democracy comes from two ancient Greek words: demos, the people, and kratos, power or rule. It was born in Athens about 2,500 years ago, when citizens began meeting on a hillside to debate and vote on laws themselves. Many public jobs were even handed out by lottery, so ordinary people took turns running the city. The surprise is how few people counted as citizens: women, enslaved people and foreigners could not vote. Today most democracies let people choose representatives instead of voting on every law, but the idea is the same: power belongs to the people, who can replace their leaders peacefully.
 
-   Read more: [Wikipedia, "Gerrymandering"](https://en.wikipedia.org/wiki/Gerrymandering)
+   Read more: [Wikipedia, "Athenian democracy"](https://en.wikipedia.org/wiki/Athenian_democracy)
 4. ## The tyranny of the majority
 
    Democracy lets the bigger side win the vote. The danger is that the bigger side then uses its win to override the rights of smaller groups, perfectly legally. The phrase was made famous by Alexis de Tocqueville, a Frenchman who toured the young United States and wrote Democracy in America in the 1830s, and the English philosopher John Stuart Mill took it up in On Liberty in 1859. It is the reason so many constitutions protect rights such as free speech and religion: some things should not be decided by a show of hands. Winning a vote doesn't make a decision fair.
@@ -36,21 +36,21 @@ Every news story about an election, a court ruling or a scandal leans on a few b
    If the police, judges and regulators keep everyone else in line, who keeps \*them\* in line? The question comes from the Roman poet Juvenal, in Latin: quis custodiet ipsos custodes? The surprise is the original context. Juvenal was joking about husbands who hire guards to keep their wives faithful, only for the guards to be the problem. Over the centuries the line became one of the central questions of government, because any power that checks others needs checking too. An independent body that investigates complaints against the police is one answer to it.
 
    Read more: [Wikipedia, "Quis custodiet ipsos custodes?"](https://en.wikipedia.org/wiki/Quis_custodiet_ipsos_custodes%3F)
-7. ## The Overton window
+7. ## The secret ballot
 
-   At any moment there is a range of ideas the public sees as acceptable, and politicians rarely step outside it. That range is the Overton window, and the key point is that it moves. Ideas once seen as extreme can become ordinary, and ordinary ones can become unthinkable. Banning smoking in pubs and restaurants went from unimaginable to normal in many countries within a generation. The name comes from the American policy analyst Joseph Overton, though he never used it himself: a colleague named the idea after him following his death.
+   For much of history, voting was public. People called out their choice or raised a hand, so a landlord, an employer or a bribe-payer could check how they voted, and punish or reward them for it. The secret ballot changed that: you mark your choice alone, in a booth, and drop it in a box where no one can link it to you. It was first used in the Australian colonies of Victoria and South Australia in 1856, and for years Americans called it the "Australian ballot". Britain adopted it in 1872. Today it is one of the basic tests of a free election.
 
-   Read more: [Wikipedia, "Overton window"](https://en.wikipedia.org/wiki/Overton_window)
-8. ## Duverger's law
+   Read more: [Wikipedia, "Secret ballot"](https://en.wikipedia.org/wiki/Secret_ballot)
+8. ## The veto
 
-   Elections where each seat goes to whoever comes first, in a single round, tend to end up with two big parties. The French political scientist Maurice Duverger explained why. Small parties struggle to win seats, and voters don't want to "waste" a vote on a party that can't come first, so support drifts to the two strongest. It is a tendency, not an iron rule: Canada, the United Kingdom and India have strong smaller parties with regional bases. Here is the twist: France's own two-round elections are exactly the kind Duverger said lead to many parties.
+   A veto is the power to block a decision on your own, even when everyone else has voted for it. The word is Latin for "I forbid": in ancient Rome, officials called tribunes could use it to stop a law or a decision. Many presidents can veto laws passed by their parliament, though the parliament can sometimes overturn the veto with a bigger vote. The most famous vetoes today belong to the five permanent members of the United Nations Security Council: China, France, Russia, the United Kingdom and the United States. Any one of them can stop a resolution alone, which is why the Council so often gets stuck.
 
-   Read more: [Wikipedia, "Duverger's law"](https://en.wikipedia.org/wiki/Duverger%27s_law)
-9. ## The Condorcet paradox
+   Read more: [Wikipedia, "Veto"](https://en.wikipedia.org/wiki/Veto)
+9. ## Votes for women
 
-   Imagine a group where most people prefer A to B, most prefer B to C, and yet most prefer C to A. It sounds impossible, but it can happen with perfectly sensible voters, and it works like rock, paper, scissors: whichever option you pick, a majority would rather have another one. The French mathematician the Marquis de Condorcet described it in 1785. The Catalan thinker Ramon Llull had spotted it five centuries earlier, but his work was lost. Real cycles are rare in big elections, but they show that "what the majority wants" isn't always a single answer.
+   For most of history, women could not vote. Women's suffrage, the right of women to vote in elections, was won step by step over the last 130 years or so. The first country where women won the vote in national elections was New Zealand, in 1893, after a petition signed by nearly 32,000 women was presented to parliament. Campaigners elsewhere, like the suffragettes in Britain, marched, petitioned and sometimes went to prison for the cause. Many countries followed in the twentieth century, some surprisingly late: French women first won the vote in 1944, and Swiss women in national elections only in 1971.
 
-   Read more: [Wikipedia, "Condorcet paradox"](https://en.wikipedia.org/wiki/Condorcet_paradox)
+   Read more: [Wikipedia, "Women's suffrage"](https://en.wikipedia.org/wiki/Women%27s_suffrage)
 10. ## The social contract
 
     Why should anyone obey a government? The social contract answers: because we agree to, at least in principle. People give up some of their freedom and accept shared rules, and in return they get order, safety and rights. Thomas Hobbes argued in Leviathan in 1651 that without any government, life would be "solitary, poor, nasty, brutish and short". John Locke replied that a government exists to protect people's lives, liberty and property, and loses its right to rule if it attacks them. The phrase itself comes from Jean-Jacques Rousseau's 1762 book The Social Contract. Every time you pay taxes in exchange for roads, police and courts, you are living inside the idea.

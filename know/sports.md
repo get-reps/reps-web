@@ -51,11 +51,11 @@ Some ideas come up in every commentary box, every pub debate and every argument 
    The yips are a sudden loss of a simple skill in a player who has done it thousands of times: a golfer who twitches over a short putt, a baseball pitcher who can no longer throw straight, a darts player hit by what darts calls "dartitis". The golfer Tommy Armour, a three-time major champion, made the word popular and blamed the yips for driving him out of tournament golf. It is far more common than people think: researchers at the Mayo Clinic found that 33% to 48% of serious golfers have had it, and the most experienced seem most at risk.
 
    Read more: [Wikipedia, "Yips"](https://en.wikipedia.org/wiki/Yips)
-10. ## The Bosman ruling
+10. ## The marathon and its Greek legend
 
-    Jean-Marc Bosman was a Belgian footballer whose contract with RFC Liège had run out in 1990. He wanted to move to the French club Dunkerque, but Liège demanded a transfer fee and blocked him. He went to court, and in 1995 the European Court of Justice agreed with him. Since the Bosman ruling, players in the EU can join a new club for free when their contract ends, and leagues can no longer limit how many players from other EU countries a club fields. It is a big reason why top European squads are so international today.
+    The marathon is a running race of 42.195 km, or about 26.2 miles. Its name comes from a Greek legend: after the Athenians beat the Persian army at Marathon in 490 BC, a messenger ran all the way to Athens to announce the victory, then collapsed and died. When the first modern Olympics were held in Athens in 1896, organisers created a long road race to honour the story. The odd distance came later, from the 1908 London Olympics, where the course was reportedly set so the race could start at Windsor Castle and finish in front of the royal box. Today hundreds of city marathons are run every year.
 
-    Read more: [Wikipedia, "Bosman ruling"](https://en.wikipedia.org/wiki/Bosman_ruling)
+    Read more: [Wikipedia, "Marathon"](https://en.wikipedia.org/wiki/Marathon)
 
 Reading these once is the easy part. **Remember these 10 with REPS:** we turn them into a quick daily game, so next time one comes up, you're the one who can explain it.
 
