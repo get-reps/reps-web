@@ -4,7 +4,7 @@ Compare
 
 # Honest comparisons for people who want to remember what they read.
 
-We built REPS, so we have a point of view. But these are real comparisons, not roundups disguised as ads. Where a rival genuinely beats us, we say so: Readwise has the deepest highlight sync in the category, Anki has the best free algorithm and community decks, Matter has the most generous free tier and the best audio.
+We built REPS, so we have a point of view. But these are real comparisons, not roundups disguised as ads. Where a rival genuinely beats us, we say so: Readwise has the deepest highlight sync in the category, and Anki has the best free algorithm and community decks.
 
 Every page below names the winner for a specific job, states the real tradeoffs, and lands REPS where it actually fits: you save anything you read, watch, or listen to, and remembering it becomes a quick daily game. Pick the guide that matches what you are trying to solve.
 

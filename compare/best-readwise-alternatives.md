@@ -54,7 +54,7 @@ At a glance
 | Glasp | Free highlighting on the web, PDFs, YouTube and Kindle | No questions: you review your highlights | Not stated | Chrome, Safari, Edge and Firefox extensions; iPhone, iPad and Android apps | Free plan; Pro $12.50 a month, $150 billed yearly; Unlimited $30 a month, $360 billed yearly | A highlighter, not a quiz app; highlights are public by default |
 | Anki | Writing your own flashcards, free | You | Yes, SM-2 by default, with FSRS as an option | Windows, Mac, Linux, AnkiWeb; AnkiDroid on Android; AnkiMobile on iPhone and iPad | Free on computer, web and Android; AnkiMobile $24.99 on the US App Store | You write every card yourself |
 | Instapaper | Simple read-it-later, instead of Reader | No questions or review | No | Web, iOS and Android | Free; Premium $5.99 a month or $59.99 a year | Saves and organizes articles but does not bring them back for review |
-| Readwise (for reference) | Heavy highlighters | You, when you turn a highlight into a Mastery card | Daily Review resurfaces highlights; Mastery cards use Readwise's own spacing | Reader: web, desktop, iOS, Android and browser extensions | No free plan after a 30-day trial; Full $9.99 a month, billed yearly; Highlights only $7.99 a month, billed yearly; Highlights Lite $5.59 a month, billed yearly | Daily Review shows highlights again rather than asking questions, unless you make Mastery cards |
+| Readwise (for reference) | Heavy highlighters | You, when you turn a highlight into a Mastery card | Daily Review resurfaces highlights; Mastery cards use Readwise's own spacing | Reader: web, desktop, iOS, Android and browser extensions | No free plan after a 30-day trial; Full Readwise $9.99 a month, billed yearly; Highlights only $7.99 a month, billed yearly; Highlights Lite only $5.59 a month, billed yearly | Daily Review shows highlights again rather than asking questions, unless you make Mastery cards |
 
 Prices checked on 15 December 2026. Prices can vary by country and change over time; check each app's own page before you buy.
 
@@ -146,7 +146,7 @@ Stay or switch
 
 ## When to stay with Readwise
 
-Stay with Readwise if you highlight heavily across Kindle and other apps, want every highlight collected, searchable and exportable to Notion or Obsidian, and are happy to pay for it. Readwise is free for the first 30 days; Full, with Reader and Highlights, is $9.99 a month billed yearly, Highlights only is $7.99 a month, billed yearly, and Highlights Lite is $5.59 a month, billed yearly ([Readwise pricing](https://readwise.io/pricing)). If your complaint is that you see highlights again but cannot recall the ideas, try Mastery first, or look at an app that asks you questions.
+Stay with Readwise if you highlight heavily across Kindle and other apps, want every highlight collected, searchable and exportable to Notion or Obsidian, and are happy to pay for it. Readwise is free for the first 30 days; Full Readwise, with Reader and Highlights, is $9.99 a month billed yearly, Highlights only is $7.99 a month, billed yearly, and Highlights Lite only is $5.59 a month, billed yearly ([Readwise pricing](https://readwise.io/pricing)). If your complaint is that you see highlights again but cannot recall the ideas, try Mastery first, or look at an app that asks you questions.
 
 ### Research sources (1)
 
@@ -188,7 +188,7 @@ Yes. REPS writes quizzes from what you save and brings them back with spaced rep
 
 ### Is Readwise worth it?
 
-Yes, if you highlight heavily and want every highlight collected, resurfaced and exported. Readwise has no free plan after its 30-day trial; Full is $9.99 a month billed yearly. If you rarely highlight, or want to be asked questions rather than shown highlights, another app may fit better.
+Yes, if you highlight heavily and want every highlight collected, resurfaced and exported. Readwise has no free plan after its 30-day trial; Full Readwise is $9.99 a month billed yearly. If you rarely highlight, or want to be asked questions rather than shown highlights, another app may fit better.
 
 ### Does REPS import your Readwise or Kindle highlights?
 
