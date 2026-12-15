@@ -10,15 +10,15 @@ Every page below names the winner for a specific job, states the real tradeoffs,
 
 [The best apps to actually remember what you read](https://www.getreps.io/compare/best-apps-to-remember-what-you-read)
 
-The flagship roundup. Reading apps help you consume; almost none help you keep it. Readwise, Anki, Notion, Matter, and REPS, ranked by how much you actually walk away with.
+Eight apps that help you remember what you read, compared on who writes the questions, review timing, platforms, prices and drawbacks.
 
 [The best Readwise alternatives](https://www.getreps.io/compare/best-readwise-alternatives)
 
-Readwise is genuinely excellent, and around $120 a year. If the price or the highlight-and-import work is what pushed you here, this is the honest look at what else is worth your money.
+Eight Readwise alternatives compared on who writes the questions, review timing, platforms, prices and drawbacks.
 
-[The best apps for remembering things long-term](https://www.getreps.io/compare/best-spaced-repetition-apps)
+[The best spaced repetition apps](https://www.getreps.io/compare/best-spaced-repetition-apps)
 
-Anki is the deepest tool here and we say so. But if building every card by hand is the part that always stops you, this covers the options that do the work for you.
+Nine spaced repetition apps compared on who writes the cards, how reviews are scheduled, platforms, prices and drawbacks.
 
 [The best Anki alternatives if you are done making flashcards](https://www.getreps.io/compare/best-anki-alternatives)
 
