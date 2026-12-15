@@ -2,175 +2,211 @@ Source: https://www.getreps.io/compare/best-readwise-alternatives
 
 Compare
 
-# The best Readwise alternatives, honestly compared
+# The best Readwise alternatives (2026)
 
-![Mike McGraw, founder of REPS](https://www.getreps.io/compare/assets/mike-mcgraw.jpg) **By Mike McGraw**, founder of REPS · Updated July 2026 · 7 min read I use every app on this list. This is the honest rundown I wish I had.
+![Mike McGraw, founder of REPS](https://www.getreps.io/compare/assets/mike-mcgraw.jpg) **By Mike McGraw**, founder of REPS · Last updated 15 December 2026 · 9 min read We make REPS, so we are not neutral.
 
-If you want to actually remember what you read without the work, REPS is our pick: you save anything and it builds the recall for you, then serves it back as a quick daily game. Readwise is the more established all-in-one and still the strongest choice if you highlight heavily and want every source in one inbox. Matter is the cheaper read-and-listen option, Notion is best for filing, and Anki is the free power tool if you will build your own cards.
+**The short answer:** the best Readwise alternative depends on why you are looking. If you want to be quizzed on what you read rather than shown your highlights again, REPS, the app we make, is free and fits readers on iPhone or iPad, and Prismo does something similar from short notes you write, including on Android. If you want to keep your highlights but pay less or nothing, Screvi is a simpler highlight review app, and Glasp is a free highlighter. If you want questions on your highlights and notes, RemNote turns them into flashcards. If you want an AI library of articles, videos and podcasts, Recall has quizzes on its paid plan. Anki is the free choice if you will write your own flashcards, and Instapaper is the simple read-it-later option if Reader was the part you used. Readwise itself is still the strongest choice if you highlight heavily and want every highlight collected and resurfaced.
 
-Best Readwise Alternatives of 2026
+Facts checked on 15 December 2026 on each app's own website, help pages, pricing page or App Store listing. The links are in each entry. Features and prices change.
 
-REPS
+Best for, at a glance
 
-Readwise
+- **REPS:** best for readers on iPhone or iPad who want to be quizzed on what they save, free.
+- **RemNote:** best for turning notes, PDFs and highlights into flashcards.
+- **Recall:** best for an AI library of saved articles, videos and podcasts.
+- **Prismo:** best for quizzes from a few lines you write about what you read, including on Android.
+- **Screvi:** best for Readwise-style highlight review at a lower price.
+- **Glasp:** best free highlighter for the web, PDFs, YouTube and Kindle.
+- **Anki:** best free option if you will write your own flashcards.
+- **Instapaper:** best simple read-it-later app if you mainly used Reader.
 
-Matter
+Readwise is good at what it does: it imports highlights from Kindle, Apple, Kobo and 40+ sources and brings them back in a Daily Review ([Readwise pricing](https://readwise.io/pricing)). People usually look for an alternative for one of three reasons: they see their highlights again but still cannot recall the ideas, they want to pay less, or they mainly used Reader as a read-it-later app.
 
-Notion
+Seeing a highlight again is not the same as recalling it. In studies, students who practised recalling what they had read remembered more a week later than students who reread it.1 Readwise's own Mastery feature addresses this by turning a highlight into a question-and-answer or fill-in-the-blank card, which you set up yourself ([Readwise Mastery guide](https://docs.readwise.io/highlights/guides/mastery)).
 
-Anki
+We built REPS, so this comparison is not neutral. It is meant to be fair: each app gets a "best for", a real drawback, and a link to its own site so you can check the facts.
 
-Key takeaways
+How we judged
 
-- REPS is the pick if you want it done for you: save anything and it builds the recall, then serves it back as a daily game.
-- Readwise is the deepest all-in-one and worth it if you highlight heavily, at roughly $120 a year.
-- Matter is the cheaper read-and-listen pick; Notion is best for filing, not remembering; Anki is the free power tool if you will build your own cards.
+## How we judged them
 
-We built REPS, so read this knowing we have a horse in the race. We are also long-time Readwise users, and we rate it a genuinely good product. This is not a hit piece. Most "alternatives" roundups pretend the incumbent is secretly bad so the writer's pick can win. Readwise is not bad. It is very good, and for a lot of people it is the right answer.
+We kept apps a Readwise user might realistically switch to, and asked four questions of each:
 
-But people search for alternatives for real reasons, and the two we hear most are money and effort. The full Readwise bundle lands around $120 a year, and on Reddit the line "is it really worth $120 a year?" comes up again and again. And Readwise, at its best, still leans on you: you have to highlight consistently for the whole thing to pay off. If either of those is your friction, there are honest options. Here they are, with the tradeoffs named.
+- **Does it test you, or show you things again?** Recalling an idea is what makes it last.
+- **Does review timing adapt to your answers?** What you miss should come back sooner, and what you know later.
+- **Who does the work?** Some apps write the questions for you, some work from highlights you made, and some leave every card to you.
+- **What does it cost, and where does it run?** Free tier and paid price, compared with Readwise, and whether it works on your devices.
+
+Every fact about another app comes from that company's own website, help pages, pricing page or App Store listing, checked on 15 December 2026. Where a company does not publish a detail, we leave it out rather than guess.
 
 At a glance
 
-## The alternatives at a glance
+## Eight Readwise alternatives compared
 
-| App | Best at | Price | Tests recall? | Does it for you? |
-| --- | --- | --- | --- | --- |
-| REPS | Save anything and play to remember it | Free | Yes, as a daily game | Yes. Save it, REPS does the rest |
-| Readwise + Reader | All-in-one reading and recall on your highlights | ~$120/yr (Full); Lite from ~$5.59/mo | Yes, via Mastery (opt-in) | Partly. You highlight; it resurfaces |
-| Matter | Reading and listening, best audio | Free tier; premium ~$8/mo or ~$60/yr | No | No |
-| Notion | Organizing and filing everything | Free; paid from ~$10/member/mo | No | No, you build the system |
-| Anki | Deep scheduling and control, free | Free (iOS app is a one-time purchase) | Yes | No, you make every card |
+| App | Best for | Who writes the questions or reviews | Review timing adapts to your answers? | Platforms | Price (free tier and paid) | Main drawback |
+| --- | --- | --- | --- | --- | --- | --- |
+| REPS | Being quizzed on what you save, as a daily game | REPS, from what you save | Yes, spaced repetition in a short daily session | iPhone and iPad app, plus Chrome extension for saving | Free, with no paid plan | No Android app or web app, no export yet, and no Kindle or Readwise highlight import |
+| RemNote | Turning notes and PDFs into flashcards | You, in your notes, or RemNote's AI when you ask | Yes, spaced repetition, with FSRS available | Desktop, iOS and Android | Free plan; Pro $8 a month, $96 billed yearly; Pro + AI Tutor $18 a month, $216 billed yearly | A full note-taking system to learn |
+| Recall | An AI library of saved articles, videos and podcasts | Recall's AI, when you generate a quiz for a saved item, or you | Yes, for questions scheduled for review | Web, iOS, Android, and Chrome, Safari, Edge and Firefox extensions | Free plan with 10 AI summaries a month; Plus $10 a month billed yearly | Quizzes and spaced repetition are on Plus |
+| Prismo | Quizzes from a few lines you write about what you read | Prismo, from your notes | Yes, short quizzes come back over days and weeks | iPhone, iPad and Android | Free to start; Premium subscription | You write or dictate a note about what you read |
+| Screvi | Readwise-style highlight review for less | No questions: it brings your highlights back | Daily review brings highlights back at intervals | iOS, Android, web and browser extension | 14-day free trial; $6.99 a month, $59.99 a year, or $299 lifetime | Reviews highlights rather than asking you questions |
+| Glasp | Free highlighting on the web, PDFs, YouTube and Kindle | No questions: you review your highlights | Not stated | Chrome, Safari, Edge and Firefox extensions; iPhone, iPad and Android apps | Free plan; Pro $12.50 a month, $150 billed yearly; Unlimited $30 a month, $360 billed yearly | A highlighter, not a quiz app; highlights are public by default |
+| Anki | Writing your own flashcards, free | You | Yes, SM-2 by default, with FSRS as an option | Windows, Mac, Linux, AnkiWeb; AnkiDroid on Android; AnkiMobile on iPhone and iPad | Free on computer, web and Android; AnkiMobile $24.99 on the US App Store | You write every card yourself |
+| Instapaper | Simple read-it-later, instead of Reader | No questions or review | No | Web, iOS and Android | Free; Premium $5.99 a month or $59.99 a year | Saves and organizes articles but does not bring them back for review |
+| Readwise (for reference) | Heavy highlighters | You, when you turn a highlight into a Mastery card | Daily Review resurfaces highlights; Mastery cards use Readwise's own spacing | Reader: web, desktop, iOS, Android and browser extensions | No free plan after a 30-day trial; Full $9.99 a month, billed yearly; Highlights only $7.99 a month, billed yearly; Highlights Lite $5.59 a month, billed yearly | Daily Review shows highlights again rather than asking questions, unless you make Mastery cards |
 
-Prices are what we found on each product's live pages in 2026 and can change. Check the current plan before you buy.
+Prices checked on 15 December 2026. Prices can vary by country and change over time; check each app's own page before you buy.
 
-The incumbent
+The apps
 
-## Is Readwise worth it, or should you switch?
+## The eight alternatives, one by one
 
-Here is where Readwise genuinely beats everything else, us included. Its highlight-sync network is the deepest in the category: Kindle, Apple Books, PDFs, articles, tweets, all funneled into one place, and it syncs back out to Notion, Obsidian, and the rest. Readwise Reader is a real all-in-one inbox for articles, newsletters, RSS, EPUBs, and YouTube transcripts, and even people who complain about the price tend to admit it is the best reading surface they have used.
+Best for being quizzed, free
 
-And it does test recall. Its **Mastery** feature turns your highlights into active-recall questions and cloze prompts on a spaced schedule. So the honest wedge is not that Readwise cannot make you remember. It is a matter of degree and default. Out of the box the daily experience is passive resurfacing of highlights you already made; Mastery is a layer you opt into and set up yourself. It works on highlights, so the quality of your recall depends on the quality of your highlighting habit. If that habit is strong, Readwise is hard to beat. If it is not, you are paying full price for a system you are not fully using.
+### REPS: questions written for you from what you save
 
-Reader
+**Best for:** readers on iPhone or iPad who are leaving Readwise because they want to be quizzed on what they read, and want it free.
 
-## Readwise Reader alternatives, if the inbox is what you use
+REPS is free, with no paid plan. Instead of importing highlights, you save the article or link, a PDF, a photo of a book page, or your own notes, from the iPhone or iPad app or the Chrome extension. REPS pulls out the ideas worth keeping and gives you a written summary you can read back. It turns what you save into quizzes and brings them back over the following days and weeks, timed with spaced repetition, as a short daily session played as a game ([REPS facts](https://www.getreps.io/facts)). An imported Goodreads reading list turns into quizzes. A Substack newsletter you read on the web can be saved like any other link.
 
-Some people looking for a Readwise alternative really mean Readwise Reader, the all-in-one inbox for articles, newsletters, RSS, EPUBs, and YouTube transcripts. The Full Readwise bundle costs $9.99 a month, billed yearly, so the real question is whether you need all of it. If you just want a calm place to save and read, Matter and Instapaper are the honest alternatives.
+**Main drawback:** REPS does not connect to or import from Kindle or Readwise, so your existing highlights do not come across. It is for iPhone and iPad, plus a Chrome extension for saving, with no Android app and no web app, and you cannot export your library yet. See [REPS vs Readwise](https://www.getreps.io/compare/reps-vs-readwise).
 
-If the real problem is that you forget what you saved, REPS is a different kind of answer. It is free, saves articles, videos, podcasts, and PDFs, pulls out the core ideas, and brings them back as a quick daily game on iPhone and iPad. It is not a reading inbox and does not try to be one. For the wider read-later field, see our [read it later app guide](https://www.getreps.io/features/read-it-later).
+Best for flashcards from your notes
 
-The alternatives
+### RemNote: turn notes and PDFs into flashcards
 
-## Our pick, and the honest alternatives
+**Best for:** people who want to study their notes and PDFs with spaced-repetition flashcards.
 
-We will start with REPS, since it is what we built and our pick for this use case, then go through every alternative and name exactly where it beats us.
+RemNote lets you make spaced-repetition flashcards directly in your notes, and its AI flashcard maker builds cards from notes, PDFs or slides ([RemNote spaced repetition](https://www.remnote.com/feature/spaced-repetition)). It runs on desktop, iOS and Android. The free plan includes unlimited notes and flashcards; Pro is $8 a month, $96 billed yearly, and Pro + AI Tutor is $18 a month, $216 billed yearly ([RemNote pricing](https://www.remnote.com/pricing)).
 
-Our pick, done for you
+**Choose it if:** you want to turn what you read into cards you review. **Main drawback:** it is a full note-taking system to learn.
 
-### REPS
+Best AI library for saved content
 
-**Where REPS fits:** REPS is for the person who wants Readwise's outcome, actually remembering what they read, without the highlighting discipline or the deck-building. You save the whole thing: an article, a YouTube video, a podcast, a book. REPS pulls out what is worth keeping and **builds the cards for you**, then serves them back as quick daily games. No highlighting to keep up, no decks to make by hand, no system to design. You save; REPS makes the cards and does the rest.
+### Recall: summaries, chat and quizzes on what you save
 
-The remembering is the part we care about most, and we made it feel like play instead of homework. Instead of a review queue you dread, you get short daily rounds, crosswords, and recall challenges built from your own saved content. Everything you save also grows into a **Second Brain**, a visual map of what you know and how it connects. It works across what you read, watch, and listen to, because remembering should not care where the idea came from.
+**Best for:** people who save articles, videos and podcasts and want an AI knowledge base.
 
-To be fair to the rest of this list: REPS does not have Reader's all-in-one inbox, and we do not sync the huge range of highlight sources Readwise does. If your workflow is built on Kindle highlights flowing into Obsidian, stay where you are. REPS is the better pick when you want less work, not more control.
+Recall saves articles, YouTube videos, podcasts and PDFs, and summarizes and organizes them, on the web, iOS and Android, with extensions for Chrome, Safari, Edge and Firefox ([Recall](https://www.recall.it/)). To make a quiz, you open a saved item and choose Generate quiz; with Schedule for review on, the questions join its spaced-repetition cycle ([Recall quiz docs](https://docs.recall.it/deep-dives/quiz-and-spaced-repetition)). The free plan includes 10 AI summaries a month; Plus, at $10 a month billed yearly, adds quiz and spaced repetition ([Recall pricing](https://www.recall.it/pricing)).
 
-Save an article, video, or book. REPS builds the recall for you.
+**Choose it if:** you want summaries and chat across everything you save. **Main drawback:** quizzes and spaced repetition are on the paid Plus plan. See [Best Recall alternatives](https://www.getreps.io/compare/best-recall-alternatives).
 
-Cheaper, best for audio
+Best for notes you write about what you read
 
-### Matter
+### Prismo: quizzes from a few lines in your own words
 
-**What it is genuinely great at:** Matter is the best pure reading-and-listening app in this set. Its text-to-speech is the standout, turning articles and newsletters into a real listenable playlist, and its free tier is generous enough that a lot of people never pay. The typography and newsletter handling are lovely.
+**Best for:** people who like to write or dictate a few lines about what they read, including on Android.
 
-**Where it falls short if you want to remember:** Matter is a read-and-listen app, not a recall app. There is no quizzing, no spaced schedule, nothing that tests you later. It gets content in beautifully and helps you consume it, then the remembering is on you. Historically it has been strongest on iPhone, iPad, and web.
+With Prismo, you type or dictate a few lines, or add a photo of a page or a PDF. Prismo organizes what you wrote and quizzes you on it; short quizzes written from your notes come back over days and weeks ([Prismo](https://prismo-app.com/)). It runs on iPhone, iPad and Android. Prismo is free to start, with a Premium subscription ([Prismo on the App Store](https://apps.apple.com/us/app/prismo-remember-all-you-learn/id6759450471)).
 
-Best for organizing
+**Choose it if:** writing a short note after reading suits you, or you use Android. **Main drawback:** it starts from a note you write about what you read.
 
-### Notion
+Best similar highlight review
 
-**What it is genuinely great at:** flexibility. Notion bends into whatever shape you want, has a generous free tier, and is the "second brain" a lot of people already live in. If your goal is to file, tag, and cross-link everything you read, few things touch it.
+### Screvi: highlight review at a lower price
 
-**Where it falls short if you want to remember:** Notion stores; it does not test. There is no spaced repetition, no recall engine, nothing that brings a note back before you forget it. It is a filing cabinet, and you are the librarian. That is the whole reason it makes such a clean contrast with a recall tool: Notion is where knowledge goes to sit, not where it comes back.
+**Best for:** people who like Readwise's daily highlight review and want a simpler tool for less.
 
-Free power tool
+Screvi imports highlights from Kindle, Kobo, Apple Books and more, and brings them back in a daily review, in the app or by email ([Screvi](https://screvi.com/), [Screvi pricing](https://screvi.com/pricing)). It works on iOS, Android, web and a browser extension. There is a 14-day free trial; plans are $6.99 a month, $59.99 a year, or $299 for lifetime access.
 
-### Anki
+**Choose it if:** highlight review works for you and price is the issue. **Main drawback:** like Readwise's Daily Review, it brings highlights back rather than asking you questions.
 
-**What it is genuinely great at:** Anki is the deepest recall engine here and it is free and open source. Its scheduler, including the modern FSRS forgetting-curve model, is more capable and more tunable than almost anything else, and the community deck and add-on ecosystem is enormous. For medicine, languages, and anyone who wants total control, it is still the standard, and often the right call.
+Best free highlighter
 
-**Where it falls short for this use case:** you make every card by hand. Nothing in Anki turns an article or a video into cards for you, and the setup and interface are famously steep. The most common Reddit complaint from people trying to leave is some version of "I spend more time making cards than studying." If you are leaving Readwise partly to do *less* manual work, plain Anki can be a step in the wrong direction.
+### Glasp: free highlighting, including Kindle
 
-From the community
+**Best for:** people who want to keep highlighting the web, PDFs, YouTube and Kindle for free.
 
-## What people on Reddit actually recommend
+Glasp is a free social web and PDF highlighter. It imports highlights from Kindle, Medium, Instapaper and more, and lets you review them daily ([Glasp](https://glasp.co/)). Highlighting is free, and paid plans raise the limits on its AI features: Pro is $12.50 a month, $150 billed yearly, and Unlimited is $30 a month, $360 billed yearly. Highlights are public by default, and on every plan you can keep any web page's highlights private ([Glasp pricing](https://glasp.co/pricing)).
 
-When you read past the SEO listicles, the real conversations are more grounded. The recurring Readwise question is bluntly about price: threads titled around "convince me to stay with paid Readwise Reader" and "is it really worth $120 a year?" show up regularly, and the usual verdict is that Reader is polished but hard to justify at full price. On the Anki side, the community reflex to anyone asking for an alternative is "what specifically don't you like about Anki?", followed by honest talk about its learning curve and manual card-making.
+**Choose it if:** you want to keep highlighting for free. **Main drawback:** it is a highlighter rather than a quiz app.
 
-![A real r/readwise post from a paid Reader user saying $120 a year is hard to justify](https://www.getreps.io/compare/assets/readwise-120-reddit.png)
+Best free option for your own flashcards
 
-Real thread, r/readwise: a paid Reader user says $120 a year is hard to justify. [View thread](https://www.reddit.com/r/readwise/comments/1oblyn1/convince_me_to_stay_with_paid_readwise_reader/)
+### Anki: free flashcards with full control
 
-![A real r/Anki post asking about alternatives and AI tools that generate flashcards for you](https://www.getreps.io/compare/assets/reddit-anki-alternatives.png)
+**Best for:** people who will write their own flashcards and want full control, for free.
 
-Real thread, r/Anki: a longtime user asks for a slicker alternative, and about AI tools that build the cards for you. [View thread](https://www.reddit.com/r/Anki/comments/1g0h2l4/anki_alternatives_autumn_2024/)
+Anki schedules each card for when you are most likely to forget it, based on how you rated your recall ([Anki](https://apps.ankiweb.net/)). The computer version is free on Windows, Mac and Linux, AnkiDroid for Android is free, and AnkiMobile for iPhone and iPad costs $24.99 on the US App Store ([AnkiMobile on the App Store](https://apps.apple.com/us/app/ankimobile-flashcards/id373493387)).
 
-There is also a large, upvoted camp that pushes back on the whole premise: read to learn now, they say, and stop stressing about remembering every line. We actually like that take. It is why REPS is built to feel calm and playful instead of guilt-tripping you about everything you have forgotten. A few real threads worth reading yourself:
+**Choose it if:** you want free and powerful, and will write the cards. **Main drawback:** turning highlights or chapters into good cards takes time. See [Best Anki alternatives](https://www.getreps.io/compare/best-anki-alternatives).
 
-- ["Convince me to stay with paid Readwise Reader"](https://www.reddit.com/r/readwise/comments/1oblyn1/convince_me_to_stay_with_paid_readwise_reader/) r/readwise, the $120/year question
-- ["How to retain what you've read for longer durations"](https://www.reddit.com/r/books/comments/189u586/how_to_retain_what_youve_read_for_longer_durations/) r/books, the core "why don't I remember this" thread
-- ["Anki alternatives? (Autumn 2024)"](https://www.reddit.com/r/Anki/comments/1g0h2l4/anki_alternatives_autumn_2024/) r/Anki, the honest alternatives discussion
+Best simple read-it-later app
 
-These are real, unedited threads. We screenshot them and link them so you can read the full discussion and judge the consensus yourself.
+### Instapaper: if Reader was the part you used
+
+**Best for:** people who mainly used Readwise's Reader to save and read articles.
+
+Instapaper saves articles, videos and other pages and syncs them across web, iOS and Android. Saving is free; Premium, at $5.99 a month or $59.99 a year, adds full-text search, a PDF reader, a permanent archive and unlimited notes ([Instapaper Premium](https://www.instapaper.com/premium)).
+
+**Choose it if:** you want a simple place to read later. **Main drawback:** it does not bring articles back for review or quiz you. See [Read it later apps, compared](https://www.getreps.io/features/read-it-later).
+
+Stay or switch
+
+## When to stay with Readwise
+
+Stay with Readwise if you highlight heavily across Kindle and other apps, want every highlight collected, searchable and exportable to Notion or Obsidian, and are happy to pay for it. Readwise is free for the first 30 days; Full, with Reader and Highlights, is $9.99 a month billed yearly, Highlights only is $7.99 a month, billed yearly, and Highlights Lite is $5.59 a month, billed yearly ([Readwise pricing](https://readwise.io/pricing)). If your complaint is that you see highlights again but cannot recall the ideas, try Mastery first, or look at an app that asks you questions.
+
+### Research sources (1)
+
+1. Roediger & Karpicke (2006). Test-enhanced learning. *Psychological Science*. [doi.org/10.1111/j.1467-9280.2006.01693.x](https://doi.org/10.1111/j.1467-9280.2006.01693.x)
+
+Decide
+
+## Which one should you choose?
+
+- **You highlight heavily and want every highlight collected and resurfaced:** stay with Readwise.
+- **You use an iPhone or iPad and want to be quizzed on what you save, free:** REPS.
+- **You want flashcards from your notes and PDFs:** RemNote.
+- **You want an AI library of articles, videos and podcasts:** Recall, with Plus for quizzes.
+- **You like writing a few lines about what you read, or you use Android:** Prismo.
+- **You like highlight review but want to pay less:** Screvi.
+- **You want free highlighting, including Kindle:** Glasp.
+- **You will write your own flashcards and want it free:** Anki.
+- **You mainly used Reader to save and read articles:** Instapaper.
 
 FAQ
 
-## Frequently asked questions
+## Frequently asked
 
-### Is Readwise worth $120 a year?
+### What is the best Readwise alternative?
 
-If you highlight heavily across Kindle, articles, and PDFs, and you want one place that pulls all of it together, Readwise Full is worth it. The Reader inbox and Mastery recall are genuinely good. The catch is the full bundle runs around $120 a year, and Readwise has no permanent free tier. If you highlight lightly, or you want recall without doing the highlighting yourself, other options do the job.
-
-### What is the cheapest Readwise alternative?
-
-Matter is the cheapest paid alternative in this set, with premium around $8 a month or $60 a year, and it has a genuinely generous free tier for saving and reading. Anki is free on desktop and Android (the iOS app is a one-time purchase, not a subscription). Notion has a free tier too. Readwise Lite starts lower at around $5.59 a month annually, but it drops the Reader inbox that most people want Readwise for.
+It depends on why you are looking. To be quizzed on what you read, free, on iPhone or iPad, REPS. To turn notes and PDFs into flashcards, RemNote. For highlight review at a lower price, Screvi. For free highlighting, Glasp. For free flashcards you write yourself, Anki.
 
 ### Is there a free alternative to Readwise?
 
-Yes. Anki is free and open source, with a deep spaced repetition scheduler, but you build every card by hand. Matter has a generous free tier for saving and reading, though its recall features are limited. Notion is free to organize your notes, but it does not test your recall at all. Readwise itself has no permanent free tier beyond a 30-day trial.
+Yes. REPS is free, with no paid plan, and turns what you save into quizzes, on iPhone and iPad. Glasp is free for highlighting, including Kindle highlights. Anki is free on computer, web and Android if you will write your own flashcards, though AnkiMobile for iPhone and iPad costs $24.99 on the US App Store. RemNote and Recall have free plans.
 
-### Readwise vs Matter: which is better?
+### What is the cheapest Readwise alternative?
 
-They solve slightly different problems. Matter is the better pure reading app, with the best audio and text-to-speech in this set and a generous free tier, so it is ideal if you want to read and listen. Readwise Reader is the broader all-in-one inbox, and Readwise adds real recall through its Mastery feature. Pick Matter to read and listen cheaply. Pick Readwise if you want the widest sync and to actively be tested on your highlights.
+The cheapest options are the free ones: REPS, which is free with no paid plan, Glasp's free plan, and Anki on computer, web and Android. Among paid highlight review apps, Screvi is $59.99 a year.
 
-### Does REPS import your Readwise highlights?
+### Is there a Readwise alternative that quizzes you?
 
-Not today. REPS works differently: instead of importing highlights you made, you save the whole thing (an article, a video, a podcast) and REPS pulls out what is worth remembering for you, then turns it into quick daily games. There is no highlighting discipline to keep up. If your entire library already lives in Readwise highlights and you want to keep it that way, Readwise is the better fit.
+Yes. REPS writes quizzes from what you save and brings them back with spaced repetition. Prismo writes quizzes from short notes you write. RemNote and Recall can generate questions with AI when you ask; Recall's quizzes are on its Plus plan. Readwise itself can quiz you through Mastery cards that you set up from your highlights.
 
-The verdict
+### Is Readwise worth it?
 
-## How to choose
+Yes, if you highlight heavily and want every highlight collected, resurfaced and exported. Readwise has no free plan after its 30-day trial; Full is $9.99 a month billed yearly. If you rarely highlight, or want to be asked questions rather than shown highlights, another app may fit better.
 
-Stay on Readwise
+### Does REPS import your Readwise or Kindle highlights?
 
-if you highlight constantly and want the widest sync plus the all-in-one Reader inbox. **Nothing else here syncs as widely.**
+No. REPS does not connect to or import from Readwise or Kindle. You save each item yourself, such as an article, a PDF or a photo of a book page, or import a reading list from a Goodreads export.
 
-Pick Matter
+### Which Readwise alternatives work on Android?
 
-if you mostly want to read and listen, love great audio, and want a real free tier. **The cheapest good pick here.**
+RemNote, Recall, Prismo, Screvi, Glasp, Anki (through AnkiDroid) and Instapaper list Android apps. REPS is for iPhone and iPad, plus a Chrome extension for saving; there is no Android app.
 
-Pick Notion
+Related
 
-if your goal is to organize and file, and you are fine being the one who remembers. **Best filing cabinet, not a recall tool.**
+## Related comparisons
 
-Pick Anki
-
-if you want maximum scheduling control, want it free, and you will build your own cards. **The deepest free power tool.**
-
-Pick REPS
-
-if you want to save anything you read, watch, or hear, skip the busywork, and make remembering a daily game. **Save it, never lose it.**
+- [Best apps to remember what you read](https://www.getreps.io/compare/best-apps-to-remember-what-you-read)
+- [Best spaced repetition apps](https://www.getreps.io/compare/best-spaced-repetition-apps)
+- [REPS vs Readwise](https://www.getreps.io/compare/reps-vs-readwise)
+- [Best Recall alternatives](https://www.getreps.io/compare/best-recall-alternatives)
+- [Read it later apps, compared](https://www.getreps.io/features/read-it-later)
 
 ![Mike McGraw, founder of REPS](https://www.getreps.io/compare/assets/mike-mcgraw.jpg)
 
@@ -180,7 +216,7 @@ Mike McGraw
 
 Founder, REPS
 
-I started building REPS after realizing I could not remember most of what I read. I use the apps on this list myself, and I write these comparisons to be the honest rundown I wish I had had.
+Mike McGraw is the founder of REPS. Every claim about another app on this page links to that app's own site, so you can check it.
 
 ## Start remembering what you read.
 
