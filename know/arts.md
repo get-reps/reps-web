@@ -2,55 +2,55 @@ Source: https://www.getreps.io/know/arts
 
 [Know](https://www.getreps.io/know)
 
-# Arts: 10 ideas everyone should know
+# Arts: 10 things everyone should know
 
 You don't need an art degree to enjoy a painting, a film or a play, but a few ideas make them far more fun to look at. Here are ten that turn up in galleries, cinemas and theatres everywhere. Most you've heard of, and a few will surprise you.
 
-1. ## The golden ratio
+1. ## The Mona Lisa
 
-   The golden ratio is a number, about 1.618, with a curious property: cut a square off a rectangle in that proportion and the piece left over has the same shape again. For centuries it has been praised as a key to beauty, and claims that the Parthenon or the Mona Lisa were built on it are everywhere. Most of these claims are doubtful: nothing in Leonardo's own writings supports the Mona Lisa story. Some modern artists did use it on purpose. Salvador Dalí painted The Sacrament of the Last Supper on a canvas shaped as a golden rectangle, and the architect Le Corbusier built a system of proportions around it.
-
-   Read more: [Wikipedia, "Golden ratio"](https://en.wikipedia.org/wiki/Golden_ratio)
-2. ## Linear perspective
-
-   Why do railway tracks seem to meet in the distance? Things look smaller the farther away they are, so parallel lines appear to close in toward a single vanishing point on the horizon. Linear perspective is the drawing method that copies this, and it lets a flat picture feel deep. Artists in Renaissance Florence worked out its rules in the early 1400s. The architect Filippo Brunelleschi showed it off with a painting of the city's Baptistery: viewers looked through a small hole in the back of the panel, and when a mirror was raised, the painted building lined up with the real one. Leon Battista Alberti wrote the method down soon after.
-
-   Read more: [Wikipedia, "Perspective (graphical)"](https://en.wikipedia.org/wiki/Perspective_(graphical%29)
-3. ## The rule of thirds
-
-   Imagine two lines across a picture and two lines down it, dividing it into nine equal boxes. The rule of thirds says the picture usually looks better if the main subject sits on one of those lines, or where two of them cross, instead of in the dead centre: a horizon along the lower line, a face at one of the crossings. It feels like modern photography advice, and phone cameras can show the grid on screen, but the phrase was first written down in 1797 by the English artist John Thomas Smith, in a book about painting landscapes. Like most rules in art, it works best once you know when to break it.
-
-   Read more: [Wikipedia, "Rule of thirds"](https://en.wikipedia.org/wiki/Rule_of_thirds)
-4. ## Impressionism
-
-   In the 1870s a group of painters in France, including Claude Monet, Pierre-Auguste Renoir and Camille Pissarro, broke the rules of the official art world. They painted ordinary scenes, often outdoors, with quick, visible brushstrokes, trying to catch light as it changed. Critics were not impressed. In 1874 the critic Louis Leroy borrowed the title of Monet's painting Impression, Sunrise to mock the whole group in a joke review. The painters kept the name. Stand close to one of Monet's water-lily paintings and you see a mess of dabs; step back and it shimmers like a real pond. Today they are among the most loved paintings in the world.
-
-   Read more: [Wikipedia, "Impressionism"](https://en.wikipedia.org/wiki/Impressionism)
-5. ## Chekhov's gun
-
-   "If a gun hangs on the wall in the first act, it must be fired by the last." That is the popular version of advice the Russian writer Anton Chekhov gave young playwrights in several letters. His point was about cutting: every element of a story should be necessary, and anything that won't matter should go. Today the phrase is also used for a related trick, a detail planted early that pays off later. In The Shawshank Redemption, a small rock hammer appears early on, and only at the end do we learn why it mattered. Once you know the rule, you'll start spotting the guns on the wall in every film you watch.
-
-   Read more: [Wikipedia, "Chekhov's gun"](https://en.wikipedia.org/wiki/Chekhov%27s_gun)
-6. ## The hero's journey
-
-   A young person leaves an ordinary home, is called to adventure, meets a mentor, faces trials, wins a decisive battle and comes home changed. That is the hero's journey, a pattern the American scholar Joseph Campbell found in myths around the world and set out in his 1949 book The Hero with a Thousand Faces. He borrowed its other name, the monomyth, from the novelist James Joyce. Hollywood took note: George Lucas has said he deliberately built Star Wars on it, and countless films have followed. Once you see the pattern, it's hard to unsee. Harry Potter, The Lion King and The Lord of the Rings all walk much of the same path.
-
-   Read more: [Wikipedia, "Hero's journey"](https://en.wikipedia.org/wiki/Hero%27s_journey)
-7. ## Breaking the fourth wall
-
-   A stage set usually has three walls: left, right and back. The fourth wall is the invisible one at the front, between the actors and the audience. In 1758 the French writer Denis Diderot told actors to imagine a huge wall there and to behave as if the curtain had never risen. Most plays and films still work that way: the characters act as if we aren't watching. Breaking the fourth wall is when a character turns and talks to us directly, as Ferris Bueller does in Ferris Bueller's Day Off, or as the heroine of Fleabag does throughout the series. It makes the audience feel like an accomplice.
-
-   Read more: [Wikipedia, "Fourth wall"](https://en.wikipedia.org/wiki/Fourth_wall)
-8. ## Duchamp's Fountain
-
-   In April 1917 an ordinary porcelain urinal, signed "R. Mutt", was entered in an art exhibition in New York under the title Fountain. It was never put on display, and a photograph of it became famous instead. The artist behind it, Marcel Duchamp, called such works "readymades": everyday objects that become art because an artist chooses them. That question, what makes something art, has shaped art ever since. In 2004 a poll of 500 British art professionals named Fountain the most influential artwork of the 20th century, ahead of Picasso. The original was lost; the versions in museums are copies Duchamp approved decades later.
-
-   Read more: [Wikipedia, "Fountain (Duchamp)"](https://en.wikipedia.org/wiki/Fountain_(Duchamp%29)
-9. ## The theft that made the Mona Lisa famous
-
-   Today the Mona Lisa is the most famous painting in the world, but in 1910 it was simply one admired work among many at the Louvre in Paris. Then, one morning in August 1911, it vanished. A handyman who had worked at the museum had walked out with it under his clothes. Newspapers everywhere printed its face, and crowds queued just to stare at the empty space on the wall. The painting turned up in Florence two years later, when the thief tried to sell it. By then everyone knew Leonardo da Vinci's smiling woman, and she has drawn crowds ever since.
+   The Mona Lisa is the most famous painting in the world: a portrait of a woman with a faint, hard-to-read smile, painted by Leonardo da Vinci in the early 1500s. It hangs in the Louvre museum in Paris, behind thick glass, and it is smaller than most visitors expect. For centuries it was one admired painting among many. Then, in August 1911, a handyman who had worked at the museum walked out with it under his clothes. Newspapers everywhere printed its face, and crowds queued just to stare at the empty space on the wall. It was found in Florence two years later, and it has drawn crowds ever since.
 
    Read more: [Wikipedia, "Mona Lisa"](https://en.wikipedia.org/wiki/Mona_Lisa)
+2. ## The primary colours
+
+   Every child with a paint box learns it: red, yellow and blue are the primary colours, the three you cannot make by mixing others. Put two together and you get the rest. Blue and yellow make green, red and yellow make orange, red and blue make purple. Painters have built whole pictures from little more than these three and some white. Screens play the same game with a different trio. Look very closely at a phone and every colour you see is made of tiny red, green and blue lights.
+
+   Read more: [Wikipedia, "Primary color"](https://en.wikipedia.org/wiki/Primary_color)
+3. ## William Shakespeare
+
+   William Shakespeare was an English playwright who wrote about 400 years ago, and no writer in English is better known. His plays include Romeo and Juliet, the story of two young lovers from families that hate each other; Hamlet, with its famous line "To be, or not to be, that is the question"; and Macbeth, a tale of ambition and murder. They are still staged and filmed all over the world, and retold in new settings: West Side Story is Romeo and Juliet in New York. Even people who have never seen a play of his quote him without knowing it.
+
+   Read more: [Wikipedia, "William Shakespeare"](https://en.wikipedia.org/wiki/William_Shakespeare)
+4. ## Vincent van Gogh
+
+   Vincent van Gogh was a Dutch painter whose thick, swirling brushstrokes are recognised at a glance. The Starry Night shows a village under a sky that seems to roll like the sea, and his sunflowers glow in every shade of yellow. In his lifetime almost nobody wanted them. He sold very few paintings, depended on his brother for money and died in 1890 at just 37. Fame came later, and it came in full: his paintings now sell for tens of millions and draw long queues wherever they are shown.
+
+   Read more: [Wikipedia, "Vincent van Gogh"](https://en.wikipedia.org/wiki/Vincent_van_Gogh)
+5. ## Michelangelo and the Sistine Chapel
+
+   Michelangelo was an Italian artist of the Renaissance who thought of himself as a sculptor. His statue of David, carved from a single block of white marble, stands about five metres tall in Florence. Yet his most famous work is a painting: the ceiling of the Sistine Chapel, in the Vatican. He spent about four years on it, from 1508 to 1512, working high up on scaffolding, and covered it with scenes from the Bible. The best known shows God's finger reaching out to touch Adam's, one of the most copied images in the world.
+
+   Read more: [Wikipedia, "Sistine Chapel ceiling"](https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling)
+6. ## Pablo Picasso
+
+   Pablo Picasso, born in Spain in 1881, is the most famous artist of the 1900s. As a boy he could draw like an old master; as a man he spent his life breaking the rules. With his friend Georges Braque he invented Cubism, a style that breaks people and objects into flat, angular shapes, as if seen from several sides at once. That is why a Picasso face can show both eyes and a side-on nose together. His huge black-and-white painting Guernica, made in 1937 after the bombing of a Spanish town, is one of the best-known anti-war images ever made.
+
+   Read more: [Wikipedia, "Pablo Picasso"](https://en.wikipedia.org/wiki/Pablo_Picasso)
+7. ## Monet and Impressionism
+
+   In the 1870s a group of painters in France stopped trying to make pictures look smooth and finished. They worked outdoors, fast, with quick, visible brushstrokes, to catch the light of a single moment before it changed. A critic mocked one of Claude Monet's paintings, Impression, Sunrise, and called the whole group "Impressionists". The name stuck, and so did the style. Monet went on to paint the water lilies in his own garden about 250 times, in every kind of light. Today Impressionist paintings are among the best loved in any museum.
+
+   Read more: [Wikipedia, "Impressionism"](https://en.wikipedia.org/wiki/Impressionism)
+8. ## Beethoven, the deaf composer
+
+   Ludwig van Beethoven, born in Germany in 1770, is one of the most famous composers who ever lived. The four opening notes of his Fifth Symphony, da-da-da-DUM, are known all over the world. In his late twenties his hearing began to fail, and in his last years he was almost completely deaf. He kept composing anyway, hearing the music in his head. His Ninth Symphony, which ends with the "Ode to Joy", was written that way. At its first performance, the story goes, he had to be turned round to see the audience clapping.
+
+   Read more: [Wikipedia, "Ludwig van Beethoven"](https://en.wikipedia.org/wiki/Ludwig_van_Beethoven)
+9. ## The Statue of Liberty, a gift from France
+
+   The most famous statue in the United States is French. The Statue of Liberty was a gift from the people of France, designed by the sculptor Frédéric Auguste Bartholdi. The iron frame hidden inside it was the work of Gustave Eiffel, who later built the Eiffel Tower. The statue crossed the Atlantic in pieces, packed in more than 200 crates, and was unveiled in New York Harbor in 1886. It is made of copper and was once a shiny brown; over about thirty years the weather turned it the soft green everyone knows today.
+
+   Read more: [Wikipedia, "Statue of Liberty"](https://en.wikipedia.org/wiki/Statue_of_Liberty)
 10. ## Kintsugi
 
     When a bowl breaks, most of us glue it and hope nobody notices. Kintsugi, Japanese for "golden joinery", does the opposite. The pieces are mended with lacquer mixed with or dusted in powdered gold, so every crack becomes a shining line. The break isn't hidden; it becomes part of the object's story. One theory is that it began in the late 15th century, when the shogun Ashikaga Yoshimasa sent a broken Chinese tea bowl back to China for repair, and it came back held together with ugly metal staples. Today kintsugi is often used as an image for people too: scars and repaired mistakes can be part of what makes something beautiful.

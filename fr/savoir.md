@@ -14,7 +14,7 @@ Choisissez un sujet et découvrez dix idées à connaître. Chacune est expliqu�
 - [**Histoire** Dix idées d'histoire à connaître, de la pierre de Rosette au mythe du petit Napoléon, expliquées simplement, avec un lien pour aller plus loin.](https://www.getreps.io/fr/savoir/histoire)
 - [**Géographie** Dix idées de géographie à connaître, de la ceinture de feu au point Nemo, expliquées simplement, avec un lien pour aller plus loin.](https://www.getreps.io/fr/savoir/geographie)
 - [**Psychologie** Dix idées de psychologie à connaître, des chiens de Pavlov au gorille invisible, expliquées simplement, avec un lien pour aller plus loin.](https://www.getreps.io/fr/savoir/psychologie)
-- [**Arts** Dix idées sur les arts à connaître, du nombre d'or à la Fontaine de Duchamp, expliquées simplement, avec un lien pour aller plus loin.](https://www.getreps.io/fr/savoir/arts)
+- [**Arts** Dix choses à savoir sur les arts, de la Joconde à Beethoven, expliquées simplement, avec un lien pour aller plus loin.](https://www.getreps.io/fr/savoir/arts)
 - [**Spiritualité** Dix idées spirituelles à connaître, du karma à l'effet de surplomb, expliquées simplement, avec un lien pour aller plus loin.](https://www.getreps.io/fr/savoir/spiritualite)
 - [**Économie** Dix idées d'économie à connaître, de la main invisible à l'effet Veblen, expliquées simplement, avec un lien pour aller plus loin.](https://www.getreps.io/fr/savoir/economie)
 - [**Gastronomie** Dix idées de gastronomie à connaître, de l'umami à l'échange colombien, expliquées simplement, avec un lien pour aller plus loin.](https://www.getreps.io/fr/savoir/gastronomie)

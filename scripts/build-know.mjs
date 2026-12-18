@@ -21,8 +21,11 @@ import { fileURLToPath } from 'node:url';
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 export const ORIGIN = 'https://www.getreps.io';
 export const PACKS_FILE = 'work/topic-starter-packs-261204/packs.json';
-export const PACKS_SHA256 = '1ee21c572accd4af12f91e69e31f447fdd2be53413ad96dc35f7997f73405e16';
+export const PACKS_SHA256 = 'b76b5452d2b3bf0f3e0f954ff3de0ceb9e157427133f743b267d7401a6ab3cef';
 export const LASTMOD = '2026-12-06';
+// Pages whose text changed after LASTMOD (arts: rewritten Arts pack, live in the app 2026-12-18).
+export const LASTMOD_BY_SLUG = { arts: '2026-12-18' };
+const lastmodOf = (slug) => LASTMOD_BY_SLUG[slug] ?? LASTMOD;
 const APP_STORE = 'https://apps.apple.com/app/id6759216018';
 // Rendered text that differs from packs.json on purpose (documented in the file header).
 export const FIXES = [['quelques- unes', 'quelques-unes']];
@@ -82,7 +85,7 @@ export function loadPacks() {
 }
 
 export const urlOf = (lang, slug) => `${ORIGIN}${LANG[lang].base}${slug ? `/${slug}` : ''}`;
-export const frTopicName = (fr) => fr.page.title.replace(/ : 10 idées à connaître \| REPS$/, '');
+export const frTopicName = (fr) => fr.page.title.replace(/ : 10 (?:idées|choses) à connaître \| REPS$/, '');
 export const enTopicName = (en) => en.topic;
 const bare = (title) => title.replace(/ \| REPS$/, '');
 
@@ -247,7 +250,7 @@ ${items}
       <div class="meta-links"><a href="${L.base}">${L.allTopics}</a></div>`;
   const jsonld = [{
     '@context': 'https://schema.org', '@type': 'Article', '@id': `${ORIGIN}${path}#article`, headline: h1, description: fix(p.meta_description),
-    inLanguage: lang, datePublished: LASTMOD, dateModified: LASTMOD, author: { '@id': `${ORIGIN}/#organization` }, publisher: { '@id': `${ORIGIN}/#organization` },
+    inLanguage: lang, datePublished: LASTMOD, dateModified: lastmodOf(pack.slug), author: { '@id': `${ORIGIN}/#organization` }, publisher: { '@id': `${ORIGIN}/#organization` },
     mainEntityOfPage: `${ORIGIN}${path}`, image: `${ORIGIN}/og-card-v3.png`,
   }, crumbs(lang, h1, path)];
   return shell({ lang, title: fix(p.title), description: fix(p.meta_description), path, pair: pairPath, ogType: 'article', jsonld: { '@graph': jsonld.map(({ '@context': _c, ...r }) => r), '@context': 'https://schema.org' }, body, lpVariant: `know_${lang}_${pack.slug}` });
@@ -274,7 +277,7 @@ ${cards}
 function sitemap(files) {
   const rows = files.map((f) => `  <url>
     <loc>${f.url}</loc>
-    <lastmod>${LASTMOD}</lastmod>
+    <lastmod>${f.lastmod ?? LASTMOD}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>${f.index ? '0.8' : '0.7'}</priority>
   </url>`).join('\n');
@@ -298,7 +301,7 @@ export function build() {
     for (const t of topics) {
       const pack = t[lang];
       out[`${base}/${pack.slug}.html`] = topicPage(lang, pack, t[lang === 'en' ? 'fr' : 'en']);
-      urls.push({ url: urlOf(lang, pack.slug) });
+      urls.push({ url: urlOf(lang, pack.slug), lastmod: lastmodOf(pack.slug) });
     }
   }
   out['sitemap-know.xml'] = sitemap(urls);
