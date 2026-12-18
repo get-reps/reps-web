@@ -14,7 +14,7 @@ Pick a topic and get ten ideas everyone should know. Each one is explained in pl
 - [**History** Ten history ideas worth knowing, from the Rosetta Stone to the myth of short Napoleon, each explained in plain English with a link to read more.](https://www.getreps.io/know/history)
 - [**Geography** Ten geography ideas worth knowing, from the Ring of Fire to Point Nemo, each explained in plain English with a link to read more.](https://www.getreps.io/know/geography)
 - [**Psychology** Ten psychology ideas worth knowing, from Pavlov's dogs to the invisible gorilla, each explained in plain English with a link to read more.](https://www.getreps.io/know/psychology)
-- [**Arts** Ten art ideas worth knowing, from the golden ratio to Duchamp's Fountain, each explained in plain English with a link to read more.](https://www.getreps.io/know/arts)
+- [**Arts** Ten things about art worth knowing, from the Mona Lisa to Beethoven, each explained in plain English with a link to read more.](https://www.getreps.io/know/arts)
 - [**Spirituality** Ten spiritual ideas worth knowing, from karma to the overview effect, each explained in plain English with a link to read more.](https://www.getreps.io/know/spirituality)
 - [**Economics** Ten economic ideas worth knowing, from the invisible hand to Veblen goods, each explained in plain English with a link to read more.](https://www.getreps.io/know/economics)
 - [**Food** Ten food ideas worth knowing, from umami to the Columbian exchange, each explained in plain English with a link to read more.](https://www.getreps.io/know/food)

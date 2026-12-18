@@ -9224,67 +9224,67 @@
       "source_report": "125f61fe-00df-4441-8eea-c6833fe5d61f",
       "source_revision": 5,
       "source_line": 1339,
-      "set_title": "Arts: 10 ideas everyone should know",
+      "set_title": "Arts: 10 things everyone should know",
       "slug": "arts",
       "page_url": "getreps.io/know/arts",
       "page": {
-        "title": "Arts: 10 ideas everyone should know | REPS",
-        "meta_description": "Ten art ideas worth knowing, from the golden ratio to Duchamp's Fountain, each explained in plain English with a link to read more.",
+        "title": "Arts: 10 things everyone should know | REPS",
+        "meta_description": "Ten things about art worth knowing, from the Mona Lisa to Beethoven, each explained in plain English with a link to read more.",
         "intro": "You don't need an art degree to enjoy a painting, a film or a play, but a few ideas make them far more fun to look at. Here are ten that turn up in galleries, cinemas and theatres everywhere. Most you've heard of, and a few will surprise you.",
         "paragraphs": [
           {
             "number": 1,
-            "title": "The golden ratio",
-            "text": "The golden ratio is a number, about 1.618, with a curious property: cut a square off a rectangle in that proportion and the piece left over has the same shape again. For centuries it has been praised as a key to beauty, and claims that the Parthenon or the Mona Lisa were built on it are everywhere. Most of these claims are doubtful: nothing in Leonardo's own writings supports the Mona Lisa story. Some modern artists did use it on purpose. Salvador Dalí painted The Sacrament of the Last Supper on a canvas shaped as a golden rectangle, and the architect Le Corbusier built a system of proportions around it.",
-            "read_more_label": "Wikipedia, \"Golden ratio\""
+            "title": "The Mona Lisa",
+            "text": "The Mona Lisa is the most famous painting in the world: a portrait of a woman with a faint, hard-to-read smile, painted by Leonardo da Vinci in the early 1500s. It hangs in the Louvre museum in Paris, behind thick glass, and it is smaller than most visitors expect. For centuries it was one admired painting among many. Then, in August 1911, a handyman who had worked at the museum walked out with it under his clothes. Newspapers everywhere printed its face, and crowds queued just to stare at the empty space on the wall. It was found in Florence two years later, and it has drawn crowds ever since.",
+            "read_more_label": "Wikipedia, \"Mona Lisa\""
           },
           {
             "number": 2,
-            "title": "Linear perspective",
-            "text": "Why do railway tracks seem to meet in the distance? Things look smaller the farther away they are, so parallel lines appear to close in toward a single vanishing point on the horizon. Linear perspective is the drawing method that copies this, and it lets a flat picture feel deep. Artists in Renaissance Florence worked out its rules in the early 1400s. The architect Filippo Brunelleschi showed it off with a painting of the city's Baptistery: viewers looked through a small hole in the back of the panel, and when a mirror was raised, the painted building lined up with the real one. Leon Battista Alberti wrote the method down soon after.",
-            "read_more_label": "Wikipedia, \"Perspective (graphical)\""
+            "title": "The primary colours",
+            "text": "Every child with a paint box learns it: red, yellow and blue are the primary colours, the three you cannot make by mixing others. Put two together and you get the rest. Blue and yellow make green, red and yellow make orange, red and blue make purple. Painters have built whole pictures from little more than these three and some white. Screens play the same game with a different trio. Look very closely at a phone and every colour you see is made of tiny red, green and blue lights.",
+            "read_more_label": "Wikipedia, \"Primary color\""
           },
           {
             "number": 3,
-            "title": "The rule of thirds",
-            "text": "Imagine two lines across a picture and two lines down it, dividing it into nine equal boxes. The rule of thirds says the picture usually looks better if the main subject sits on one of those lines, or where two of them cross, instead of in the dead centre: a horizon along the lower line, a face at one of the crossings. It feels like modern photography advice, and phone cameras can show the grid on screen, but the phrase was first written down in 1797 by the English artist John Thomas Smith, in a book about painting landscapes. Like most rules in art, it works best once you know when to break it.",
-            "read_more_label": "Wikipedia, \"Rule of thirds\""
+            "title": "William Shakespeare",
+            "text": "William Shakespeare was an English playwright who wrote about 400 years ago, and no writer in English is better known. His plays include Romeo and Juliet, the story of two young lovers from families that hate each other; Hamlet, with its famous line \"To be, or not to be, that is the question\"; and Macbeth, a tale of ambition and murder. They are still staged and filmed all over the world, and retold in new settings: West Side Story is Romeo and Juliet in New York. Even people who have never seen a play of his quote him without knowing it.",
+            "read_more_label": "Wikipedia, \"William Shakespeare\""
           },
           {
             "number": 4,
-            "title": "Impressionism",
-            "text": "In the 1870s a group of painters in France, including Claude Monet, Pierre-Auguste Renoir and Camille Pissarro, broke the rules of the official art world. They painted ordinary scenes, often outdoors, with quick, visible brushstrokes, trying to catch light as it changed. Critics were not impressed. In 1874 the critic Louis Leroy borrowed the title of Monet's painting Impression, Sunrise to mock the whole group in a joke review. The painters kept the name. Stand close to one of Monet's water-lily paintings and you see a mess of dabs; step back and it shimmers like a real pond. Today they are among the most loved paintings in the world.",
-            "read_more_label": "Wikipedia, \"Impressionism\""
+            "title": "Vincent van Gogh",
+            "text": "Vincent van Gogh was a Dutch painter whose thick, swirling brushstrokes are recognised at a glance. The Starry Night shows a village under a sky that seems to roll like the sea, and his sunflowers glow in every shade of yellow. In his lifetime almost nobody wanted them. He sold very few paintings, depended on his brother for money and died in 1890 at just 37. Fame came later, and it came in full: his paintings now sell for tens of millions and draw long queues wherever they are shown.",
+            "read_more_label": "Wikipedia, \"Vincent van Gogh\""
           },
           {
             "number": 5,
-            "title": "Chekhov's gun",
-            "text": "\"If a gun hangs on the wall in the first act, it must be fired by the last.\" That is the popular version of advice the Russian writer Anton Chekhov gave young playwrights in several letters. His point was about cutting: every element of a story should be necessary, and anything that won't matter should go. Today the phrase is also used for a related trick, a detail planted early that pays off later. In The Shawshank Redemption, a small rock hammer appears early on, and only at the end do we learn why it mattered. Once you know the rule, you'll start spotting the guns on the wall in every film you watch.",
-            "read_more_label": "Wikipedia, \"Chekhov's gun\""
+            "title": "Michelangelo and the Sistine Chapel",
+            "text": "Michelangelo was an Italian artist of the Renaissance who thought of himself as a sculptor. His statue of David, carved from a single block of white marble, stands about five metres tall in Florence. Yet his most famous work is a painting: the ceiling of the Sistine Chapel, in the Vatican. He spent about four years on it, from 1508 to 1512, working high up on scaffolding, and covered it with scenes from the Bible. The best known shows God's finger reaching out to touch Adam's, one of the most copied images in the world.",
+            "read_more_label": "Wikipedia, \"Sistine Chapel ceiling\""
           },
           {
             "number": 6,
-            "title": "The hero's journey",
-            "text": "A young person leaves an ordinary home, is called to adventure, meets a mentor, faces trials, wins a decisive battle and comes home changed. That is the hero's journey, a pattern the American scholar Joseph Campbell found in myths around the world and set out in his 1949 book The Hero with a Thousand Faces. He borrowed its other name, the monomyth, from the novelist James Joyce. Hollywood took note: George Lucas has said he deliberately built Star Wars on it, and countless films have followed. Once you see the pattern, it's hard to unsee. Harry Potter, The Lion King and The Lord of the Rings all walk much of the same path.",
-            "read_more_label": "Wikipedia, \"Hero's journey\""
+            "title": "Pablo Picasso",
+            "text": "Pablo Picasso, born in Spain in 1881, is the most famous artist of the 1900s. As a boy he could draw like an old master; as a man he spent his life breaking the rules. With his friend Georges Braque he invented Cubism, a style that breaks people and objects into flat, angular shapes, as if seen from several sides at once. That is why a Picasso face can show both eyes and a side-on nose together. His huge black-and-white painting Guernica, made in 1937 after the bombing of a Spanish town, is one of the best-known anti-war images ever made.",
+            "read_more_label": "Wikipedia, \"Pablo Picasso\""
           },
           {
             "number": 7,
-            "title": "Breaking the fourth wall",
-            "text": "A stage set usually has three walls: left, right and back. The fourth wall is the invisible one at the front, between the actors and the audience. In 1758 the French writer Denis Diderot told actors to imagine a huge wall there and to behave as if the curtain had never risen. Most plays and films still work that way: the characters act as if we aren't watching. Breaking the fourth wall is when a character turns and talks to us directly, as Ferris Bueller does in Ferris Bueller's Day Off, or as the heroine of Fleabag does throughout the series. It makes the audience feel like an accomplice.",
-            "read_more_label": "Wikipedia, \"Fourth wall\""
+            "title": "Monet and Impressionism",
+            "text": "In the 1870s a group of painters in France stopped trying to make pictures look smooth and finished. They worked outdoors, fast, with quick, visible brushstrokes, to catch the light of a single moment before it changed. A critic mocked one of Claude Monet's paintings, Impression, Sunrise, and called the whole group \"Impressionists\". The name stuck, and so did the style. Monet went on to paint the water lilies in his own garden about 250 times, in every kind of light. Today Impressionist paintings are among the best loved in any museum.",
+            "read_more_label": "Wikipedia, \"Impressionism\""
           },
           {
             "number": 8,
-            "title": "Duchamp's Fountain",
-            "text": "In April 1917 an ordinary porcelain urinal, signed \"R. Mutt\", was entered in an art exhibition in New York under the title Fountain. It was never put on display, and a photograph of it became famous instead. The artist behind it, Marcel Duchamp, called such works \"readymades\": everyday objects that become art because an artist chooses them. That question, what makes something art, has shaped art ever since. In 2004 a poll of 500 British art professionals named Fountain the most influential artwork of the 20th century, ahead of Picasso. The original was lost; the versions in museums are copies Duchamp approved decades later.",
-            "read_more_label": "Wikipedia, \"Fountain (Duchamp)\""
+            "title": "Beethoven, the deaf composer",
+            "text": "Ludwig van Beethoven, born in Germany in 1770, is one of the most famous composers who ever lived. The four opening notes of his Fifth Symphony, da-da-da-DUM, are known all over the world. In his late twenties his hearing began to fail, and in his last years he was almost completely deaf. He kept composing anyway, hearing the music in his head. His Ninth Symphony, which ends with the \"Ode to Joy\", was written that way. At its first performance, the story goes, he had to be turned round to see the audience clapping.",
+            "read_more_label": "Wikipedia, \"Ludwig van Beethoven\""
           },
           {
             "number": 9,
-            "title": "The theft that made the Mona Lisa famous",
-            "text": "Today the Mona Lisa is the most famous painting in the world, but in 1910 it was simply one admired work among many at the Louvre in Paris. Then, one morning in August 1911, it vanished. A handyman who had worked at the museum had walked out with it under his clothes. Newspapers everywhere printed its face, and crowds queued just to stare at the empty space on the wall. The painting turned up in Florence two years later, when the thief tried to sell it. By then everyone knew Leonardo da Vinci's smiling woman, and she has drawn crowds ever since.",
-            "read_more_label": "Wikipedia, \"Mona Lisa\""
+            "title": "The Statue of Liberty, a gift from France",
+            "text": "The most famous statue in the United States is French. The Statue of Liberty was a gift from the people of France, designed by the sculptor Frédéric Auguste Bartholdi. The iron frame hidden inside it was the work of Gustave Eiffel, who later built the Eiffel Tower. The statue crossed the Atlantic in pieces, packed in more than 200 crates, and was unveiled in New York Harbor in 1886. It is made of copper and was once a shiny brown; over about thirty years the weather turned it the soft green everyone knows today.",
+            "read_more_label": "Wikipedia, \"Statue of Liberty\""
           },
           {
             "number": 10,
@@ -9299,411 +9299,19 @@
         {
           "number": 1,
           "id_in_report": "A1",
-          "name": "The golden ratio",
-          "concept": "The golden ratio is a proportion of about 1.618 to 1, long praised as especially pleasing to the eye, and used on purpose by some artists and architects to shape their work.",
+          "name": "The Mona Lisa",
+          "concept": "The Mona Lisa is the most famous painting in the world: a portrait of a softly smiling woman, painted by Leonardo da Vinci in the early 1500s. It hangs in the Louvre museum in Paris.",
           "content_type": "factual",
           "rep_type": "recall",
-          "hook": "Many famous claims about it, like the Mona Lisa or the Parthenon being built on it, are not backed by evidence.",
-          "example": "Salvador Dalí painted The Sacrament of the Last Supper on a canvas shaped as a golden rectangle.",
-          "read_more_url": "https://en.wikipedia.org/wiki/Golden_ratio",
-          "questions": [
-            {
-              "number": 1,
-              "type": "multiple_choice",
-              "text": "Which number, about 1.618, is said to make shapes especially pleasing to the eye?",
-              "learn_more": "A rectangle whose long side is about 1.618 times its short side is called a golden rectangle. Some artists, like Dalí, used it on purpose; many other claims are myths.",
-              "correct": "The golden ratio",
-              "wrong": [
-                "Pi",
-                "Euler's number",
-                "The square root of two"
-              ]
-            },
-            {
-              "number": 2,
-              "type": "true_false",
-              "text": "Historians agree that Leonardo da Vinci built the Mona Lisa around the golden ratio.",
-              "learn_more": "The golden ratio is a proportion of about 1.618 to 1. Nothing in Leonardo's writings says he used it for the Mona Lisa, though Dalí did use it on purpose.",
-              "answer": false
-            },
-            {
-              "number": 3,
-              "type": "fill_blank",
-              "text": "The golden ratio is roughly _____ to 1.",
-              "learn_more": "It's about 1.618 to 1: cut a square off a golden rectangle and the piece left over has the same shape again.",
-              "answer": [
-                "1.618"
-              ],
-              "word_bank": [
-                "1.618",
-                "3.142",
-                "2.718",
-                "1.414",
-                "1.5"
-              ]
-            }
-          ],
-          "familiar_or_surprising": "FAMILIAR"
-        },
-        {
-          "number": 2,
-          "id_in_report": "A2",
-          "name": "Linear perspective (the vanishing point)",
-          "concept": "Linear perspective is a way to show depth on a flat picture: parallel lines, like the edges of a road, are drawn meeting at a single vanishing point on the horizon.",
-          "content_type": "framework",
-          "rep_type": "recall",
-          "hook": "In the early 1400s the architect Filippo Brunelleschi proved it worked with a painted panel, a peephole and a mirror, in front of Florence's Baptistery.",
-          "example": "In a photo of railway tracks, the rails seem to meet in the distance.",
-          "read_more_url": "https://en.wikipedia.org/wiki/Perspective_(graphical)",
-          "questions": [
-            {
-              "number": 1,
-              "type": "multiple_choice",
-              "text": "Which drawing method makes a flat picture look deep by having railway tracks or road edges meet at one point on the horizon?",
-              "learn_more": "Things look smaller the farther away they are, so parallel edges seem to meet at a \"vanishing point\". Artists in Florence worked out the rules in the 1400s.",
-              "correct": "Linear perspective",
-              "wrong": [
-                "Chiaroscuro",
-                "Pointillism",
-                "Cubism"
-              ]
-            },
-            {
-              "number": 2,
-              "type": "true_false",
-              "text": "Linear perspective was worked out by Renaissance artists in Italy.",
-              "learn_more": "In the early 1400s, Filippo Brunelleschi in Florence showed how to draw depth with lines meeting at a vanishing point, and painters soon followed.",
-              "answer": true
-            },
-            {
-              "number": 3,
-              "type": "fill_blank",
-              "text": "In linear perspective, parallel lines meet at a single _____ point on the horizon.",
-              "learn_more": "Like railway tracks narrowing into the distance, the lines in the picture close in toward one spot where they seem to disappear.",
-              "answer": [
-                "vanishing"
-              ],
-              "word_bank": [
-                "vanishing",
-                "starting",
-                "turning",
-                "boiling",
-                "melting"
-              ]
-            }
-          ],
-          "familiar_or_surprising": "FAMILIAR"
-        },
-        {
-          "number": 3,
-          "id_in_report": "A3",
-          "name": "The rule of thirds",
-          "concept": "The rule of thirds says a picture often looks better if you split it into a 3 by 3 grid and place the main subject on one of the lines, or where two cross, not in the dead centre.",
-          "content_type": "framework",
-          "rep_type": "reflect",
-          "hook": "It sounds like advice for photographers, but it was first written down in 1797, for landscape painters.",
-          "example": "The grid your phone camera can show on screen is the rule of thirds.",
-          "read_more_url": "https://en.wikipedia.org/wiki/Rule_of_thirds",
-          "questions": [
-            {
-              "number": 1,
-              "type": "multiple_choice",
-              "text": "Which guideline for photos and paintings says to place the main subject off-centre, where imaginary grid lines cross?",
-              "learn_more": "Picture two lines across the frame and two down it. Putting the subject on those lines, not dead centre, usually makes an image feel more balanced and alive.",
-              "correct": "The rule of thirds",
-              "wrong": [
-                "The 180-degree rule",
-                "Chiaroscuro",
-                "Linear perspective"
-              ]
-            },
-            {
-              "number": 2,
-              "type": "true_false",
-              "text": "The rule of thirds was invented for digital cameras.",
-              "learn_more": "It was first written down in 1797, for landscape painters. Phone cameras borrowed it much later with their on-screen grid.",
-              "answer": false
-            },
-            {
-              "number": 3,
-              "type": "fill_blank",
-              "text": "The rule of thirds splits a picture into a grid of _____ equal parts.",
-              "learn_more": "Two lines across and two lines down make nine boxes. The main subject goes on the lines, or where they cross, rather than in the very middle.",
-              "answer": [
-                "nine"
-              ],
-              "word_bank": [
-                "nine",
-                "three",
-                "four",
-                "six",
-                "twelve"
-              ]
-            }
-          ],
-          "familiar_or_surprising": "FAMILIAR"
-        },
-        {
-          "number": 4,
-          "id_in_report": "A4",
-          "name": "Impressionism",
-          "concept": "Impressionism was a 19th-century art movement, led by painters like Claude Monet, that used quick, visible brushstrokes to capture light and passing moments, often painting outdoors.",
-          "content_type": "factual",
-          "rep_type": "recall",
-          "hook": "The name began as an insult: in 1874 a critic mocked Monet's painting Impression, Sunrise, and the artists kept the label.",
-          "example": "Up close, a Monet water-lily painting is a mess of dabs; step back and it shimmers like a real pond.",
-          "read_more_url": "https://en.wikipedia.org/wiki/Impressionism",
-          "questions": [
-            {
-              "number": 1,
-              "type": "multiple_choice",
-              "text": "Which 19th-century art movement, led by Claude Monet, used quick, visible brushstrokes to capture changing light?",
-              "learn_more": "Monet, Renoir and their friends painted fast, often outdoors, to catch light before it changed. Their loose dabs shocked critics in the 1870s.",
-              "correct": "Impressionism",
-              "wrong": [
-                "Cubism",
-                "Surrealism",
-                "Pop art"
-              ]
-            },
-            {
-              "number": 2,
-              "type": "true_false",
-              "text": "The name Impressionism started as a critic's insult.",
-              "learn_more": "In 1874 the critic Louis Leroy mocked Monet's painting Impression, Sunrise in a joke review. The painters kept the name.",
-              "answer": true
-            },
-            {
-              "number": 3,
-              "type": "fill_blank",
-              "text": "Impressionism got its name from Claude Monet's painting Impression, _____.",
-              "learn_more": "Impressionists used quick, visible brushstrokes to catch changing light. In 1874 a critic mocked them with the title of Monet's misty harbour scene, and the name stuck.",
-              "answer": [
-                "Sunrise"
-              ],
-              "word_bank": [
-                "Sunrise",
-                "Sunset",
-                "Morning",
-                "Rain",
-                "Night"
-              ]
-            }
-          ],
-          "familiar_or_surprising": "FAMILIAR"
-        },
-        {
-          "number": 5,
-          "id_in_report": "A5",
-          "name": "Chekhov's gun",
-          "concept": "Chekhov's gun is the storytelling rule that every detail should matter: if a gun appears early in a story, it should be fired by the end.",
-          "content_type": "wisdom",
-          "rep_type": "reflect",
-          "hook": "Anton Chekhov gave it as advice to young playwrights to cut anything unneeded. Today it also means an early clue that pays off later.",
-          "example": "In The Shawshank Redemption, a small rock hammer appears early on and turns out to be the key to the escape.",
-          "read_more_url": "https://en.wikipedia.org/wiki/Chekhov%27s_gun",
-          "questions": [
-            {
-              "number": 1,
-              "type": "multiple_choice",
-              "text": "Which storytelling rule says every detail shown early in a story should matter by the end?",
-              "learn_more": "The playwright Anton Chekhov advised cutting anything that won't matter: don't show a loaded rifle in act one unless someone fires it later.",
-              "correct": "Chekhov's gun",
-              "wrong": [
-                "Deus ex machina",
-                "The red herring",
-                "The fourth wall"
-              ]
-            },
-            {
-              "number": 2,
-              "type": "true_false",
-              "text": "Chekhov's gun says a story should include many details that never matter, to keep readers guessing.",
-              "learn_more": "It's the opposite: every detail should earn its place. Something shown early, like the rock hammer in The Shawshank Redemption, should pay off later.",
-              "answer": false
-            },
-            {
-              "number": 3,
-              "type": "fill_blank",
-              "text": "Chekhov's gun says that if a gun appears early in a story, it should be _____ by the end.",
-              "learn_more": "Anton Chekhov's advice: don't show something unless it will matter. A gun on the wall in act one should go off before the curtain falls.",
-              "answer": [
-                "fired"
-              ],
-              "word_bank": [
-                "fired",
-                "hidden",
-                "sold",
-                "cleaned",
-                "lost"
-              ]
-            }
-          ],
-          "familiar_or_surprising": "FAMILIAR"
-        },
-        {
-          "number": 6,
-          "id_in_report": "A6",
-          "name": "The hero's journey",
-          "concept": "The hero's journey is a story pattern found in myths around the world: a hero leaves home, faces trials, wins a great victory and returns changed.",
-          "content_type": "framework",
-          "rep_type": "reflect",
-          "hook": "George Lucas has said he deliberately built Star Wars on it, using the pattern Joseph Campbell described in his 1949 book The Hero with a Thousand Faces.",
-          "example": "Harry Potter, The Lion King and The Lord of the Rings all follow much of the same path: leave home, be tested, come back changed.",
-          "read_more_url": "https://en.wikipedia.org/wiki/Hero%27s_journey",
-          "questions": [
-            {
-              "number": 1,
-              "type": "multiple_choice",
-              "text": "Which story pattern, described by Joseph Campbell, has a main character leave home, face trials and come back changed?",
-              "learn_more": "Joseph Campbell's 1949 book found this shared path in myths worldwide: leave the ordinary world, face trials, win, and come home transformed.",
-              "correct": "The hero's journey",
-              "wrong": [
-                "Chekhov's gun",
-                "The fourth wall",
-                "Deus ex machina"
-              ]
-            },
-            {
-              "number": 2,
-              "type": "true_false",
-              "text": "George Lucas has said he built Star Wars on the hero's journey on purpose.",
-              "learn_more": "Lucas has said so openly. Luke Skywalker leaves his farm, is tested and wins through: the pattern Joseph Campbell found in myths around the world.",
-              "answer": true
-            },
-            {
-              "number": 3,
-              "type": "fill_blank",
-              "text": "In the hero's journey, the hero leaves home, faces trials and finally comes back _____.",
-              "learn_more": "The journey is a loop: the hero sets out, is tested, wins and comes back home transformed, often bringing something that helps others.",
-              "answer": [
-                "changed"
-              ],
-              "word_bank": [
-                "changed",
-                "defeated",
-                "unchanged",
-                "forgotten",
-                "younger"
-              ]
-            }
-          ],
-          "familiar_or_surprising": "FAMILIAR"
-        },
-        {
-          "number": 7,
-          "id_in_report": "A7",
-          "name": "Breaking the fourth wall",
-          "concept": "The fourth wall is the invisible wall between a stage or screen and the audience. Breaking the fourth wall is when a character speaks directly to the audience.",
-          "content_type": "framework",
-          "rep_type": "recall",
-          "hook": "In 1758 the French writer Denis Diderot told actors to imagine a huge wall across the front of the stage and act as if the curtain had never risen.",
-          "example": "In Fleabag and Ferris Bueller's Day Off, the main character turns to the camera and talks to us.",
-          "read_more_url": "https://en.wikipedia.org/wiki/Fourth_wall",
-          "questions": [
-            {
-              "number": 1,
-              "type": "multiple_choice",
-              "text": "Which phrase describes a character in a play or film turning to speak directly to the audience?",
-              "learn_more": "A stage set has three walls; the \"fourth\" is the invisible one facing the audience. When a character talks to us through it, they've broken it.",
-              "correct": "Breaking the fourth wall",
-              "wrong": [
-                "Stealing the scene",
-                "Jumping the shark",
-                "Chewing the scenery"
-              ]
-            },
-            {
-              "number": 2,
-              "type": "true_false",
-              "text": "The fourth wall is the back wall of a theatre stage.",
-              "learn_more": "It's the imaginary wall at the front of the stage, between the actors and the audience. Actors usually behave as if it were solid.",
-              "answer": false
-            },
-            {
-              "number": 3,
-              "type": "fill_blank",
-              "text": "The fourth wall is the imaginary wall between the actors and the _____.",
-              "learn_more": "In 1758 Denis Diderot told actors to imagine a huge wall across the front of the stage. Speaking to the audience breaks that wall.",
-              "answer": [
-                "audience"
-              ],
-              "word_bank": [
-                "audience",
-                "director",
-                "orchestra",
-                "scenery",
-                "writer"
-              ]
-            }
-          ],
-          "familiar_or_surprising": "FAMILIAR"
-        },
-        {
-          "number": 8,
-          "id_in_report": "A8",
-          "name": "Duchamp's Fountain (the readymade)",
-          "concept": "In 1917 Marcel Duchamp entered a shop-bought urinal, signed \"R. Mutt\", in an art show as a sculpture called Fountain. Calling an everyday object art, a \"readymade\", changed what art could be.",
-          "content_type": "factual",
-          "rep_type": "reflect",
-          "hook": "In 2004, 500 British art professionals voted it the most influential artwork of the 20th century, ahead of Picasso.",
-          "example": "A banana taped to a gallery wall and sold as art is a modern echo of it.",
-          "read_more_url": "https://en.wikipedia.org/wiki/Fountain_(Duchamp)",
-          "questions": [
-            {
-              "number": 1,
-              "type": "multiple_choice",
-              "text": "Which famous 1917 artwork was an everyday object bought from a shop, signed \"R. Mutt\" and entered in an art show?",
-              "learn_more": "Marcel Duchamp entered it in a New York show to ask what makes something art. Calling an ordinary object art, a \"readymade\", changed modern art.",
-              "correct": "Duchamp's Fountain",
-              "wrong": [
-                "Warhol's Campbell's Soup Cans",
-                "Picasso's Guernica",
-                "Dalí's The Persistence of Memory"
-              ]
-            },
-            {
-              "number": 2,
-              "type": "true_false",
-              "text": "The original urinal that Marcel Duchamp showed as Fountain in 1917 is still on display today.",
-              "learn_more": "The original was lost soon after 1917. The versions in museums are copies Duchamp approved in the 1950s and 1960s.",
-              "answer": false
-            },
-            {
-              "number": 3,
-              "type": "fill_blank",
-              "text": "Marcel Duchamp's Fountain is a _____ that he signed and presented as a sculpture.",
-              "learn_more": "Duchamp took an ordinary urinal, signed it \"R. Mutt\" and called it Fountain. His point: an artist's choice can turn an everyday object into art.",
-              "answer": [
-                "urinal"
-              ],
-              "word_bank": [
-                "urinal",
-                "bathtub",
-                "sink",
-                "bucket",
-                "kettle"
-              ]
-            }
-          ],
-          "familiar_or_surprising": "SURPRISING"
-        },
-        {
-          "number": 9,
-          "id_in_report": "A9",
-          "name": "The theft that made the Mona Lisa famous",
-          "concept": "The Mona Lisa was not always the world's most famous painting. It became a household name after it was stolen from the Louvre in Paris in 1911 and went missing for two years.",
-          "content_type": "factual",
-          "rep_type": "recall",
-          "hook": "While it was missing, crowds queued at the Louvre just to stare at the empty space on the wall.",
-          "example": "Today visitors queue for a glimpse of a fairly small painting behind thick glass, partly because of a crime more than a century ago.",
+          "hook": "It only became a household name after it was stolen in 1911 and went missing for two years.",
+          "example": "Millions of visitors a year queue at the Louvre for a glimpse of a fairly small painting behind thick glass.",
           "read_more_url": "https://en.wikipedia.org/wiki/Mona_Lisa",
           "questions": [
             {
               "number": 1,
               "type": "multiple_choice",
-              "text": "Which famous painting of a softly smiling woman became world famous after it was stolen from the Louvre museum in 1911?",
-              "learn_more": "The theft filled newspapers around the world for two years. By the time the painting came back, everyone knew its face.",
+              "text": "Which painting of a softly smiling woman, by Leonardo da Vinci, is the most famous in the world?",
+              "learn_more": "Leonardo painted it in the early 1500s. It became truly world famous in 1911, when it was stolen from the Louvre and filled the newspapers for two years.",
               "correct": "The Mona Lisa",
               "wrong": [
                 "The Starry Night",
@@ -9714,24 +9322,416 @@
             {
               "number": 2,
               "type": "true_false",
-              "text": "The Mona Lisa was stolen from the Louvre in 1911 and has never been found.",
-              "learn_more": "It was found in Italy about two years later and returned to the Louvre in Paris, where it still hangs, more famous than ever.",
+              "text": "The Mona Lisa was painted by Leonardo da Vinci.",
+              "learn_more": "Leonardo began it around 1503 and kept it with him for the rest of his life.",
+              "answer": true
+            },
+            {
+              "number": 3,
+              "type": "fill_blank",
+              "text": "The Mona Lisa hangs in the _____ museum in Paris.",
+              "learn_more": "It hangs behind thick glass in the Louvre, where it was stolen in 1911 and returned two years later.",
+              "answer": [
+                "Louvre"
+              ],
+              "word_bank": [
+                "Louvre",
+                "Prado",
+                "Uffizi",
+                "Hermitage",
+                "Tate"
+              ]
+            }
+          ],
+          "familiar_or_surprising": "FAMILIAR"
+        },
+        {
+          "number": 2,
+          "id_in_report": "A2",
+          "name": "The primary colours",
+          "concept": "In painting, the three primary colours are red, yellow and blue. Mixing two of them makes the other main colours: blue and yellow make green, red and yellow make orange, red and blue make purple.",
+          "content_type": "factual",
+          "rep_type": "recall",
+          "hook": "Screens use a different trio: they mix red, green and blue light.",
+          "example": "A painter with only red, yellow and blue, plus white, can mix almost any colour in a landscape.",
+          "read_more_url": "https://en.wikipedia.org/wiki/Primary_color",
+          "questions": [
+            {
+              "number": 1,
+              "type": "multiple_choice",
+              "text": "What are red, yellow and blue called, the three paint colours you can mix to make most others?",
+              "learn_more": "Painters have long treated red, yellow and blue as the starting set: mix two of them and you get green, orange or purple.",
+              "correct": "The primary colours",
+              "wrong": [
+                "The pastel colours",
+                "The neutral colours",
+                "The rainbow colours"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "true_false",
+              "text": "Mixing blue and yellow paint makes green.",
+              "learn_more": "Blue and yellow make green, red and yellow make orange, and red and blue make purple.",
+              "answer": true
+            },
+            {
+              "number": 3,
+              "type": "fill_blank",
+              "text": "Mixing red and yellow paint makes _____.",
+              "learn_more": "Red and yellow make orange. Add blue to the mix and it turns towards brown.",
+              "answer": [
+                "orange"
+              ],
+              "word_bank": [
+                "orange",
+                "green",
+                "purple",
+                "brown",
+                "pink"
+              ]
+            }
+          ],
+          "familiar_or_surprising": "FAMILIAR"
+        },
+        {
+          "number": 3,
+          "id_in_report": "A3",
+          "name": "William Shakespeare",
+          "concept": "William Shakespeare was an English playwright who wrote about 400 years ago. His plays, such as Romeo and Juliet, Hamlet and Macbeth, are still performed all over the world.",
+          "content_type": "factual",
+          "rep_type": "recall",
+          "hook": "English still uses phrases he made famous, like \"wild-goose chase\".",
+          "example": "The film West Side Story retells Romeo and Juliet on the streets of New York.",
+          "read_more_url": "https://en.wikipedia.org/wiki/William_Shakespeare",
+          "questions": [
+            {
+              "number": 1,
+              "type": "multiple_choice",
+              "text": "Which English playwright wrote Romeo and Juliet, Hamlet and Macbeth?",
+              "learn_more": "Shakespeare wrote close to 40 plays about 400 years ago, and they are still staged and filmed all over the world.",
+              "correct": "William Shakespeare",
+              "wrong": [
+                "Charles Dickens",
+                "Jane Austen",
+                "Oscar Wilde"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "true_false",
+              "text": "Shakespeare's Romeo and Juliet is a love story with a happy ending.",
+              "learn_more": "It is a tragedy: the two young lovers come from families that hate each other, and both die at the end.",
               "answer": false
             },
             {
               "number": 3,
               "type": "fill_blank",
-              "text": "The Mona Lisa, the painting that became world famous after a theft in 1911, was painted by _____ da Vinci.",
-              "learn_more": "Leonardo painted it in the early 1500s. Experts admired it for centuries, but the 1911 theft turned it into the most famous painting on Earth.",
+              "text": "Shakespeare's most famous line begins: \"To be, or not to be, that is the _____.\"",
+              "learn_more": "Prince Hamlet says it while wondering whether life is worth its troubles. It may be the best-known line in English.",
               "answer": [
-                "Leonardo"
+                "question"
               ],
               "word_bank": [
-                "Leonardo",
-                "Michelangelo",
+                "question",
+                "answer",
+                "problem",
+                "secret",
+                "story"
+              ]
+            }
+          ],
+          "familiar_or_surprising": "FAMILIAR"
+        },
+        {
+          "number": 4,
+          "id_in_report": "A4",
+          "name": "Vincent van Gogh",
+          "concept": "Vincent van Gogh was a Dutch painter famous for swirling night skies and bright sunflowers. He sold very few paintings in his lifetime; today they are among the most valuable in the world.",
+          "content_type": "factual",
+          "rep_type": "recall",
+          "hook": "He painted The Starry Night from memory of the view from his window.",
+          "example": "His sunflower paintings are among the most copied pictures on posters, mugs and tote bags.",
+          "read_more_url": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+          "questions": [
+            {
+              "number": 1,
+              "type": "multiple_choice",
+              "text": "Which Dutch artist painted The Starry Night and a famous series of sunflowers?",
+              "learn_more": "Van Gogh painted with thick, swirling strokes and bold colour. Most of his best-known pictures were made in the last two years of his life.",
+              "correct": "Vincent van Gogh",
+              "wrong": [
+                "Claude Monet",
+                "Pablo Picasso",
+                "Salvador Dalí"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "true_false",
+              "text": "Vincent van Gogh was rich and famous during his lifetime.",
+              "learn_more": "He sold very few paintings while he was alive and relied on his brother for money. Fame came after his death.",
+              "answer": false
+            },
+            {
+              "number": 3,
+              "type": "fill_blank",
+              "text": "Vincent van Gogh is famous for his paintings of bright yellow _____.",
+              "learn_more": "He painted several pictures of sunflowers in a vase, partly to decorate a friend's bedroom.",
+              "answer": [
+                "sunflowers"
+              ],
+              "word_bank": [
+                "sunflowers",
+                "bananas",
+                "lemons",
+                "taxis",
+                "ducks"
+              ]
+            }
+          ],
+          "familiar_or_surprising": "FAMILIAR"
+        },
+        {
+          "number": 5,
+          "id_in_report": "A5",
+          "name": "Michelangelo and the Sistine Chapel",
+          "concept": "Michelangelo painted the ceiling of the Sistine Chapel, in the Vatican, between 1508 and 1512. He also carved the famous marble statue of David.",
+          "content_type": "factual",
+          "rep_type": "recall",
+          "hook": "He thought of himself as a sculptor and took the ceiling job reluctantly.",
+          "example": "The ceiling's best-known scene shows God's finger reaching out to touch Adam's.",
+          "read_more_url": "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling",
+          "questions": [
+            {
+              "number": 1,
+              "type": "multiple_choice",
+              "text": "Which Italian artist painted the ceiling of the Sistine Chapel and carved the statue of David?",
+              "learn_more": "Michelangelo spent about four years painting the ceiling, high up on scaffolding. He saw himself first as a sculptor.",
+              "correct": "Michelangelo",
+              "wrong": [
+                "Leonardo da Vinci",
                 "Raphael",
-                "Donatello",
-                "Pablo"
+                "Donatello"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "true_false",
+              "text": "The Sistine Chapel, with its ceiling painted by Michelangelo, is in the Vatican.",
+              "learn_more": "It is the Pope's chapel in Vatican City, in the middle of Rome. New popes are still elected there.",
+              "answer": true
+            },
+            {
+              "number": 3,
+              "type": "fill_blank",
+              "text": "Michelangelo's famous statue of David is carved from _____.",
+              "learn_more": "He carved David from a single block of white marble. The statue stands about five metres tall, in Florence.",
+              "answer": [
+                "marble"
+              ],
+              "word_bank": [
+                "marble",
+                "wood",
+                "bronze",
+                "clay",
+                "ice"
+              ]
+            }
+          ],
+          "familiar_or_surprising": "FAMILIAR"
+        },
+        {
+          "number": 6,
+          "id_in_report": "A6",
+          "name": "Pablo Picasso",
+          "concept": "Pablo Picasso was a Spanish artist and the most famous painter of the 1900s. He helped invent Cubism, which shows people and objects broken into flat, angular shapes.",
+          "content_type": "factual",
+          "rep_type": "recall",
+          "hook": "He could draw like an old master as a boy, then spent his life breaking the rules.",
+          "example": "A Picasso face often shows both eyes and a side-on nose at the same time.",
+          "read_more_url": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+          "questions": [
+            {
+              "number": 1,
+              "type": "multiple_choice",
+              "text": "Which Spanish artist, famous for faces shown from several angles at once, helped invent Cubism?",
+              "learn_more": "Picasso and his friend Georges Braque broke people and objects into flat, angular shapes, as if seen from several sides at once.",
+              "correct": "Pablo Picasso",
+              "wrong": [
+                "Vincent van Gogh",
+                "Claude Monet",
+                "Leonardo da Vinci"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "true_false",
+              "text": "Pablo Picasso was born in Spain.",
+              "learn_more": "He was born in Málaga, in southern Spain, in 1881, and spent most of his adult life in France.",
+              "answer": true
+            },
+            {
+              "number": 3,
+              "type": "fill_blank",
+              "text": "Picasso's Cubism breaks faces and objects into flat, angular _____.",
+              "learn_more": "Faces and objects are shown as flat, angular shapes, as if seen from several sides at once. A critic mocked the early paintings as being made of little cubes, and the name Cubism stuck.",
+              "answer": [
+                "shapes"
+              ],
+              "word_bank": [
+                "shapes",
+                "colours",
+                "sounds",
+                "words",
+                "numbers"
+              ]
+            }
+          ],
+          "familiar_or_surprising": "FAMILIAR"
+        },
+        {
+          "number": 7,
+          "id_in_report": "A7",
+          "name": "Monet and Impressionism",
+          "concept": "Impressionism was a style of painting born in France in the 1870s. Painters like Claude Monet used quick, visible brushstrokes to capture light, often outdoors. Monet is famous for his water lilies.",
+          "content_type": "factual",
+          "rep_type": "recall",
+          "hook": "The name began as a critic's joke about Monet's painting Impression, Sunrise.",
+          "example": "Monet painted the pond in his own garden about 250 times, in every kind of light.",
+          "read_more_url": "https://en.wikipedia.org/wiki/Impressionism",
+          "questions": [
+            {
+              "number": 1,
+              "type": "multiple_choice",
+              "text": "Which French painter, a leader of Impressionism, is famous for painting the water lilies in his garden?",
+              "learn_more": "Monet painted the pond in his garden about 250 times. Impressionism even takes its name from one of his paintings, Impression, Sunrise, after a critic used the word as a joke.",
+              "correct": "Claude Monet",
+              "wrong": [
+                "Pablo Picasso",
+                "Salvador Dalí",
+                "Andy Warhol"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "true_false",
+              "text": "Impressionist painters like Monet often painted outdoors to capture the changing light.",
+              "learn_more": "They worked fast, with quick, visible brushstrokes, to catch a moment before the light changed.",
+              "answer": true
+            },
+            {
+              "number": 3,
+              "type": "fill_blank",
+              "text": "Impressionism began in the 1870s in _____.",
+              "learn_more": "The Impressionists held their first group show in Paris in 1874, after the official art world turned them down.",
+              "answer": [
+                "France"
+              ],
+              "word_bank": [
+                "France",
+                "Japan",
+                "Egypt",
+                "Brazil",
+                "Canada"
+              ]
+            }
+          ],
+          "familiar_or_surprising": "FAMILIAR"
+        },
+        {
+          "number": 8,
+          "id_in_report": "A8",
+          "name": "Beethoven, the deaf composer",
+          "concept": "Ludwig van Beethoven was a German composer, one of the most famous of all time. He kept writing music after he went deaf, including his Ninth Symphony with its \"Ode to Joy\".",
+          "content_type": "factual",
+          "rep_type": "recall",
+          "hook": "At the first performance of his Ninth Symphony, he had to be turned round to see the audience clapping.",
+          "example": "The four opening notes of his Fifth Symphony, da-da-da-DUM, are the most famous in classical music.",
+          "read_more_url": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+          "questions": [
+            {
+              "number": 1,
+              "type": "multiple_choice",
+              "text": "Which German composer kept writing some of the world's most famous music after he went deaf?",
+              "learn_more": "Beethoven's hearing began to fail in his late twenties. He went on composing in his head and on paper for the rest of his life.",
+              "correct": "Ludwig van Beethoven",
+              "wrong": [
+                "Wolfgang Amadeus Mozart",
+                "Johann Sebastian Bach",
+                "Frédéric Chopin"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "true_false",
+              "text": "Beethoven wrote some of his most famous music after losing his hearing.",
+              "learn_more": "He wrote his Ninth Symphony, with its \"Ode to Joy\", when he was almost completely deaf.",
+              "answer": true
+            },
+            {
+              "number": 3,
+              "type": "fill_blank",
+              "text": "Beethoven composed nine _____, including the famous Fifth and Ninth.",
+              "learn_more": "A symphony is a long piece for a full orchestra. The Fifth opens with four of the best-known notes in music: da-da-da-DUM.",
+              "answer": [
+                "symphonies"
+              ],
+              "word_bank": [
+                "symphonies",
+                "operas",
+                "ballets",
+                "anthems",
+                "musicals"
+              ]
+            }
+          ],
+          "familiar_or_surprising": "SURPRISING"
+        },
+        {
+          "number": 9,
+          "id_in_report": "A9",
+          "name": "The Statue of Liberty, a gift from France",
+          "concept": "The Statue of Liberty in New York was a gift from the people of France to the United States, unveiled in 1886. Its inner frame was designed by Gustave Eiffel, the engineer behind the Eiffel Tower.",
+          "content_type": "factual",
+          "rep_type": "recall",
+          "hook": "It crossed the Atlantic in pieces, packed in more than 200 crates.",
+          "example": "The statue is made of copper and was once shiny brown; weather slowly turned it green.",
+          "read_more_url": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+          "questions": [
+            {
+              "number": 1,
+              "type": "multiple_choice",
+              "text": "Which giant statue in New York Harbor was a gift from France to the United States?",
+              "learn_more": "A French sculptor designed it, the French public helped pay for it, and it was shipped across the Atlantic in pieces.",
+              "correct": "The Statue of Liberty",
+              "wrong": [
+                "Christ the Redeemer",
+                "The Great Sphinx",
+                "The Little Mermaid"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "true_false",
+              "text": "The Statue of Liberty was a gift from the people of France.",
+              "learn_more": "France gave it to mark its friendship with the United States. It was unveiled in 1886.",
+              "answer": true
+            },
+            {
+              "number": 3,
+              "type": "fill_blank",
+              "text": "The Statue of Liberty holds a _____ high in her right hand.",
+              "learn_more": "She lifts a torch in her right hand and carries a tablet in her left. Her full name is Liberty Enlightening the World.",
+              "answer": [
+                "torch"
+              ],
+              "word_bank": [
+                "torch",
+                "sword",
+                "flag",
+                "bell",
+                "harp"
               ]
             }
           ],
@@ -9794,67 +9794,67 @@
       "source_report": "125f61fe-00df-4441-8eea-c6833fe5d61f",
       "source_revision": 5,
       "source_line": 1620,
-      "set_title": "Arts : 10 idées à connaître",
+      "set_title": "Arts : 10 choses à connaître",
       "slug": "arts",
       "page_url": "getreps.io/fr/savoir/arts",
       "page": {
-        "title": "Arts : 10 idées à connaître | REPS",
-        "meta_description": "Dix idées sur les arts à connaître, du nombre d'or à la Fontaine de Duchamp, expliquées simplement, avec un lien pour aller plus loin.",
+        "title": "Arts : 10 choses à connaître | REPS",
+        "meta_description": "Dix choses à savoir sur les arts, de la Joconde à Beethoven, expliquées simplement, avec un lien pour aller plus loin.",
         "intro": "Pas besoin d'un diplôme d'histoire de l'art pour aimer un tableau, un film ou une pièce de théâtre, mais quelques idées les rendent bien plus passionnants. En voici dix, qu'on retrouve dans les musées, les cinémas et les théâtres du monde entier. Vous en connaissez la plupart de nom, et quelques-unes vont vous surprendre.",
         "paragraphs": [
           {
             "number": 1,
-            "title": "Le nombre d'or",
-            "text": "Le nombre d'or vaut environ 1,618 et possède une propriété curieuse : retirez un carré d'un rectangle construit sur cette proportion, et le morceau restant a de nouveau la même forme. On l'a longtemps présenté comme une clé de la beauté, et l'on lit partout que le Parthénon ou la Joconde reposent sur lui. La plupart de ces affirmations sont douteuses : rien dans les écrits de Léonard ne confirme l'histoire de la Joconde. Certains artistes modernes l'ont en revanche utilisé exprès. Salvador Dalí a peint Le Sacrement de la dernière Cène sur une toile en forme de rectangle d'or, et l'architecte Le Corbusier en a tiré tout un système de proportions.",
-            "read_more_label": "Wikipédia, « Nombre d'or »"
+            "title": "La Joconde",
+            "text": "La Joconde est le tableau le plus célèbre du monde : le portrait d'une femme au sourire léger et difficile à lire, peint par Léonard de Vinci au début des années 1500. Elle est exposée au musée du Louvre, à Paris, derrière une épaisse vitre, et elle est plus petite que ce qu'imaginent la plupart des visiteurs. Pendant des siècles, ce n'était qu'un chef-d'œuvre admiré parmi d'autres. Puis, en août 1911, un homme qui avait travaillé au musée est reparti avec, caché sous ses vêtements. Les journaux du monde entier ont publié son visage, et la foule venait contempler l'emplacement vide sur le mur. On l'a retrouvée à Florence deux ans plus tard, et elle attire les foules depuis.",
+            "read_more_label": "Wikipédia, « La Joconde »"
           },
           {
             "number": 2,
-            "title": "La perspective linéaire",
-            "text": "Pourquoi les rails d'une voie ferrée semblent-ils se rejoindre au loin ? Les objets paraissent plus petits à mesure qu'ils s'éloignent, si bien que les lignes parallèles semblent converger vers un seul point de fuite sur l'horizon. La perspective linéaire est la méthode de dessin qui reproduit cet effet et donne de la profondeur à une image plate. Les artistes de la Florence de la Renaissance en ont fixé les règles au début du XVe siècle. L'architecte Filippo Brunelleschi en a fait la démonstration avec une peinture du baptistère de la ville : on regardait par un petit trou percé dans le panneau, et quand on levait un miroir, le bâtiment peint coïncidait avec le vrai. Leon Battista Alberti a mis la méthode par écrit peu après.",
-            "read_more_label": "Wikipédia, « Perspective linéaire »"
+            "title": "Les couleurs primaires",
+            "text": "Tous les enfants qui ont eu une boîte de peinture l'ont appris : le rouge, le jaune et le bleu sont les couleurs primaires, les trois qu'on ne peut pas obtenir en mélangeant les autres. Associez-en deux et vous obtenez le reste : bleu et jaune donnent du vert, rouge et jaune de l'orange, rouge et bleu du violet. Des peintres ont composé des tableaux entiers avec à peine plus que ces trois couleurs et un peu de blanc. Les écrans jouent au même jeu avec un autre trio : regardez un téléphone de très près, et chaque couleur est faite de minuscules lumières rouges, vertes et bleues.",
+            "read_more_label": "Wikipédia, « Couleur primaire »"
           },
           {
             "number": 3,
-            "title": "La règle des tiers",
-            "text": "Imaginez deux lignes horizontales et deux verticales qui découpent une image en neuf cases égales. La règle des tiers dit qu'une image est souvent plus réussie si le sujet principal se trouve sur l'une de ces lignes, ou à l'un de leurs croisements, plutôt qu'en plein centre : l'horizon sur la ligne du bas, un visage sur un croisement. Elle ressemble à un conseil de photographe moderne, et les téléphones peuvent afficher la grille à l'écran, mais l'expression a été écrite pour la première fois en 1797 par l'artiste anglais John Thomas Smith, dans un livre consacré à la peinture de paysage. Comme souvent en art, elle sert surtout quand on sait quand l'enfreindre.",
-            "read_more_label": "Wikipédia, « Règle des tiers »"
+            "title": "William Shakespeare",
+            "text": "William Shakespeare est un dramaturge anglais qui a écrit il y a environ 400 ans, et aucun écrivain de langue anglaise n'est plus connu. Parmi ses pièces : Roméo et Juliette, l'histoire de deux jeunes amoureux issus de familles qui se haïssent ; Hamlet, avec sa célèbre réplique « Être ou ne pas être, telle est la question » ; et Macbeth, un récit d'ambition et de meurtre. Elles sont encore jouées et filmées dans le monde entier, et transposées dans de nouveaux décors : West Side Story, c'est Roméo et Juliette à New York. Même ceux qui n'ont jamais vu une de ses pièces le citent sans le savoir.",
+            "read_more_label": "Wikipédia, « William Shakespeare »"
           },
           {
             "number": 4,
-            "title": "L'impressionnisme",
-            "text": "Dans les années 1870, un groupe de peintres en France, dont Claude Monet, Pierre-Auguste Renoir et Camille Pissarro, a bousculé les règles de l'art officiel. Ils peignaient des scènes ordinaires, souvent en plein air, avec des touches rapides et visibles, pour saisir la lumière qui change. Les critiques n'ont pas apprécié. En 1874, le critique Louis Leroy a repris le titre du tableau de Monet Impression, soleil levant pour se moquer de tout le groupe dans un article satirique. Les peintres ont gardé le nom. De près, un tableau de nymphéas de Monet n'est qu'un fouillis de touches ; avec du recul, il miroite comme un vrai bassin. Ces tableaux sont aujourd'hui parmi les plus aimés au monde.",
-            "read_more_label": "Wikipédia, « Impressionnisme »"
+            "title": "Vincent van Gogh",
+            "text": "Vincent van Gogh est un peintre néerlandais dont on reconnaît au premier coup d'œil les coups de pinceau épais et tourbillonnants. La Nuit étoilée montre un village sous un ciel qui semble rouler comme la mer, et ses tournesols brillent de toutes les nuances de jaune. De son vivant, presque personne n'en voulait. Il a vendu très peu de tableaux, dépendait de son frère pour vivre et il est mort en 1890, à 37 ans seulement. La gloire est venue ensuite, et pleinement : ses tableaux se vendent aujourd'hui des dizaines de millions et attirent de longues files d'attente partout où ils sont exposés.",
+            "read_more_label": "Wikipédia, « Vincent van Gogh »"
           },
           {
             "number": 5,
-            "title": "Le fusil de Tchekhov",
-            "text": "« Si un fusil est accroché au mur au premier acte, il doit tirer avant la fin. » C'est la version populaire d'un conseil que l'écrivain russe Anton Tchekhov donnait à de jeunes auteurs dans plusieurs lettres. Son idée portait sur les coupes : chaque élément d'une histoire doit être nécessaire, et tout ce qui ne servira pas doit disparaître. Aujourd'hui, l'expression désigne aussi une astuce voisine : un détail glissé tôt qui prend tout son sens plus tard. Dans Les Évadés, un petit marteau de géologue apparaît au début, et ce n'est qu'à la fin qu'on comprend pourquoi il comptait. Une fois la règle connue, vous repérerez les fusils accrochés au mur dans tous les films.",
-            "read_more_label": "Wikipédia, « Fusil de Tchekhov »"
+            "title": "Michel-Ange et la chapelle Sixtine",
+            "text": "Michel-Ange est un artiste italien de la Renaissance qui se considérait avant tout comme un sculpteur. Sa statue de David, taillée dans un seul bloc de marbre blanc, mesure environ cinq mètres de haut, à Florence. Pourtant, son œuvre la plus célèbre est une peinture : le plafond de la chapelle Sixtine, au Vatican. Il y a consacré environ quatre ans, de 1508 à 1512, perché sur un échafaudage, et l'a couvert de scènes de la Bible. La plus connue montre le doigt de Dieu qui se tend vers celui d'Adam, l'une des images les plus reproduites au monde.",
+            "read_more_label": "Wikipédia, « Plafond de la chapelle Sixtine »"
           },
           {
             "number": 6,
-            "title": "Le voyage du héros",
-            "text": "Un jeune personnage quitte un foyer ordinaire, reçoit un appel à l'aventure, rencontre un mentor, affronte des épreuves, remporte un combat décisif et rentre transformé. C'est le voyage du héros, un schéma que l'universitaire américain Joseph Campbell a retrouvé dans les mythes du monde entier et décrit dans son livre de 1949, Le Héros aux mille et un visages. Il a emprunté son autre nom, le monomythe, au romancier James Joyce. Hollywood en a pris note : George Lucas a déclaré avoir construit Star Wars délibérément sur ce modèle, et d'innombrables films ont suivi. Une fois qu'on a vu le schéma, on le voit partout : Harry Potter, Le Roi lion et Le Seigneur des anneaux suivent en grande partie le même chemin.",
-            "read_more_label": "Wikipédia, « Monomythe »"
+            "title": "Pablo Picasso",
+            "text": "Pablo Picasso, né en Espagne en 1881, est l'artiste le plus célèbre du XXe siècle. Enfant, il dessinait déjà comme un grand maître ; adulte, il a passé sa vie à briser les règles. Avec son ami Georges Braque, il a inventé le cubisme, un style qui décompose les personnes et les objets en formes plates et anguleuses, comme vus de plusieurs côtés à la fois. Voilà pourquoi un visage de Picasso peut montrer à la fois les deux yeux et un nez de profil. Son immense tableau en noir et blanc Guernica, peint en 1937 après le bombardement d'une ville espagnole, est l'une des images contre la guerre les plus connues au monde.",
+            "read_more_label": "Wikipédia, « Pablo Picasso »"
           },
           {
             "number": 7,
-            "title": "Briser le quatrième mur",
-            "text": "Un décor de théâtre a généralement trois murs : à gauche, à droite et au fond. Le quatrième mur est le mur invisible du devant, entre les acteurs et le public. En 1758, l'écrivain français Denis Diderot conseillait aux acteurs d'imaginer à cet endroit un grand mur et de jouer comme si la toile ne se levait pas. La plupart des pièces et des films fonctionnent encore ainsi : les personnages font comme si personne ne les regardait. Briser le quatrième mur, c'est quand un personnage se tourne vers nous pour nous parler, comme Ferris Bueller dans La Folle Journée de Ferris Bueller ou l'héroïne de Fleabag tout au long de la série. Le spectateur devient presque complice.",
-            "read_more_label": "Wikipédia, « Quatrième mur »"
+            "title": "Monet et l'impressionnisme",
+            "text": "Dans les années 1870, un groupe de peintres en France a cessé de vouloir des tableaux lisses et léchés. Ils travaillaient en plein air, vite, par touches rapides et visibles, pour saisir la lumière d'un instant avant qu'elle change. Un critique s'est moqué d'un tableau de Claude Monet, Impression, soleil levant, et a baptisé tout le groupe « impressionnistes ». Le nom est resté, et le style aussi. Monet a ensuite peint les nymphéas de son propre jardin environ 250 fois, sous toutes les lumières. Aujourd'hui, les tableaux impressionnistes comptent parmi les plus aimés de tous les musées.",
+            "read_more_label": "Wikipédia, « Impressionnisme »"
           },
           {
             "number": 8,
-            "title": "Fontaine, de Duchamp",
-            "text": "En avril 1917, un simple urinoir en porcelaine, signé « R. Mutt », a été proposé à une exposition d'art à New York sous le titre Fontaine. Il n'a jamais été exposé, et c'est une photographie de l'objet qui est devenue célèbre. L'artiste derrière ce geste, Marcel Duchamp, appelait ces œuvres des « ready-made » : des objets ordinaires qui deviennent de l'art parce qu'un artiste les choisit. Cette question, qu'est-ce qui fait une œuvre d'art, a marqué tout l'art qui a suivi. En 2004, 500 professionnels britanniques de l'art ont élu Fontaine œuvre la plus influente du XXe siècle, devant Picasso. L'original a été perdu ; les exemplaires des musées sont des répliques approuvées par Duchamp des décennies plus tard.",
-            "read_more_label": "Wikipédia, « Fontaine (Duchamp) »"
+            "title": "Beethoven, le compositeur sourd",
+            "text": "Ludwig van Beethoven, né en Allemagne en 1770, est l'un des compositeurs les plus célèbres de l'histoire. Les quatre notes qui ouvrent sa Cinquième Symphonie, pom-pom-pom-POM, sont connues dans le monde entier. Vers la fin de sa vingtaine, son ouïe a commencé à baisser, et dans ses dernières années il était presque complètement sourd. Il a pourtant continué à composer, en entendant la musique dans sa tête. Sa Neuvième Symphonie, qui se termine par l'« Hymne à la joie », a été écrite ainsi. Lors de sa première, raconte-t-on, il a fallu le retourner pour qu'il voie le public applaudir.",
+            "read_more_label": "Wikipédia, « Ludwig van Beethoven »"
           },
           {
             "number": 9,
-            "title": "Le vol qui a rendu la Joconde célèbre",
-            "text": "Aujourd'hui, la Joconde est le tableau le plus célèbre du monde, mais en 1910 ce n'était qu'une œuvre admirée parmi d'autres au Louvre. Puis, un matin d'août 1911, elle a disparu. Un ouvrier qui avait travaillé au musée était reparti avec, cachée sous ses vêtements. Les journaux du monde entier ont publié son visage, et des foules faisaient la queue rien que pour contempler l'emplacement vide sur le mur. Le tableau a refait surface à Florence deux ans plus tard, quand le voleur a tenté de le vendre. Désormais, tout le monde connaissait la femme au sourire de Léonard de Vinci, et elle attire les foules depuis.",
-            "read_more_label": "Wikipédia, « La Joconde »"
+            "title": "La statue de la Liberté, un cadeau de la France",
+            "text": "La statue la plus célèbre des États-Unis est française. La statue de la Liberté est un cadeau du peuple français, conçue par le sculpteur Frédéric Auguste Bartholdi. La structure en fer cachée à l'intérieur est l'œuvre de Gustave Eiffel, qui a construit plus tard la tour Eiffel. La statue a traversé l'Atlantique en pièces détachées, rangée dans plus de 200 caisses, et a été inaugurée dans le port de New York en 1886. Elle est en cuivre et était autrefois d'un brun brillant ; en une trentaine d'années, les intempéries lui ont donné le vert doux que tout le monde connaît.",
+            "read_more_label": "Wikipédia, « Statue de la Liberté »"
           },
           {
             "number": 10,
@@ -9869,419 +9869,19 @@
         {
           "number": 1,
           "id_in_report": "A1",
-          "name": "Le nombre d'or",
-          "concept": "Le nombre d'or est une proportion d'environ 1,618 pour 1, longtemps vantée comme particulièrement harmonieuse, et utilisée volontairement par certains artistes et architectes pour composer leurs œuvres.",
+          "name": "La Joconde",
+          "concept": "La Joconde est le tableau le plus célèbre du monde : le portrait d'une femme au léger sourire, peint par Léonard de Vinci au début des années 1500. Il est exposé au musée du Louvre, à Paris.",
           "content_type": "factual",
           "rep_type": "recall",
-          "hook": "Bien des affirmations célèbres à son sujet, comme une Joconde ou un Parthénon construits sur le nombre d'or, ne reposent sur aucune preuve.",
-          "example": "Salvador Dalí a peint Le Sacrement de la dernière Cène sur une toile en forme de rectangle d'or.",
-          "read_more_url": "https://fr.wikipedia.org/wiki/Nombre_d%27or",
-          "questions": [
-            {
-              "number": 1,
-              "type": "multiple_choice",
-              "text": "Quelle valeur, d'environ 1,618, est réputée rendre les formes particulièrement agréables à l'œil ?",
-              "learn_more": "Un rectangle dont la longueur vaut environ 1,618 fois la largeur est un « rectangle d'or ». Certains artistes, comme Dalí, l'ont utilisé exprès ; bien d'autres affirmations relèvent du mythe.",
-              "correct": "Le nombre d'or",
-              "wrong": [
-                "Le nombre pi",
-                "Le nombre e",
-                "La racine carrée de 2"
-              ]
-            },
-            {
-              "number": 2,
-              "type": "true_false",
-              "text": "Les historiens s'accordent à dire que Léonard de Vinci a construit la Joconde sur le nombre d'or.",
-              "learn_more": "Le nombre d'or est une proportion d'environ 1,618 pour 1. Rien dans les écrits de Léonard ne dit qu'il l'a utilisé pour la Joconde, alors que Dalí s'en est servi exprès.",
-              "answer": false
-            },
-            {
-              "number": 3,
-              "type": "fill_blank",
-              "text": "Le nombre d'or vaut environ _____.",
-              "learn_more": "Il vaut environ 1,618 : retirez un carré d'un rectangle d'or, et le morceau restant a de nouveau la même forme.",
-              "answer": [
-                "1,618"
-              ],
-              "word_bank": [
-                "1,618",
-                "3,142",
-                "2,718",
-                "1,414",
-                "1,5"
-              ]
-            }
-          ],
-          "familiar_or_surprising": "FAMILIAR",
-          "content_type_source": "copied from EN idea of the same number"
-        },
-        {
-          "number": 2,
-          "id_in_report": "A2",
-          "name": "La perspective linéaire (le point de fuite)",
-          "concept": "La perspective linéaire permet de donner de la profondeur à une image plate : les lignes parallèles, comme les bords d'une route, se rejoignent en un seul point de fuite sur l'horizon.",
-          "content_type": "framework",
-          "rep_type": "recall",
-          "hook": "Au début du XVe siècle, l'architecte Filippo Brunelleschi a prouvé qu'elle fonctionnait avec un panneau peint, un petit trou et un miroir, face au baptistère de Florence.",
-          "example": "Sur une photo de voie ferrée, les rails semblent se rejoindre au loin.",
-          "read_more_url": "https://fr.wikipedia.org/wiki/Perspective_lin%C3%A9aire",
-          "questions": [
-            {
-              "number": 1,
-              "type": "multiple_choice",
-              "text": "Quelle méthode de dessin donne de la profondeur à une image plate en faisant converger les rails ou les bords d'une route vers un même point de l'horizon ?",
-              "learn_more": "Les objets paraissent plus petits à mesure qu'ils s'éloignent. Les bords parallèles semblent donc se rejoindre en un « point de fuite », dont les artistes florentins ont fixé les règles au XVe siècle.",
-              "correct": "La perspective linéaire",
-              "wrong": [
-                "Le clair-obscur",
-                "Le pointillisme",
-                "Le cubisme"
-              ]
-            },
-            {
-              "number": 2,
-              "type": "true_false",
-              "text": "La perspective linéaire a été mise au point par des artistes italiens de la Renaissance.",
-              "learn_more": "Au début du XVe siècle, Filippo Brunelleschi, à Florence, a montré comment représenter la profondeur avec des lignes qui convergent vers un point de fuite, et les peintres ont suivi.",
-              "answer": true
-            },
-            {
-              "number": 3,
-              "type": "fill_blank",
-              "text": "En perspective linéaire, les lignes parallèles se rejoignent en un point de _____ sur l'horizon.",
-              "learn_more": "Comme des rails qui rétrécissent au loin, les lignes du tableau convergent vers un endroit où elles semblent disparaître.",
-              "answer": [
-                "fuite"
-              ],
-              "word_bank": [
-                "fuite",
-                "départ",
-                "repère",
-                "chute",
-                "côté"
-              ]
-            }
-          ],
-          "familiar_or_surprising": "FAMILIAR",
-          "content_type_source": "copied from EN idea of the same number"
-        },
-        {
-          "number": 3,
-          "id_in_report": "A3",
-          "name": "La règle des tiers",
-          "concept": "La règle des tiers veut qu'une image soit souvent plus réussie si on la divise en une grille de 3 sur 3 et qu'on place le sujet principal sur une des lignes, ou à un croisement, plutôt qu'au centre.",
-          "content_type": "framework",
-          "rep_type": "reflect",
-          "hook": "On la croit née avec la photographie, mais elle a été écrite pour la première fois en 1797, à l'intention des peintres de paysages.",
-          "example": "La grille que l'appareil photo de votre téléphone peut afficher à l'écran, c'est la règle des tiers.",
-          "read_more_url": "https://fr.wikipedia.org/wiki/R%C3%A8gle_des_tiers",
-          "questions": [
-            {
-              "number": 1,
-              "type": "multiple_choice",
-              "text": "Quel conseil de composition, en photo comme en peinture, recommande de placer le sujet principal hors du centre, là où se croisent des lignes imaginaires ?",
-              "learn_more": "Imaginez deux lignes horizontales et deux verticales. Placer le sujet sur ces lignes plutôt qu'au centre rend souvent l'image plus équilibrée et plus vivante.",
-              "correct": "La règle des tiers",
-              "wrong": [
-                "La règle des 180 degrés",
-                "Le clair-obscur",
-                "La perspective linéaire"
-              ]
-            },
-            {
-              "number": 2,
-              "type": "true_false",
-              "text": "La règle des tiers a été inventée pour les appareils photo numériques.",
-              "learn_more": "Elle a été écrite pour la première fois en 1797, pour les peintres de paysages. Les téléphones l'ont reprise bien plus tard avec leur grille à l'écran.",
-              "answer": false
-            },
-            {
-              "number": 3,
-              "type": "fill_blank",
-              "text": "La règle des tiers découpe une image en une grille de _____ cases égales.",
-              "learn_more": "Deux lignes horizontales et deux verticales forment neuf cases. Le sujet principal se place sur les lignes ou à leurs croisements, plutôt qu'au centre.",
-              "answer": [
-                "neuf"
-              ],
-              "word_bank": [
-                "neuf",
-                "trois",
-                "quatre",
-                "six",
-                "douze"
-              ]
-            }
-          ],
-          "familiar_or_surprising": "FAMILIAR",
-          "content_type_source": "copied from EN idea of the same number"
-        },
-        {
-          "number": 4,
-          "id_in_report": "A4",
-          "name": "L'impressionnisme",
-          "concept": "L'impressionnisme est un mouvement artistique du XIXe siècle, mené par des peintres comme Claude Monet, qui saisissait la lumière et l'instant par des touches rapides et visibles, souvent en plein air.",
-          "content_type": "factual",
-          "rep_type": "recall",
-          "hook": "Le nom était au départ une moquerie : en 1874, un critique a raillé le tableau de Monet Impression, soleil levant, et les artistes ont gardé l'étiquette.",
-          "example": "De près, un tableau de nymphéas de Monet n'est qu'un fouillis de touches ; avec du recul, il miroite comme un vrai bassin.",
-          "read_more_url": "https://fr.wikipedia.org/wiki/Impressionnisme",
-          "questions": [
-            {
-              "number": 1,
-              "type": "multiple_choice",
-              "text": "Quel mouvement artistique du XIXe siècle, mené par Claude Monet, utilisait des touches rapides et visibles pour saisir les changements de lumière ?",
-              "learn_more": "Monet, Renoir et leurs amis peignaient vite, souvent en plein air, pour saisir la lumière avant qu'elle change. Leurs touches libres ont choqué les critiques dans les années 1870.",
-              "correct": "L'impressionnisme",
-              "wrong": [
-                "Le cubisme",
-                "Le surréalisme",
-                "Le pop art"
-              ]
-            },
-            {
-              "number": 2,
-              "type": "true_false",
-              "text": "Le nom « impressionnisme » est né d'une moquerie d'un critique.",
-              "learn_more": "En 1874, le critique Louis Leroy s'est moqué du tableau de Monet Impression, soleil levant dans un article satirique. Les peintres ont gardé le nom.",
-              "answer": true
-            },
-            {
-              "number": 3,
-              "type": "fill_blank",
-              "text": "L'impressionnisme doit son nom au tableau de Claude Monet Impression, soleil _____.",
-              "learn_more": "Les impressionnistes saisissaient la lumière changeante par des touches rapides et visibles. En 1874, un critique s'est moqué d'eux avec le titre du port brumeux peint par Monet, et le nom est resté.",
-              "answer": [
-                "levant"
-              ],
-              "word_bank": [
-                "levant",
-                "couchant",
-                "d'hiver",
-                "du matin",
-                "de midi"
-              ]
-            }
-          ],
-          "familiar_or_surprising": "FAMILIAR",
-          "content_type_source": "copied from EN idea of the same number"
-        },
-        {
-          "number": 5,
-          "id_in_report": "A5",
-          "name": "Le fusil de Tchekhov",
-          "concept": "Le fusil de Tchekhov est la règle d'écriture selon laquelle chaque détail doit servir : si un fusil apparaît au début d'une histoire, il doit tirer avant la fin.",
-          "content_type": "wisdom",
-          "rep_type": "reflect",
-          "hook": "Anton Tchekhov le donnait comme conseil aux jeunes auteurs, pour couper tout ce qui est inutile. Aujourd'hui, on l'emploie aussi pour un indice glissé tôt qui servira plus tard.",
-          "example": "Dans le film Les Évadés (The Shawshank Redemption), un petit marteau de géologue apparaît au début et se révèle la clé de l'évasion.",
-          "read_more_url": "https://fr.wikipedia.org/wiki/Fusil_de_Tchekhov",
-          "questions": [
-            {
-              "number": 1,
-              "type": "multiple_choice",
-              "text": "Quelle règle d'écriture veut que chaque détail montré au début d'une histoire serve avant la fin ?",
-              "learn_more": "Le dramaturge Anton Tchekhov conseillait de supprimer tout ce qui ne sert pas : ne montrez pas un fusil chargé au premier acte si personne ne tire ensuite.",
-              "correct": "Le fusil de Tchekhov",
-              "wrong": [
-                "Le deus ex machina",
-                "La fausse piste",
-                "Le quatrième mur"
-              ]
-            },
-            {
-              "number": 2,
-              "type": "true_false",
-              "text": "Le fusil de Tchekhov veut qu'une histoire contienne beaucoup de détails inutiles, pour garder le lecteur en haleine.",
-              "learn_more": "C'est l'inverse : chaque détail doit avoir sa raison d'être. Ce qu'on montre tôt, comme le petit marteau des Évadés, doit servir plus tard.",
-              "answer": false
-            },
-            {
-              "number": 3,
-              "type": "fill_blank",
-              "text": "Selon le fusil de Tchekhov, si un fusil apparaît au début d'une histoire, il doit _____ avant la fin.",
-              "learn_more": "Le conseil d'Anton Tchekhov : ne montrez rien qui ne servira pas. Un fusil accroché au mur au premier acte doit tirer avant le rideau final.",
-              "answer": [
-                "tirer"
-              ],
-              "word_bank": [
-                "tirer",
-                "disparaître",
-                "rouiller",
-                "tomber",
-                "se briser"
-              ]
-            }
-          ],
-          "familiar_or_surprising": "FAMILIAR",
-          "content_type_source": "copied from EN idea of the same number"
-        },
-        {
-          "number": 6,
-          "id_in_report": "A6",
-          "name": "Le voyage du héros",
-          "concept": "Le voyage du héros est un schéma de récit présent dans les mythes du monde entier : un héros quitte son foyer, affronte des épreuves, remporte une victoire décisive et revient transformé.",
-          "content_type": "framework",
-          "rep_type": "reflect",
-          "hook": "George Lucas a déclaré avoir construit Star Wars délibérément sur ce modèle, décrit par Joseph Campbell dans son livre de 1949, Le Héros aux mille et un visages.",
-          "example": "Harry Potter, Le Roi lion et Le Seigneur des anneaux suivent en grande partie le même chemin : partir, être mis à l'épreuve, revenir changé.",
-          "read_more_url": "https://fr.wikipedia.org/wiki/Monomythe",
-          "questions": [
-            {
-              "number": 1,
-              "type": "multiple_choice",
-              "text": "Quel schéma de récit, décrit par Joseph Campbell, fait quitter son foyer au personnage principal, qui affronte des épreuves puis revient transformé ?",
-              "learn_more": "Dans son livre de 1949, Joseph Campbell retrouve ce parcours dans les mythes du monde entier : quitter le monde ordinaire, être éprouvé, vaincre et revenir transformé.",
-              "correct": "Le voyage du héros",
-              "wrong": [
-                "Le fusil de Tchekhov",
-                "Le quatrième mur",
-                "Le deus ex machina"
-              ]
-            },
-            {
-              "number": 2,
-              "type": "true_false",
-              "text": "George Lucas a déclaré avoir construit Star Wars délibérément sur le voyage du héros.",
-              "learn_more": "Lucas l'a dit ouvertement. Luke Skywalker quitte sa ferme, traverse des épreuves et triomphe : le parcours que Joseph Campbell avait repéré dans les mythes du monde entier.",
-              "answer": true
-            },
-            {
-              "number": 3,
-              "type": "fill_blank",
-              "text": "Dans le voyage du héros, le héros quitte son foyer, affronte des épreuves et finit par revenir _____.",
-              "learn_more": "Le voyage forme une boucle : le héros part, est mis à l'épreuve, triomphe et revient chez lui transformé, souvent avec quelque chose qui aidera les autres.",
-              "answer": [
-                "transformé"
-              ],
-              "word_bank": [
-                "transformé",
-                "vaincu",
-                "inchangé",
-                "oublié",
-                "rajeuni"
-              ]
-            }
-          ],
-          "familiar_or_surprising": "FAMILIAR",
-          "content_type_source": "copied from EN idea of the same number"
-        },
-        {
-          "number": 7,
-          "id_in_report": "A7",
-          "name": "Briser le quatrième mur",
-          "concept": "Le quatrième mur est le mur invisible qui sépare la scène, ou l'écran, du public. On le « brise » quand un personnage s'adresse directement aux spectateurs.",
-          "content_type": "framework",
-          "rep_type": "recall",
-          "hook": "En 1758, Denis Diderot conseillait aux acteurs d'imaginer un grand mur sur le devant de la scène et de jouer comme si la toile ne se levait pas.",
-          "example": "Dans Fleabag ou La Folle Journée de Ferris Bueller, le personnage principal se tourne vers la caméra et nous parle.",
-          "read_more_url": "https://fr.wikipedia.org/wiki/Quatri%C3%A8me_mur",
-          "questions": [
-            {
-              "number": 1,
-              "type": "multiple_choice",
-              "text": "Quelle expression désigne le fait, pour un personnage de théâtre ou de film, de se tourner vers le public pour lui parler directement ?",
-              "learn_more": "Un décor de théâtre a trois murs ; le « quatrième » est le mur invisible tourné vers le public. Quand un personnage nous parle à travers lui, il le brise.",
-              "correct": "Briser le quatrième mur",
-              "wrong": [
-                "Voler la vedette",
-                "Brûler les planches",
-                "Faire un tabac"
-              ]
-            },
-            {
-              "number": 2,
-              "type": "true_false",
-              "text": "Le quatrième mur est le mur du fond d'une scène de théâtre.",
-              "learn_more": "C'est le mur imaginaire sur le devant de la scène, entre les acteurs et le public. Les acteurs font d'ordinaire comme s'il était bien réel.",
-              "answer": false
-            },
-            {
-              "number": 3,
-              "type": "fill_blank",
-              "text": "Le quatrième mur est le mur imaginaire entre les acteurs et le _____.",
-              "learn_more": "En 1758, Denis Diderot conseillait aux acteurs d'imaginer un grand mur sur le devant de la scène. S'adresser aux spectateurs, c'est briser ce mur.",
-              "answer": [
-                "public"
-              ],
-              "word_bank": [
-                "public",
-                "metteur en scène",
-                "orchestre",
-                "décor",
-                "souffleur"
-              ]
-            }
-          ],
-          "familiar_or_surprising": "FAMILIAR",
-          "content_type_source": "copied from EN idea of the same number"
-        },
-        {
-          "number": 8,
-          "id_in_report": "A8",
-          "name": "Fontaine, de Duchamp (le ready-made)",
-          "concept": "En 1917, Marcel Duchamp a présenté à une exposition un urinoir acheté dans le commerce, signé « R. Mutt », comme une sculpture intitulée Fontaine. Faire d'un objet ordinaire une œuvre, un « ready-made », a changé ce que l'art pouvait être.",
-          "content_type": "factual",
-          "rep_type": "reflect",
-          "hook": "En 2004, 500 professionnels britanniques de l'art l'ont élue œuvre la plus influente du XXe siècle, devant Picasso.",
-          "example": "Une banane scotchée au mur d'une galerie et vendue comme œuvre d'art en est un écho moderne.",
-          "read_more_url": "https://fr.wikipedia.org/wiki/Fontaine_(Duchamp)",
-          "questions": [
-            {
-              "number": 1,
-              "type": "multiple_choice",
-              "text": "Quelle œuvre célèbre de 1917 n'était qu'un objet ordinaire acheté dans le commerce, signé « R. Mutt » et proposé à une exposition ?",
-              "learn_more": "Marcel Duchamp l'a présentée à une exposition new-yorkaise pour poser une question : qu'est-ce qui fait une œuvre d'art ? Ce « ready-made » a bouleversé l'art moderne.",
-              "correct": "Fontaine, de Duchamp",
-              "wrong": [
-                "Les Boîtes de soupe Campbell, de Warhol",
-                "Guernica, de Picasso",
-                "La Persistance de la mémoire, de Dalí"
-              ]
-            },
-            {
-              "number": 2,
-              "type": "true_false",
-              "text": "L'urinoir original que Marcel Duchamp a présenté sous le titre Fontaine en 1917 est encore exposé aujourd'hui.",
-              "learn_more": "L'original a été perdu peu après 1917. Les exemplaires visibles dans les musées sont des répliques approuvées par Duchamp dans les années 1950 et 1960.",
-              "answer": false
-            },
-            {
-              "number": 3,
-              "type": "fill_blank",
-              "text": "Fontaine, de Marcel Duchamp, est un _____ qu'il a signé et présenté comme une sculpture.",
-              "learn_more": "Duchamp a pris un simple urinoir, l'a signé « R. Mutt » et l'a intitulé Fontaine. Son idée : le choix d'un artiste peut faire d'un objet ordinaire une œuvre d'art.",
-              "answer": [
-                "urinoir"
-              ],
-              "word_bank": [
-                "urinoir",
-                "lavabo",
-                "seau",
-                "évier",
-                "robinet"
-              ]
-            }
-          ],
-          "familiar_or_surprising": "SURPRISING",
-          "content_type_source": "copied from EN idea of the same number"
-        },
-        {
-          "number": 9,
-          "id_in_report": "A9",
-          "name": "Le vol qui a rendu la Joconde célèbre",
-          "concept": "La Joconde n'a pas toujours été le tableau le plus célèbre du monde. Elle l'est devenue après avoir été volée au Louvre en 1911 et avoir disparu pendant deux ans.",
-          "content_type": "factual",
-          "rep_type": "recall",
-          "hook": "Pendant sa disparition, des foules faisaient la queue au Louvre rien que pour regarder l'emplacement vide sur le mur.",
-          "example": "Aujourd'hui, les visiteurs font la queue pour apercevoir un tableau plutôt petit derrière une épaisse vitre, en partie à cause d'un vol vieux de plus d'un siècle.",
+          "hook": "Elle n'est devenue une vedette qu'après avoir été volée en 1911 et avoir disparu pendant deux ans.",
+          "example": "Chaque année, des millions de visiteurs font la queue au Louvre pour apercevoir un tableau assez petit, protégé par une épaisse vitre.",
           "read_more_url": "https://fr.wikipedia.org/wiki/La_Joconde",
           "questions": [
             {
               "number": 1,
               "type": "multiple_choice",
-              "text": "Quel célèbre tableau d'une femme au léger sourire est devenu mondialement connu après avoir été volé au musée du Louvre en 1911 ?",
-              "learn_more": "Le vol a fait la une des journaux du monde entier pendant deux ans. Quand le tableau est revenu, tout le monde connaissait son visage.",
+              "text": "Quel tableau d'une femme au léger sourire, peint par Léonard de Vinci, est le plus célèbre du monde ?",
+              "learn_more": "Léonard l'a peinte au début des années 1500. Elle est devenue vraiment célèbre dans le monde entier en 1911, quand elle a été volée au Louvre et a fait la une des journaux pendant deux ans.",
               "correct": "La Joconde",
               "wrong": [
                 "La Nuit étoilée",
@@ -10292,29 +9892,429 @@
             {
               "number": 2,
               "type": "true_false",
-              "text": "La Joconde a été volée au Louvre en 1911 et n'a jamais été retrouvée.",
-              "learn_more": "Elle a été retrouvée en Italie environ deux ans plus tard et rendue au Louvre, à Paris, où elle est toujours exposée, plus célèbre que jamais.",
+              "text": "La Joconde a été peinte par Léonard de Vinci.",
+              "learn_more": "Léonard l'a commencée vers 1503 et l'a gardée auprès de lui jusqu'à la fin de sa vie.",
+              "answer": true
+            },
+            {
+              "number": 3,
+              "type": "fill_blank",
+              "text": "La Joconde est exposée au _____, à Paris.",
+              "learn_more": "Elle est exposée derrière une épaisse vitre au Louvre, d'où elle a été volée en 1911 avant d'y revenir deux ans plus tard.",
+              "answer": [
+                "Louvre"
+              ],
+              "word_bank": [
+                "Louvre",
+                "Prado",
+                "Vatican",
+                "MoMA",
+                "Rijksmuseum"
+              ]
+            }
+          ],
+          "familiar_or_surprising": "FAMILIAR",
+          "content_type_source": "Set with the idea in the pub-quiz pass, 17 Dec 2026"
+        },
+        {
+          "number": 2,
+          "id_in_report": "A2",
+          "name": "Les couleurs primaires",
+          "concept": "En peinture, les trois couleurs primaires sont le rouge, le jaune et le bleu. En mélangeant deux d'entre elles, on obtient les autres couleurs principales : bleu et jaune donnent du vert, rouge et jaune de l'orange, rouge et bleu du violet.",
+          "content_type": "factual",
+          "rep_type": "recall",
+          "hook": "Les écrans utilisent un autre trio : ils mélangent des lumières rouge, verte et bleue.",
+          "example": "Avec seulement du rouge, du jaune, du bleu et un peu de blanc, un peintre peut obtenir presque toutes les couleurs d'un paysage.",
+          "read_more_url": "https://fr.wikipedia.org/wiki/Couleur_primaire",
+          "questions": [
+            {
+              "number": 1,
+              "type": "multiple_choice",
+              "text": "Comment appelle-t-on le rouge, le jaune et le bleu, les trois couleurs de peinture qui permettent d'obtenir presque toutes les autres ?",
+              "learn_more": "Les peintres considèrent depuis longtemps le rouge, le jaune et le bleu comme leur point de départ : en mélangeant deux d'entre eux, on obtient du vert, de l'orange ou du violet.",
+              "correct": "Les couleurs primaires",
+              "wrong": [
+                "Les couleurs pastel",
+                "Les couleurs neutres",
+                "Les couleurs de l'arc-en-ciel"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "true_false",
+              "text": "Mélanger de la peinture bleue et de la peinture jaune donne du vert.",
+              "learn_more": "Bleu et jaune donnent du vert, rouge et jaune de l'orange, et rouge et bleu du violet.",
+              "answer": true
+            },
+            {
+              "number": 3,
+              "type": "fill_blank",
+              "text": "En peinture, le mélange du rouge et du jaune donne une teinte _____.",
+              "learn_more": "Rouge et jaune donnent de l'orange. Ajoutez du bleu, et le mélange tire vers le marron.",
+              "answer": [
+                "orange"
+              ],
+              "word_bank": [
+                "orange",
+                "verte",
+                "violette",
+                "marron",
+                "rose"
+              ]
+            }
+          ],
+          "familiar_or_surprising": "FAMILIAR",
+          "content_type_source": "Set with the idea in the pub-quiz pass, 17 Dec 2026"
+        },
+        {
+          "number": 3,
+          "id_in_report": "A3",
+          "name": "William Shakespeare",
+          "concept": "William Shakespeare est un dramaturge anglais qui a écrit il y a environ 400 ans. Ses pièces, comme Roméo et Juliette, Hamlet et Macbeth, sont encore jouées dans le monde entier.",
+          "content_type": "factual",
+          "rep_type": "recall",
+          "hook": "Les anglophones emploient encore chaque jour des expressions qu'il a rendues célèbres, comme « wild-goose chase », une course inutile.",
+          "example": "Le film West Side Story transpose Roméo et Juliette dans les rues de New York.",
+          "read_more_url": "https://fr.wikipedia.org/wiki/William_Shakespeare",
+          "questions": [
+            {
+              "number": 1,
+              "type": "multiple_choice",
+              "text": "Quel dramaturge anglais a écrit Roméo et Juliette, Hamlet et Macbeth ?",
+              "learn_more": "Shakespeare a écrit près de 40 pièces il y a environ 400 ans, et elles sont encore jouées et adaptées au cinéma dans le monde entier.",
+              "correct": "William Shakespeare",
+              "wrong": [
+                "Charles Dickens",
+                "Jane Austen",
+                "Oscar Wilde"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "true_false",
+              "text": "Roméo et Juliette, de Shakespeare, est une histoire d'amour qui finit bien.",
+              "learn_more": "C'est une tragédie : les deux jeunes amoureux viennent de familles qui se détestent, et tous deux meurent à la fin.",
               "answer": false
             },
             {
               "number": 3,
               "type": "fill_blank",
-              "text": "La Joconde, devenue mondialement célèbre après un vol en 1911, a été peinte par _____ de Vinci.",
-              "learn_more": "Léonard l'a peinte au début des années 1500. Les experts l'admiraient depuis des siècles, mais le vol de 1911 en a fait le tableau le plus célèbre du monde.",
+              "text": "La réplique la plus célèbre de Shakespeare : « Être ou ne pas être, telle est la _____. »",
+              "learn_more": "Le prince Hamlet la prononce en se demandant si la vie vaut ses tourments. C'est peut-être la phrase la plus connue de la langue anglaise.",
               "answer": [
-                "Léonard"
+                "question"
               ],
               "word_bank": [
-                "Léonard",
-                "Michel-Ange",
+                "question",
+                "réponse",
+                "vérité",
+                "solution",
+                "chanson"
+              ]
+            }
+          ],
+          "familiar_or_surprising": "FAMILIAR",
+          "content_type_source": "Set with the idea in the pub-quiz pass, 17 Dec 2026"
+        },
+        {
+          "number": 4,
+          "id_in_report": "A4",
+          "name": "Vincent van Gogh",
+          "concept": "Vincent van Gogh est un peintre néerlandais célèbre pour ses ciels nocturnes tourbillonnants et ses tournesols éclatants. Il a vendu très peu de tableaux de son vivant ; ils comptent aujourd'hui parmi les plus chers du monde.",
+          "content_type": "factual",
+          "rep_type": "recall",
+          "hook": "Il a peint La Nuit étoilée de mémoire, d'après la vue depuis sa fenêtre.",
+          "example": "Ses tournesols font partie des images les plus reproduites sur les affiches, les tasses et les sacs en toile.",
+          "read_more_url": "https://fr.wikipedia.org/wiki/Vincent_van_Gogh",
+          "questions": [
+            {
+              "number": 1,
+              "type": "multiple_choice",
+              "text": "Quel peintre néerlandais a peint La Nuit étoilée et une célèbre série de tournesols ?",
+              "learn_more": "Van Gogh peignait par touches épaisses et tourbillonnantes, avec des couleurs vives. La plupart de ses tableaux les plus connus datent des deux dernières années de sa vie.",
+              "correct": "Vincent van Gogh",
+              "wrong": [
+                "Claude Monet",
+                "Pablo Picasso",
+                "Salvador Dalí"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "true_false",
+              "text": "Vincent van Gogh était riche et célèbre de son vivant.",
+              "learn_more": "Il a vendu très peu de tableaux de son vivant et dépendait de son frère pour vivre. La gloire est venue après sa mort.",
+              "answer": false
+            },
+            {
+              "number": 3,
+              "type": "fill_blank",
+              "text": "Vincent van Gogh est célèbre pour ses tableaux de _____ d'un jaune éclatant.",
+              "learn_more": "Il a peint plusieurs tableaux de tournesols dans un vase, en partie pour décorer la chambre d'un ami.",
+              "answer": [
+                "tournesols"
+              ],
+              "word_bank": [
+                "tournesols",
+                "bananes",
+                "citrons",
+                "taxis",
+                "canards"
+              ]
+            }
+          ],
+          "familiar_or_surprising": "FAMILIAR",
+          "content_type_source": "Set with the idea in the pub-quiz pass, 17 Dec 2026"
+        },
+        {
+          "number": 5,
+          "id_in_report": "A5",
+          "name": "Michel-Ange et la chapelle Sixtine",
+          "concept": "Michel-Ange a peint le plafond de la chapelle Sixtine, au Vatican, entre 1508 et 1512. Il a aussi sculpté la célèbre statue de David, en marbre.",
+          "content_type": "factual",
+          "rep_type": "recall",
+          "hook": "Il se considérait avant tout comme un sculpteur et n'a accepté ce plafond qu'à contrecœur.",
+          "example": "La scène la plus connue du plafond montre le doigt de Dieu qui se tend vers celui d'Adam.",
+          "read_more_url": "https://fr.wikipedia.org/wiki/Plafond_de_la_chapelle_Sixtine",
+          "questions": [
+            {
+              "number": 1,
+              "type": "multiple_choice",
+              "text": "Quel artiste italien a peint le plafond de la chapelle Sixtine et sculpté la statue de David ?",
+              "learn_more": "Michel-Ange a passé environ quatre ans à peindre ce plafond, perché sur un échafaudage. Il se voyait d'abord comme un sculpteur.",
+              "correct": "Michel-Ange",
+              "wrong": [
+                "Léonard de Vinci",
                 "Raphaël",
-                "Donatello",
-                "Pablo"
+                "Donatello"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "true_false",
+              "text": "La chapelle Sixtine, dont Michel-Ange a peint le plafond, se trouve au Vatican.",
+              "learn_more": "C'est la chapelle du pape, dans la Cité du Vatican, au cœur de Rome. On y élit encore les nouveaux papes.",
+              "answer": true
+            },
+            {
+              "number": 3,
+              "type": "fill_blank",
+              "text": "La célèbre statue de David, de Michel-Ange, est sculptée dans le _____.",
+              "learn_more": "Il a sculpté David dans un seul bloc de marbre blanc. La statue mesure environ cinq mètres de haut et se trouve à Florence.",
+              "answer": [
+                "marbre"
+              ],
+              "word_bank": [
+                "marbre",
+                "bois",
+                "bronze",
+                "plâtre",
+                "verre"
+              ]
+            }
+          ],
+          "familiar_or_surprising": "FAMILIAR",
+          "content_type_source": "Set with the idea in the pub-quiz pass, 17 Dec 2026"
+        },
+        {
+          "number": 6,
+          "id_in_report": "A6",
+          "name": "Pablo Picasso",
+          "concept": "Pablo Picasso est un artiste espagnol, le peintre le plus célèbre du XXe siècle. Il a contribué à inventer le cubisme, qui montre les personnes et les objets décomposés en formes plates et anguleuses.",
+          "content_type": "factual",
+          "rep_type": "recall",
+          "hook": "Enfant, il dessinait déjà comme un grand maître ; il a passé sa vie à briser les règles.",
+          "example": "Un visage de Picasso montre souvent les deux yeux et un nez de profil en même temps.",
+          "read_more_url": "https://fr.wikipedia.org/wiki/Pablo_Picasso",
+          "questions": [
+            {
+              "number": 1,
+              "type": "multiple_choice",
+              "text": "Quel artiste espagnol, célèbre pour ses visages montrés sous plusieurs angles à la fois, a contribué à inventer le cubisme ?",
+              "learn_more": "Picasso et son ami Georges Braque ont décomposé les personnes et les objets en formes plates et anguleuses, comme vus de plusieurs côtés à la fois.",
+              "correct": "Pablo Picasso",
+              "wrong": [
+                "Vincent van Gogh",
+                "Claude Monet",
+                "Léonard de Vinci"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "true_false",
+              "text": "Pablo Picasso est né en Espagne.",
+              "learn_more": "Il est né à Malaga, dans le sud de l'Espagne, en 1881, et a passé l'essentiel de sa vie d'adulte en France.",
+              "answer": true
+            },
+            {
+              "number": 3,
+              "type": "fill_blank",
+              "text": "Le cubisme de Picasso décompose les visages et les objets en _____ plates et anguleuses.",
+              "learn_more": "Visages et objets y apparaissent en formes plates et anguleuses, comme vus de plusieurs côtés à la fois. Un critique s'est moqué des premiers tableaux, qu'il disait faits de petits cubes, et le nom de cubisme est resté.",
+              "answer": [
+                "formes"
+              ],
+              "word_bank": [
+                "formes",
+                "couleurs",
+                "notes",
+                "lettres",
+                "vagues"
+              ]
+            }
+          ],
+          "familiar_or_surprising": "FAMILIAR",
+          "content_type_source": "Set with the idea in the pub-quiz pass, 17 Dec 2026"
+        },
+        {
+          "number": 7,
+          "id_in_report": "A7",
+          "name": "Monet et l'impressionnisme",
+          "concept": "L'impressionnisme est un style de peinture né en France dans les années 1870. Des peintres comme Claude Monet saisissaient la lumière par des touches rapides et visibles, souvent en plein air. Monet est célèbre pour ses nymphéas.",
+          "content_type": "factual",
+          "rep_type": "recall",
+          "hook": "Le nom est né d'une moquerie d'un critique à propos du tableau de Monet Impression, soleil levant.",
+          "example": "Monet a peint le bassin de son propre jardin environ 250 fois, sous toutes les lumières.",
+          "read_more_url": "https://fr.wikipedia.org/wiki/Impressionnisme",
+          "questions": [
+            {
+              "number": 1,
+              "type": "multiple_choice",
+              "text": "Quel peintre français, chef de file de l'impressionnisme, est célèbre pour avoir peint les nymphéas de son jardin ?",
+              "learn_more": "Monet a peint le bassin de son jardin environ 250 fois. L'impressionnisme tire même son nom d'un de ses tableaux, Impression, soleil levant, après qu'un critique a employé le mot pour se moquer.",
+              "correct": "Claude Monet",
+              "wrong": [
+                "Pablo Picasso",
+                "Salvador Dalí",
+                "Andy Warhol"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "true_false",
+              "text": "Les impressionnistes comme Monet peignaient souvent en plein air pour saisir les changements de lumière.",
+              "learn_more": "Ils travaillaient vite, par touches rapides et visibles, pour saisir un instant avant que la lumière change.",
+              "answer": true
+            },
+            {
+              "number": 3,
+              "type": "fill_blank",
+              "text": "L'impressionnisme est né dans les années 1870 en _____.",
+              "learn_more": "Les impressionnistes ont organisé leur première exposition de groupe à Paris en 1874, après avoir été rejetés par le monde officiel de l'art.",
+              "answer": [
+                "France"
+              ],
+              "word_bank": [
+                "France",
+                "Égypte",
+                "Chine",
+                "Argentine",
+                "Inde"
+              ]
+            }
+          ],
+          "familiar_or_surprising": "FAMILIAR",
+          "content_type_source": "Set with the idea in the pub-quiz pass, 17 Dec 2026"
+        },
+        {
+          "number": 8,
+          "id_in_report": "A8",
+          "name": "Beethoven, le compositeur sourd",
+          "concept": "Ludwig van Beethoven est un compositeur allemand, l'un des plus célèbres de tous les temps. Il a continué à composer après être devenu sourd, notamment sa Neuvième Symphonie et son « Hymne à la joie ».",
+          "content_type": "factual",
+          "rep_type": "recall",
+          "hook": "Lors de la première de sa Neuvième Symphonie, il a fallu le retourner pour qu'il voie le public applaudir.",
+          "example": "Les quatre notes qui ouvrent sa Cinquième Symphonie, pom-pom-pom-POM, sont les plus célèbres de la musique classique.",
+          "read_more_url": "https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven",
+          "questions": [
+            {
+              "number": 1,
+              "type": "multiple_choice",
+              "text": "Quel compositeur allemand a continué à écrire certaines des musiques les plus célèbres du monde après être devenu sourd ?",
+              "learn_more": "L'ouïe de Beethoven a commencé à baisser vers la fin de sa vingtaine. Il a continué à composer, dans sa tête et sur le papier, jusqu'à la fin de sa vie.",
+              "correct": "Ludwig van Beethoven",
+              "wrong": [
+                "Wolfgang Amadeus Mozart",
+                "Jean-Sébastien Bach",
+                "Frédéric Chopin"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "true_false",
+              "text": "Beethoven a écrit certaines de ses œuvres les plus célèbres après avoir perdu l'ouïe.",
+              "learn_more": "Il a écrit sa Neuvième Symphonie, avec son « Hymne à la joie », alors qu'il était presque complètement sourd.",
+              "answer": true
+            },
+            {
+              "number": 3,
+              "type": "fill_blank",
+              "text": "Beethoven a composé neuf _____, dont la célèbre Cinquième et la Neuvième.",
+              "learn_more": "Une symphonie est une longue œuvre pour orchestre complet. La Cinquième s'ouvre sur quatre des notes les plus connues de la musique : pom-pom-pom-POM.",
+              "answer": [
+                "symphonies"
+              ],
+              "word_bank": [
+                "symphonies",
+                "chansons",
+                "valses",
+                "messes",
+                "berceuses"
               ]
             }
           ],
           "familiar_or_surprising": "SURPRISING",
-          "content_type_source": "Set with the idea in the Fifth-Grader rewrite, 10 Dec 2026"
+          "content_type_source": "Set with the idea in the pub-quiz pass, 17 Dec 2026"
+        },
+        {
+          "number": 9,
+          "id_in_report": "A9",
+          "name": "La statue de la Liberté, un cadeau de la France",
+          "concept": "La statue de la Liberté, à New York, est un cadeau du peuple français aux États-Unis, inaugurée en 1886. Sa structure intérieure a été conçue par Gustave Eiffel, l'ingénieur de la tour Eiffel.",
+          "content_type": "factual",
+          "rep_type": "recall",
+          "hook": "Elle a traversé l'Atlantique en pièces détachées, rangée dans plus de 200 caisses.",
+          "example": "La statue est en cuivre et était autrefois d'un brun brillant ; les intempéries l'ont peu à peu rendue verte.",
+          "read_more_url": "https://fr.wikipedia.org/wiki/Statue_de_la_Libert%C3%A9",
+          "questions": [
+            {
+              "number": 1,
+              "type": "multiple_choice",
+              "text": "Quelle statue géante, dans le port de New York, est un cadeau de la France aux États-Unis ?",
+              "learn_more": "Un sculpteur français l'a conçue, le public français a aidé à la financer, et elle a traversé l'Atlantique en pièces détachées.",
+              "correct": "La statue de la Liberté",
+              "wrong": [
+                "Le Christ Rédempteur",
+                "Le Grand Sphinx",
+                "La Petite Sirène"
+              ]
+            },
+            {
+              "number": 2,
+              "type": "true_false",
+              "text": "La statue de la Liberté est un cadeau du peuple français.",
+              "learn_more": "La France l'a offerte pour célébrer son amitié avec les États-Unis. Elle a été inaugurée en 1886.",
+              "answer": true
+            },
+            {
+              "number": 3,
+              "type": "fill_blank",
+              "text": "La statue de la Liberté tient une _____ levée dans sa main droite.",
+              "learn_more": "Elle lève une torche dans sa main droite et tient une tablette dans sa main gauche. Son nom complet est La Liberté éclairant le monde.",
+              "answer": [
+                "torche"
+              ],
+              "word_bank": [
+                "torche",
+                "épée",
+                "cloche",
+                "harpe",
+                "rose"
+              ]
+            }
+          ],
+          "familiar_or_surprising": "SURPRISING",
+          "content_type_source": "Set with the idea in the pub-quiz pass, 17 Dec 2026"
         },
         {
           "number": 10,
