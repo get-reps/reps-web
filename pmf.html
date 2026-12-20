@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quick feedback | REPS</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#FFFAF7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/pages.css">
+<style>
+  :root {
+    --terra: #B65C32;
+    --terra-hover: #9C4C27;
+    --ink-muted: #5C524A;
+  }
+  .ask { max-width: 640px; padding-top: 48px; padding-bottom: 88px; }
+  .recorded-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: var(--paper);
+    border: 1px solid rgba(33, 26, 20, .14);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--ink);
+    margin-bottom: 20px;
+  }
+  .recorded-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--terra);
+    flex-shrink: 0;
+  }
+  .ask h1 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(32px, 5vw, 44px);
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+  }
+  .ask .lede {
+    font-family: var(--serif);
+    font-size: 19px;
+    line-height: 1.55;
+    color: var(--ink-muted);
+    margin: 0 0 32px;
+  }
+  .pmf-form .field {
+    margin-bottom: 22px;
+  }
+  .pmf-form label {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0;
+    color: var(--ink);
+  }
+  .pmf-form .opt {
+    font-weight: 400;
+    color: var(--ink-muted);
+    margin-left: 4px;
+  }
+  .pmf-form textarea {
+    width: 100%;
+    min-height: 92px;
+    padding: 13px 15px;
+    border-radius: 12px;
+    border: 1px solid rgba(33, 26, 20, .18);
+    background: var(--paper);
+    font: inherit;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--ink);
+    resize: vertical;
+  }
+  .pmf-form textarea:focus {
+    outline: none;
+    border-color: var(--terra);
+    box-shadow: 0 0 0 3px rgba(182, 92, 50, .16);
+  }
+  .actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+  }
+  .btn-primary {
+    appearance: none;
+    border: 0;
+    border-radius: 999px;
+    background: var(--terra);
+    color: #FFFFFF;
+    font: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 14px 28px;
+    cursor: pointer;
+    transition: background-color 140ms ease;
+  }
+  .btn-primary:hover:not(:disabled) {
+    background: var(--terra-hover);
+  }
+  .btn-primary:disabled {
+    opacity: 0.6;
+    cursor: default;
+  }
+  .btn-secondary {
+    appearance: none;
+    background: none;
+    border: 0;
+    padding: 8px 4px;
+    font: inherit;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--ink-muted);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+  }
+  .btn-secondary:hover {
+    color: var(--ink);
+  }
+  .status-msg {
+    margin-top: 16px;
+    font-size: 15px;
+    color: #9C2F28;
+  }
+  .home-link {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--terra);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .btn-primary { transition: none; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/" aria-label="REPS home">
+    <img src="/product/assets/app-icon-512.png" alt="" width="30" height="30">
+    <span class="wordmark">REPS</span>
+  </a>
+</header>
+<main class="ask">
+  <section id="form-view">
+    <div id="q1-pill" class="recorded-pill" hidden>
+      <span class="recorded-dot" aria-hidden="true"></span>
+      <span id="q1-text"></span>
+    </div>
+    <h1>Got it. Thanks for tapping.</h1>
+    <p class="lede">Your answer is saved. If you have 30 seconds, three quick notes help me decide what to build next. Every box is optional.</p>
+
+    <form id="pmf-form" class="pmf-form" novalidate>
+      <div class="field">
+        <label for="who">Who do you think REPS fits best?<span class="opt">(optional)</span></label>
+        <textarea id="who" name="who" maxlength="2000" rows="3"></textarea>
+      </div>
+      <div class="field">
+        <label for="benefit">What is the main benefit you get from REPS?<span class="opt">(optional)</span></label>
+        <textarea id="benefit" name="benefit" maxlength="2000" rows="3"></textarea>
+      </div>
+      <div class="field">
+        <label for="improve">What would make REPS better for you?<span class="opt">(optional)</span></label>
+        <textarea id="improve" name="improve" maxlength="2000" rows="3"></textarea>
+      </div>
+
+      <div class="actions">
+        <button id="submit-btn" class="btn-primary" type="submit">Send my notes</button>
+        <button id="skip-btn" class="btn-secondary" type="button">I'm done</button>
+      </div>
+      <p id="error-msg" class="status-msg" role="alert" hidden></p>
+    </form>
+  </section>
+
+  <section id="done-view" hidden>
+    <h1>Thanks for telling me.</h1>
+    <p class="lede">Your notes went straight to Mike. Every reply helps decide what gets built next.</p>
+    <a class="home-link" href="https://www.getreps.io/">Back to REPS</a>
+  </section>
+
+  <section id="invalid-view" hidden>
+    <h1>That survey link isn't active.</h1>
+    <p class="lede">If you want to share feedback directly, email <a href="mailto:mike@getreps.io?subject=REPS%20feedback">mike@getreps.io</a>. I read every note.</p>
+    <a class="home-link" href="https://www.getreps.io/">Back to REPS</a>
+  </section>
+</main>
+<script>
+(function () {
+  var ENDPOINT = "https://vciosaulrfvddcenblmo.supabase.co/functions/v1/survey-vote";
+  var Q1_LABELS = {
+    very_disappointed: "Recorded: Very disappointed",
+    somewhat_disappointed: "Recorded: Somewhat disappointed",
+    not_disappointed: "Recorded: Not disappointed"
+  };
+
+  var params = new URLSearchParams(window.location.search);
+  var token = (params.get("t") || "").trim();
+  var q1 = (params.get("q1") || "").trim();
+
+  var formView = document.getElementById("form-view");
+  var doneView = document.getElementById("done-view");
+  var invalidView = document.getElementById("invalid-view");
+  var q1Pill = document.getElementById("q1-pill");
+  var q1Text = document.getElementById("q1-text");
+  var form = document.getElementById("pmf-form");
+  var submitBtn = document.getElementById("submit-btn");
+  var skipBtn = document.getElementById("skip-btn");
+  var errorMsg = document.getElementById("error-msg");
+
+  function show(view) {
+    formView.hidden = view !== "form";
+    doneView.hidden = view !== "done";
+    invalidView.hidden = view !== "invalid";
+  }
+
+  if (!token) {
+    show("invalid");
+    return;
+  }
+
+  if (Q1_LABELS[q1]) {
+    q1Text.textContent = Q1_LABELS[q1];
+    q1Pill.hidden = false;
+  }
+
+  skipBtn.addEventListener("click", function () {
+    show("done");
+  });
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    errorMsg.hidden = true;
+    errorMsg.textContent = "";
+
+    var answers = {
+      who: document.getElementById("who").value.trim(),
+      benefit: document.getElementById("benefit").value.trim(),
+      improve: document.getElementById("improve").value.trim()
+    };
+
+    if (!answers.who && !answers.benefit && !answers.improve) {
+      show("done");
+      return;
+    }
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Sending...";
+
+    fetch(ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ t: token, answers: answers })
+    })
+      .then(function (res) {
+        if (res.ok) {
+          show("done");
+          return;
+        }
+        if (res.status === 400) {
+          show("invalid");
+          return;
+        }
+        throw new Error("save_failed");
+      })
+      .catch(function () {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Send my notes";
+        errorMsg.textContent = "Couldn't save your notes. Try sending again, or reply to Mike's email.";
+        errorMsg.hidden = false;
+      });
+  });
+})();
+</script>
+</body>
+</html>
