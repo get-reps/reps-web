@@ -298,7 +298,7 @@
           show("done");
           return;
         }
-        if (result.status === 400 && result.data && result.data.error === "invalid_token") {
+        if (result.status === 400 && result.data && (result.data.error === "invalid_token" || result.data.error === "invalid_token_type")) {
           show("invalid");
           return;
         }
@@ -313,7 +313,7 @@
       .catch(function () {
         submitBtn.disabled = false;
         submitBtn.textContent = "Save my answer";
-        showError("Couldn't save your answer. Nothing was recorded yet. Try again in a moment, or email mike@getreps.io.");
+        showError("Something went wrong while confirming your save. Please try again in a moment, or email mike@getreps.io.");
       });
   });
 })();
