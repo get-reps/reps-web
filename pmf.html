@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quick feedback | REPS</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#FFFAF7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/pages.css">
+<style>
+  :root {
+    --terra: #B65C32;
+    --terra-hover: #9C4C27;
+    --ink-muted: #5C524A;
+  }
+  .ask { max-width: 640px; padding-top: 48px; padding-bottom: 88px; }
+  .ask h1 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(32px, 5vw, 44px);
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+  }
+  .ask .lede {
+    font-family: var(--serif);
+    font-size: 19px;
+    line-height: 1.55;
+    color: var(--ink-muted);
+    margin: 0 0 28px;
+  }
+  .q1-group {
+    border: 0;
+    margin: 0 0 28px;
+    padding: 0;
+  }
+  .q1-group legend {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 12px;
+  }
+  .q1-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .q1-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 16px;
+    border-radius: 12px;
+    border: 1.5px solid rgba(33, 26, 20, .16);
+    background: var(--paper);
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--ink);
+    transition: border-color 120ms ease, background-color 120ms ease;
+  }
+  .q1-option:has(input:checked) {
+    border-color: var(--terra);
+    background: #FFF6F0;
+  }
+  .q1-option input {
+    accent-color: var(--terra);
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+  }
+  .pmf-form .field {
+    margin-bottom: 22px;
+  }
+  .pmf-form label.field-label {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0;
+    color: var(--ink);
+  }
+  .pmf-form .opt {
+    font-weight: 400;
+    color: var(--ink-muted);
+    margin-left: 4px;
+  }
+  .pmf-form textarea {
+    width: 100%;
+    min-height: 88px;
+    padding: 13px 15px;
+    border-radius: 12px;
+    border: 1px solid rgba(33, 26, 20, .18);
+    background: var(--paper);
+    font: inherit;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--ink);
+    resize: vertical;
+  }
+  .pmf-form textarea:focus {
+    outline: none;
+    border-color: var(--terra);
+    box-shadow: 0 0 0 3px rgba(182, 92, 50, .16);
+  }
+  .actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-top: 26px;
+  }
+  .btn-primary {
+    appearance: none;
+    border: 0;
+    border-radius: 999px;
+    background: var(--terra);
+    color: #FFFFFF;
+    font: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 14px 28px;
+    cursor: pointer;
+    transition: background-color 140ms ease;
+  }
+  .btn-primary:hover:not(:disabled) {
+    background: var(--terra-hover);
+  }
+  .btn-primary:disabled {
+    opacity: 0.6;
+    cursor: default;
+  }
+  .privacy-note {
+    margin-top: 18px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--ink-muted);
+  }
+  .status-msg {
+    margin-top: 16px;
+    font-size: 15px;
+    color: #9C2F28;
+  }
+  .home-link {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--terra);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .btn-primary, .q1-option { transition: none; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/" aria-label="REPS home">
+    <img src="/product/assets/app-icon-512.png" alt="" width="30" height="30">
+    <span class="wordmark">REPS</span>
+  </a>
+</header>
+<main class="ask">
+  <section id="form-view">
+    <h1>One quick tap to confirm.</h1>
+    <p class="lede">Nothing is recorded until you press Save my answer below. Add a few words if you have 30 seconds, or leave the boxes blank.</p>
+
+    <form id="pmf-form" class="pmf-form" novalidate>
+      <fieldset class="q1-group">
+        <legend>How would you feel if you could no longer use REPS?</legend>
+        <div class="q1-options">
+          <label class="q1-option">
+            <input type="radio" name="q1" value="very_disappointed">
+            <span>Very disappointed</span>
+          </label>
+          <label class="q1-option">
+            <input type="radio" name="q1" value="somewhat_disappointed">
+            <span>Somewhat disappointed</span>
+          </label>
+          <label class="q1-option">
+            <input type="radio" name="q1" value="not_disappointed">
+            <span>Not disappointed</span>
+          </label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label class="field-label" for="who">Who do you think REPS fits best?<span class="opt">(optional)</span></label>
+        <textarea id="who" name="who" maxlength="2000" rows="3"></textarea>
+      </div>
+      <div class="field">
+        <label class="field-label" for="benefit">What is the main benefit you get from REPS?<span class="opt">(optional)</span></label>
+        <textarea id="benefit" name="benefit" maxlength="2000" rows="3"></textarea>
+      </div>
+      <div class="field">
+        <label class="field-label" for="improve">What would make REPS better for you?<span class="opt">(optional)</span></label>
+        <textarea id="improve" name="improve" maxlength="2000" rows="3"></textarea>
+      </div>
+
+      <div class="actions">
+        <button id="submit-btn" class="btn-primary" type="submit">Save my answer</button>
+      </div>
+      <p id="error-msg" class="status-msg" role="alert" hidden></p>
+      <p class="privacy-note">Your answers are stored privately inside REPS to guide product improvements and are never shared publicly.</p>
+    </form>
+  </section>
+
+  <section id="done-view" hidden>
+    <h1>Thanks for sharing.</h1>
+    <p class="lede">Your answer is saved. Feedback like yours shapes what gets built in REPS next.</p>
+    <a class="home-link" href="https://www.getreps.io/">Back to REPS</a>
+  </section>
+
+  <section id="invalid-view" hidden>
+    <h1>That survey link isn't active.</h1>
+    <p class="lede">If you want to share feedback directly, email <a href="mailto:mike@getreps.io?subject=REPS%20feedback">mike@getreps.io</a>.</p>
+    <a class="home-link" href="https://www.getreps.io/">Back to REPS</a>
+  </section>
+</main>
+<script>
+(function () {
+  var ENDPOINT = "https://vciosaulrfvddcenblmo.supabase.co/functions/v1/survey-vote";
+  var VALID_Q1 = {
+    very_disappointed: true,
+    somewhat_disappointed: true,
+    not_disappointed: true
+  };
+
+  var params = new URLSearchParams(window.location.search);
+  var token = (params.get("t") || "").trim();
+  var q1Param = (params.get("q1") || "").trim();
+
+  var formView = document.getElementById("form-view");
+  var doneView = document.getElementById("done-view");
+  var invalidView = document.getElementById("invalid-view");
+  var form = document.getElementById("pmf-form");
+  var submitBtn = document.getElementById("submit-btn");
+  var errorMsg = document.getElementById("error-msg");
+
+  function show(view) {
+    formView.hidden = view !== "form";
+    doneView.hidden = view !== "done";
+    invalidView.hidden = view !== "invalid";
+  }
+
+  function showError(message) {
+    errorMsg.textContent = message;
+    errorMsg.hidden = false;
+  }
+
+  if (!token) {
+    show("invalid");
+    return;
+  }
+
+  if (VALID_Q1[q1Param]) {
+    var preselected = form.querySelector('input[name="q1"][value="' + q1Param + '"]');
+    if (preselected) preselected.checked = true;
+  }
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    errorMsg.hidden = true;
+    errorMsg.textContent = "";
+
+    var selected = form.querySelector('input[name="q1"]:checked');
+    var q1 = selected ? selected.value : "";
+    if (!VALID_Q1[q1]) {
+      showError("Pick one of the three options above before saving.");
+      return;
+    }
+
+    var answers = {
+      who: document.getElementById("who").value.trim(),
+      benefit: document.getElementById("benefit").value.trim(),
+      improve: document.getElementById("improve").value.trim()
+    };
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Saving...";
+
+    fetch(ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ t: token, q1: q1, answers: answers })
+    })
+      .then(function (res) {
+        return res.json().catch(function () { return null; }).then(function (data) {
+          return { status: res.status, ok: res.ok, data: data };
+        });
+      })
+      .then(function (result) {
+        if (result.ok && result.data && result.data.ok === true) {
+          show("done");
+          return;
+        }
+        if (result.status === 400 && result.data && (result.data.error === "invalid_token" || result.data.error === "invalid_token_type")) {
+          show("invalid");
+          return;
+        }
+        if (result.status === 429) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Save my answer";
+          showError("You've sent several responses recently. Please wait a little while and try again.");
+          return;
+        }
+        throw new Error("save_failed");
+      })
+      .catch(function () {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Save my answer";
+        showError("Something went wrong while confirming your save. Please try again in a moment, or email mike@getreps.io.");
+      });
+  });
+})();
+</script>
+</body>
+</html>
