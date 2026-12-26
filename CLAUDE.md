@@ -29,11 +29,22 @@ Static marketing site for REPS. Hosted on Vercel with auto-deploy on push to `ma
 
 ## Brand Rules
 
-- **Aesthetic:** Premium wellness (Headspace/Oura Ring vibe)
-- **Colors:** Cream (`#fffaf7`), coral (`#ff6b6b`), peach (`#ff8e53`), charcoal (`#2a2320`)
-- **Typography:** System sans-serif for product voice; Lora serif for content/editorial text
-- **Mascot:** Echo the elephant — warm grey with cream undertone, coral headband, gold glasses, silver whistle
-- **Voice:** "Save it or lose it" — motivational, urgent, empowering. Never guilt-tripping.
+The website follows the REPS brand in `get-reps/reps-app`. Read these files fresh at `main` before changing colours, type, Echo or copy:
+
+- `docs/truth/WEBSITE.md`: getreps.io pages, hosting, and the website's visual rules (Brand Rules, lines 276-277)
+- `docs/truth/DESIGN_DECISIONS.md`: brand voice and copy rules
+- `docs/truth/ECHO_ART_DIRECTION.md`: Echo, including the retired elephant
+- `docs/truth/TYPOGRAPHY.md` and `docs/truth/PITCH.md`: type and brand lines
+- `.claude/agents/copywriter.md`: copy voice and surface rules
+- `docs/truth/TRUTH_REGISTRY.md`: which truth doc covers what
+
+**Visuals:** the website stays on its current coral/peach palette and the node-sprite Echo for now (Mike, 12 Dec 2026). Its visual rules follow `WEBSITE.md`.
+
+- **Palette:** cream (`#FFFAF7`), coral (`#FF6B6B`), peach (`#FF8E53`), as in `WEBSITE.md:276` and the live `pages.css`.
+- **Echo:** the node-sprite on the website. Echo is never an elephant (retired 30 Apr 2026).
+- **Context only:** the app uses terracotta and the limbless teal orb, and email uses the teal orb with `#B95E34` buttons. Do not port these to website pages.
+
+**Voice and copy:** the reps-app truth docs win, including `copywriter.md` and Mike's 12 Dec 2026 rule: no product-internal or coined terms a new user wouldn't know. Use plain words a new reader already understands.
 
 ## Deployment
 
