@@ -69,7 +69,7 @@ function sameSite(request: Request): boolean {
 /* Two registers, per EMAIL_CRAFT: Lora for the headline, system sans for
    everything the reader acts on. One primary button, fixed geometry. No Echo on
    an outward email. The sign-off is the website line, never the in-app motto —
-   an inbox is external, so it is "Save anything. Remember everything." */
+   an inbox is external, so it is "Your knowledge companion." */
 function emailHtml(code: string, link: string): string {
   return `<!doctype html>
 <html><body style="margin:0;padding:0;background:#FFFAF7;">
@@ -92,7 +92,7 @@ function emailHtml(code: string, link: string): string {
     The code lasts an hour. The button works for a week, on any device.
   </td></tr>
   <tr><td style="border-top:1px solid #EADFD6;padding-top:20px;font-family:Georgia,'Times New Roman',serif;font-size:14px;color:#8A7F76;">
-    REPS &middot; Save anything. Remember everything.
+    REPS &middot; Your knowledge companion.
   </td></tr>
 </table>
 </td></tr></table>
@@ -109,7 +109,7 @@ function emailText(code: string, link: string): string {
     "",
     "The code lasts an hour. The link works for a week, on any device.",
     "",
-    "REPS - Save anything. Remember everything.",
+    "REPS - Your knowledge companion.",
   ].join("\n");
 }
 

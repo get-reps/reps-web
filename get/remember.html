@@ -1365,12 +1365,12 @@
     <script>
       /* ─── Headline A/B swap via ?a= ─── */
       /* default (no/unknown param) = the homepage H1 "Supercharge your memory" (hard-coded,
-         zero-JS-correct). ?a=save swaps to "Save anything. Remember everything." */
+         zero-JS-correct). ?a=save swaps to "Your knowledge companion." */
       if (ANGLE === "save") {
         var _heroH1 = document.querySelector(".hero-inner h1");
         if (_heroH1) {
           _heroH1.innerHTML =
-            'Save anything. <span class="grad">Remember everything.</span>';
+            'Your knowledge <span class="grad">companion.</span>';
         }
       }
 
