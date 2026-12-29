@@ -222,3 +222,46 @@ describe("invite.html — generic page is complete without JS, CTAs untouched", 
     assert.doesNotMatch(html, /innerHTML/);
   });
 });
+
+describe("invite.html: where the two buttons lead", () => {
+  const html = readFileSync(new URL("../invite.html", import.meta.url), "utf8");
+  const script = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)]
+    .map((m) => m[1])
+    .find((s) => s.includes("onelink.me"))!;
+  function links(search: string) {
+    const els: Record<string, { href: string }> = {
+      "open-link": { href: "store" },
+      "app-link": { href: "#" },
+    };
+    new Function("window", "document", script)(
+      { location: { search } },
+      { getElementById: (id: string) => els[id] },
+    );
+    return { store: els["open-link"].href, app: els["app-link"].href };
+  }
+
+  test("the short and the long tail lead to the same place, message included", () => {
+    const short = links("?s=p2&code=abc234");
+    assert.ok(
+      short.store.endsWith(
+        "&deep_link_value=invite&deep_link_sub1=ABC234&deep_link_sub2=profile_share&deep_link_sub3=v2",
+      ),
+    );
+    assert.equal(short.app, "reps://invite?code=ABC234&source=profile_share&m=v2");
+    assert.deepEqual(links("?source=profile_share&m=v2&code=ABC234"), short);
+  });
+
+  test("no message, or one that is not a message, is left out and the invite still works", () => {
+    assert.equal(links("?s=r&code=ABCD2345").app, "reps://invite?code=ABCD2345&source=recap_share");
+    for (const bad of ["m=v1%26x", "m=flattery", "m=v10", "s=p", "s=px", "s=p1%26a=b"]) {
+      const { store, app } = links(`?source=profile_share&${bad}&code=ABCD2345`);
+      assert.equal(app, "reps://invite?code=ABCD2345&source=profile_share", bad);
+      assert.ok(!store.includes("deep_link_sub3"), bad);
+    }
+    assert.equal(links("?code=ABCD2345").app, "reps://invite?code=ABCD2345");
+  });
+
+  test("a code that cannot be one leaves both buttons as they were", () => {
+    assert.deepEqual(links("?s=p1&code=ABCD234"), { store: "store", app: "#" });
+  });
+});

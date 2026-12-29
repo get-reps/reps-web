@@ -239,13 +239,17 @@
       var SURFACE_RE = /^[a-z][a-z0-9_]{0,31}$/;
 
       if (!CODE_RE.test(code)) return;          // leave both CTAs at their safe defaults
-      // The short tail, `?s=p1`: one letter for the surface (then the message variant's digit, which
-      // only the app uses). Long links already shared keep `source`.
+      // The short tail, `?s=p1`: one letter for the surface, then the digit of the invite message
+      // that was sent. Long links already shared carry `source` and `m=v1` instead.
+      var tail = (params.get('s') || '').trim().toLowerCase();
       if (!source) {
         var SHORT = { p: 'profile_share', r: 'recap_share', s: 'session_share' };
-        source = SHORT[(params.get('s') || '').charAt(0).toLowerCase()] || '';
+        source = SHORT[tail.charAt(0)] || '';
       }
       if (!SURFACE_RE.test(source)) source = '';
+      // Which message brought the friend: analytics only, read by the app from deep_link_sub3.
+      var variant = (params.get('m') || '').trim().toLowerCase() || 'v' + tail.slice(1);
+      if (!/^v[1-9]$/.test(variant)) variant = '';
 
       // PRIMARY CTA: OneLink. This page's audience is by definition people who do NOT have
       // the app, and AppsFlyer picks the installed-app-vs-store destination itself while
@@ -261,14 +265,16 @@
         '&c=referral_v1' +
         '&deep_link_value=invite' +
         '&deep_link_sub1=' + encodeURIComponent(code) +
-        (source ? '&deep_link_sub2=' + encodeURIComponent(source) : '');
+        (source ? '&deep_link_sub2=' + encodeURIComponent(source) : '') +
+        (variant ? '&deep_link_sub3=' + variant : '');
       document.getElementById('open-link').href = oneLink;
 
       // SECONDARY, explicit-tap only. There is deliberately NO page-load auto-redirect to the
       // custom scheme: for the no-app-installed majority that surfaces a raw browser error.
       var deepLink =
         'reps://invite?code=' + encodeURIComponent(code) +
-        (source ? '&source=' + encodeURIComponent(source) : '');
+        (source ? '&source=' + encodeURIComponent(source) : '') +
+        (variant ? '&m=' + variant : '');
       document.getElementById('app-link').href = deepLink;
     })();
   </script>
