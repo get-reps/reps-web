@@ -270,12 +270,13 @@
     return;
   }
 
-  function post(body) {
+  function post(body, signal) {
     return fetch(ENDPOINT, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(body),
-      keepalive: true
+      keepalive: true,
+      signal: signal
     }).then(function (res) {
       return res.json().catch(function () { return null; }).then(function (data) {
         return { status: res.status, ok: res.ok, data: data };
@@ -284,14 +285,16 @@
   }
 
   // A choice counts without Save: { t, q1 }, no answers. The server keeps every row and counts the
-  // latest, so requests go one at a time and Save waits for the one under way. Failures stay silent:
-  // Save still sends everything.
+  // latest, so requests go one at a time, and a slow one is aborted at its timeout or by Save, so it
+  // is not sent on after Save (one already inside the server still can land late). Failures stay
+  // silent: Save still sends everything.
   var MAX_CHOICE_POSTS = 5; // the server takes 12 rows an hour per person; leave room for Save
   var CHOICE_WAIT_MS = 5000;
   // Kept in this tab's history entry, so a reload does not put the e-mail's choice over a later one.
   var stored = (window.history.state && window.history.state.q1) || "";
   var wanted = "";
   var choicePosts = 0;
+  var choiceRequest = null;
   var saving = false;
   var queue = Promise.resolve();
 
@@ -306,10 +309,11 @@
       if (saving || q1 !== wanted || q1 === stored || choicePosts >= MAX_CHOICE_POSTS) return;
       stored = ""; // unknown until the server answers
       choicePosts += 1;
-      var sent = post({ t: token, q1: q1 }).then(function (result) {
+      var request = choiceRequest = new AbortController();
+      var timer = setTimeout(function () { request.abort(); }, CHOICE_WAIT_MS);
+      return post({ t: token, q1: q1 }, request.signal).then(function (result) {
         if (result.ok && result.data && result.data.ok === true && !saving) remember(q1);
-      }).catch(function () {});
-      return Promise.race([sent, new Promise(function (done) { setTimeout(done, CHOICE_WAIT_MS); })]);
+      }).catch(function () {}).then(function () { clearTimeout(timer); });
     });
   }
 
@@ -355,6 +359,7 @@
     };
 
     saving = true;
+    if (choiceRequest) choiceRequest.abort();
     submitBtn.disabled = true;
     submitBtn.textContent = "Saving...";
 

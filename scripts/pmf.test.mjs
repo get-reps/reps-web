@@ -10,6 +10,7 @@ const OK = { ok: true, status: 200, json: async () => ({ ok: true }) };
 
 function open({ search = '?t=tok&q1=very_disappointed', state = null, visibility = 'visible', respond = () => OK } = {}) {
   const calls = [];
+  const timers = [];
   const node = (hidden = false) => ({ hidden, value: '', textContent: '', on: {}, addEventListener(event, fn) { this.on[event] = fn; } });
   const elements = Object.fromEntries(
     ['form-view', 'done-view', 'invalid-view', 'pmf-form', 'submit-btn', 'error-msg', 'benefit', 'improve']
@@ -24,11 +25,16 @@ function open({ search = '?t=tok&q1=very_disappointed', state = null, visibility
   const document = { ...node(), visibilityState: visibility, getElementById: id => elements[id] };
   vm.runInNewContext(script, {
     window: { location: { search }, history }, document, URLSearchParams,
-    setTimeout: (fn, ms) => setTimeout(fn, ms).unref(),
-    fetch: async (_url, options) => { calls.push(JSON.parse(options.body)); return respond(calls.length); },
+    AbortController, setTimeout: fn => timers.push(fn), clearTimeout: id => { timers[id - 1] = null; },
+    fetch: (_url, { body, signal }) => new Promise((resolve, reject) => {
+      signal?.addEventListener('abort', () => reject(signal.reason));
+      calls.push(JSON.parse(body));
+      Promise.resolve().then(() => respond(calls.length, signal)).then(resolve, reject);
+    }),
   });
   return {
     calls, elements, history, document,
+    timeout() { for (const fn of timers) fn?.(); },
     checked: () => radios.find(radio => radio.checked)?.value,
     choose(value) {
       for (const radio of radios) radio.checked = radio.value === value;
@@ -75,21 +81,42 @@ test('a reload keeps the later choice and does not send the e-mail one again', a
   assert.equal(reloaded.checked(), 'not_disappointed');
 });
 
-test('Save waits for the choice under way, so its row is the latest', async () => {
-  let release;
-  const page = open({ respond: n => n === 1 ? new Promise(resolve => { release = () => resolve(OK); }) : OK });
+// The first request never answers; it would land late unless the page aborts it.
+function slowTap() {
+  const tap = {};
+  tap.page = open({ respond: (n, signal) => {
+    if (n > 1) return OK;
+    tap.signal = signal;
+    return new Promise(() => {});
+  } });
+  return tap;
+}
+
+test('slow tap, changed choice, Save: the tap is aborted and Save wins', async () => {
+  const tap = slowTap();
   await settle();
-  page.choose('somewhat_disappointed');
-  page.elements.benefit.value = ' focus ';
-  page.save();
+  tap.page.choose('not_disappointed');
+  tap.page.elements.benefit.value = ' focus ';
+  assert.equal(tap.signal.aborted, false);
+  tap.page.save();
+  assert.equal(tap.signal.aborted, true);
   await settle();
-  assert.equal(page.calls.length, 1);
-  release();
-  await settle();
-  assert.deepEqual(page.calls.slice(1), [
-    { t: 'tok', q1: 'somewhat_disappointed', answers: { benefit: 'focus', improve: '' } },
+  assert.deepEqual(tap.page.calls.slice(1), [
+    { t: 'tok', q1: 'not_disappointed', answers: { benefit: 'focus', improve: '' } },
   ]);
-  assert.equal(page.elements['done-view'].hidden, false);
+  assert.equal(tap.page.elements['done-view'].hidden, false);
+});
+
+test('a slow tap is aborted at its timeout before the changed choice is sent', async () => {
+  const tap = slowTap();
+  await settle();
+  tap.page.choose('not_disappointed');
+  await settle();
+  assert.equal(tap.page.calls.length, 1);
+  tap.page.timeout();
+  assert.equal(tap.signal.aborted, true);
+  await settle();
+  assert.deepEqual(tap.page.calls.slice(1), [{ t: 'tok', q1: 'not_disappointed' }]);
 });
 
 test('a choice that cannot be stored stays silent and Save still works', async () => {
