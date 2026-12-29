@@ -2,7 +2,7 @@
 // Inviter preview for invite.html: "<FirstName> is inviting you to REPS".
 //
 // Contract (spec: docs/invite-preview-backend-spec.md — the endpoint is NOT built yet):
-//   GET /api/invite-preview?code=<8-char referral code>
+//   GET /api/invite-preview?code=<6- or 8-char referral code>
 //   200 { "first_name": string | null, "avatar_url": string | null }
 // Unknown, ineligible or private inviters get the SAME 200 body with both fields null,
 // so the response never reveals whether a code exists. Until the endpoint ships the
@@ -22,7 +22,7 @@ const MAX_NAME_CHARS = 24;
 const MAX_URL_CHARS = 2048;
 
 // generate_referral_code()'s alphabet (no I/O/0/1) — same grammar invite.html already gates on.
-const CODE_RE = /^[A-HJ-NP-Z2-9]{8}$/;
+const CODE_RE = /^(?:[A-HJ-NP-Z2-9]{6}|[A-HJ-NP-Z2-9]{8})$/;
 
 /** @param {unknown} raw @returns {string | null} */
 export function normalizeCode(raw) {

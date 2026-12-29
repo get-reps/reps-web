@@ -35,7 +35,7 @@ inviter, missing data, any internal error):
 { "first_name": null, "avatar_url": null }
 ```
 
-- Validate `code` against `^[A-HJ-NP-Z2-9]{8}$` (after `trim().toUpperCase()`) before any DB call.
+- Validate `code` against `^(?:[A-HJ-NP-Z2-9]{6}|[A-HJ-NP-Z2-9]{8})$` (after `trim().toUpperCase()`) before any DB call.
 - `Cache-Control: public, s-maxage=300, stale-while-revalidate=600` on every response (both
   shapes), so repeat opens of a shared link never reach the database.
 - Never 500: wrap everything and return the generic shape.

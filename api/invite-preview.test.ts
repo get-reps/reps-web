@@ -44,6 +44,13 @@ describe("GET /api/invite-preview — mocked lookup", () => {
     assert.equal(res.headers.get("cache-control"), CACHE_CONTROL);
   });
 
+  test("a new member's 6-character code is looked up like an 8", async () => {
+    const db = fakeLookup({ ABC234: { first_name: "Sam", avatar_url: AVATAR } });
+    const handler = createInvitePreviewHandler({ lookup: db.lookup, supabaseUrl: PROJECT });
+    assert.deepEqual(await (await handler(get("?code=abc234"))).json(), { first_name: "Sam", avatar_url: AVATAR });
+    assert.deepEqual(await (await handler(get("?code=ABCD234"))).json(), GENERIC, "7 is no code");
+  });
+
   test("unknown code: generic 200, still cached", async () => {
     const db = fakeLookup({});
     const handler = createInvitePreviewHandler({ lookup: db.lookup, supabaseUrl: PROJECT });

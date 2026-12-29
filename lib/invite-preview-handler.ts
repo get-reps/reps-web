@@ -45,7 +45,7 @@ const MAX_NAME_CHARS = 64;
 const MAX_URL_CHARS = 2048;
 
 // generate_referral_code()'s alphabet (no I/O/0/1) — the same grammar the page gates on.
-const CODE_RE = /^[A-HJ-NP-Z2-9]{8}$/;
+const CODE_RE = /^(?:[A-HJ-NP-Z2-9]{6}|[A-HJ-NP-Z2-9]{8})$/;
 
 export function genericBody(): InvitePreviewBody {
   return { first_name: null, avatar_url: null };

@@ -118,10 +118,15 @@ describe("fetchInvitePreview — every failure lands on the generic page", () =>
       called = true;
       return jsonResponse({ first_name: "Sam" });
     };
-    for (const code of ["", "short", "ABCD234I", "ABCD23450"]) {
+    for (const code of ["", "short", "ABCD234", "ABCD234I", "ABCD23450"]) {
       assert.equal(await fetchInvitePreview(code, { fetchImpl }), null);
     }
     assert.equal(called, false);
+  });
+
+  test("a new member's 6-character code is looked up like an 8", () => {
+    assert.equal(normalizeCode(" abc234 "), "ABC234");
+    assert.equal(normalizeCode(CODE), CODE);
   });
 
   test("404 (endpoint not built yet) → generic", async () => {
@@ -189,7 +194,7 @@ describe("invite.html — generic page is complete without JS, CTAs untouched", 
 
   test("only a well-formed code holds the page, and the hold is bounded by a backstop", () => {
     const head = html.slice(0, html.indexOf("</head>"));
-    assert.match(head, /if \(!\/\^\[A-HJ-NP-Z2-9\]\{8\}\$\/\.test\(code\)\) return;\s*\n[\s\S]*classList\.add\('invite-loading'\)/);
+    assert.match(head, /if \(!\/\^\(\?:\[A-HJ-NP-Z2-9\]\{6\}\|\[A-HJ-NP-Z2-9\]\{8\}\)\$\/\.test\(code\)\) return;\s*\n[\s\S]*classList\.add\('invite-loading'\)/);
     assert.match(head, /performance\.now\(\) \+ 2500/);
     assert.match(head, /setTimeout\(function \(\) \{ window\.repsInviteReveal\(null\); \}, 2800\)/);
   });

@@ -186,7 +186,7 @@
     // the generic page paints immediately.
     (function () {
       var code = (new URLSearchParams(window.location.search).get('code') || '').trim().toUpperCase();
-      if (!/^[A-HJ-NP-Z2-9]{8}$/.test(code)) return;
+      if (!/^(?:[A-HJ-NP-Z2-9]{6}|[A-HJ-NP-Z2-9]{8})$/.test(code)) return;
       var root = document.documentElement;
       var settled = false;
       root.classList.add('invite-loading');
@@ -235,10 +235,16 @@
       // Same bounded GENERIC grammar the RPC uses, deliberately not a two-value whitelist:
       // adding a third consumer surface must not require a web deploy. The app's own
       // InviteSurface union is the tight gate.
-      var CODE_RE = /^[A-HJ-NP-Z2-9]{8}$/;      // generate_referral_code()'s alphabet (no I/O/0/1)
+      var CODE_RE = /^(?:[A-HJ-NP-Z2-9]{6}|[A-HJ-NP-Z2-9]{8})$/;      // generate_referral_code()'s alphabet (no I/O/0/1)
       var SURFACE_RE = /^[a-z][a-z0-9_]{0,31}$/;
 
       if (!CODE_RE.test(code)) return;          // leave both CTAs at their safe defaults
+      // The short tail, `?s=p1`: one letter for the surface (then the message variant's digit, which
+      // only the app uses). Long links already shared keep `source`.
+      if (!source) {
+        var SHORT = { p: 'profile_share', r: 'recap_share', s: 'session_share' };
+        source = SHORT[(params.get('s') || '').charAt(0).toLowerCase()] || '';
+      }
       if (!SURFACE_RE.test(source)) source = '';
 
       // PRIMARY CTA: OneLink. This page's audience is by definition people who do NOT have
