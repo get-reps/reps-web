@@ -89,8 +89,8 @@
   }
   .pmf-form textarea {
     width: 100%;
-    min-height: 88px;
-    padding: 13px 15px;
+    min-height: 44px;
+    padding: 9px 15px;
     border-radius: 12px;
     border: 1px solid rgba(33, 26, 20, .18);
     background: var(--paper);
@@ -153,6 +153,22 @@
   }
   /* same selector as pages.css, which would otherwise paint links red */
   .ask a { color: var(--terra); }
+  /* phones: Save stays in view on a 375 x 667 screen with the browser's bars showing */
+  @media (max-width: 759px) {
+    .top { height: 46px; }
+    .ask { padding-top: 12px; }
+    .ask h1 { font-size: 25px; margin-bottom: 4px; }
+    .ask .lede { font-size: 15px; line-height: 1.35; margin-bottom: 10px; }
+    .q1-group { margin-bottom: 10px; }
+    .q1-group legend { font-size: 14px; margin-bottom: 6px; }
+    .q1-options { gap: 6px; }
+    .q1-option { min-height: 44px; padding: 8px 14px; }
+    .pmf-form .field { gap: 3px; margin-bottom: 8px; }
+    .pmf-form label.field-label { font-size: 13px; }
+    .pmf-form .opt { font-size: 11px; }
+    .actions { margin-top: 12px; }
+    .btn-primary { padding: 12px 28px; }
+  }
   @media (prefers-reduced-motion: reduce) {
     .btn-primary, .q1-option { transition: none; }
   }
@@ -168,7 +184,7 @@
 <main class="ask">
   <section id="form-view">
     <h1>One quick tap to confirm.</h1>
-    <p class="lede">Nothing is recorded until you press Save my answer below. Add a few words if you have 30 seconds, or leave the boxes blank.</p>
+    <p class="lede">Add a few words if you have 30 seconds, or leave the boxes blank.</p>
 
     <form id="pmf-form" class="pmf-form" novalidate>
       <fieldset class="q1-group">
@@ -190,16 +206,12 @@
       </fieldset>
 
       <div class="field">
-        <label class="field-label" for="who">Who do you think REPS fits best?<span class="opt">(optional)</span></label>
-        <textarea id="who" name="who" maxlength="2000" rows="3"></textarea>
-      </div>
-      <div class="field">
         <label class="field-label" for="benefit">What is the main benefit you get from REPS?<span class="opt">(optional)</span></label>
-        <textarea id="benefit" name="benefit" maxlength="2000" rows="3"></textarea>
+        <textarea id="benefit" name="benefit" maxlength="2000" rows="1"></textarea>
       </div>
       <div class="field">
         <label class="field-label" for="improve">What would make REPS better for you?<span class="opt">(optional)</span></label>
-        <textarea id="improve" name="improve" maxlength="2000" rows="3"></textarea>
+        <textarea id="improve" name="improve" maxlength="2000" rows="1"></textarea>
       </div>
 
       <div class="actions">
@@ -258,10 +270,72 @@
     return;
   }
 
-  if (VALID_Q1[q1Param]) {
-    var preselected = form.querySelector('input[name="q1"][value="' + q1Param + '"]');
-    if (preselected) preselected.checked = true;
+  function post(body) {
+    return fetch(ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+      keepalive: true
+    }).then(function (res) {
+      return res.json().catch(function () { return null; }).then(function (data) {
+        return { status: res.status, ok: res.ok, data: data };
+      });
+    });
   }
+
+  // A choice counts without Save: { t, q1 }, no answers. The server keeps every row and counts the
+  // latest, so requests go one at a time and Save waits for the one under way. Failures stay silent:
+  // Save still sends everything.
+  var MAX_CHOICE_POSTS = 5; // the server takes 12 rows an hour per person; leave room for Save
+  var CHOICE_WAIT_MS = 5000;
+  // Kept in this tab's history entry, so a reload does not put the e-mail's choice over a later one.
+  var stored = (window.history.state && window.history.state.q1) || "";
+  var wanted = "";
+  var choicePosts = 0;
+  var saving = false;
+  var queue = Promise.resolve();
+
+  function remember(q1) {
+    stored = q1;
+    try { window.history.replaceState({ q1: q1 }, ""); } catch (e) { /* only a reload guard */ }
+  }
+
+  function storeChoice(q1) {
+    wanted = q1;
+    queue = queue.then(function () {
+      if (saving || q1 !== wanted || q1 === stored || choicePosts >= MAX_CHOICE_POSTS) return;
+      stored = ""; // unknown until the server answers
+      choicePosts += 1;
+      var sent = post({ t: token, q1: q1 }).then(function (result) {
+        if (result.ok && result.data && result.data.ok === true && !saving) remember(q1);
+      }).catch(function () {});
+      return Promise.race([sent, new Promise(function (done) { setTimeout(done, CHOICE_WAIT_MS); })]);
+    });
+  }
+
+  var initial = VALID_Q1[stored] ? stored : q1Param;
+  if (VALID_Q1[initial]) {
+    form.querySelector('input[name="q1"][value="' + initial + '"]').checked = true;
+    // Not while preloaded in the background: only a page someone is looking at.
+    if (document.visibilityState === "hidden") {
+      document.addEventListener("visibilitychange", function () {
+        if (!wanted) storeChoice(initial);
+      }, { once: true });
+    } else {
+      storeChoice(initial);
+    }
+  }
+
+  form.addEventListener("change", function (event) {
+    if (event.target.name === "q1") storeChoice(event.target.value);
+  });
+
+  form.addEventListener("input", function (event) {
+    var box = event.target;
+    if (box.tagName !== "TEXTAREA") return;
+    box.style.height = "auto";
+    box.style.height = box.scrollHeight + 2 + "px"; // 2px: its borders
+  });
 
   form.addEventListener("submit", function (event) {
     event.preventDefault();
@@ -276,26 +350,19 @@
     }
 
     var answers = {
-      who: document.getElementById("who").value.trim(),
       benefit: document.getElementById("benefit").value.trim(),
       improve: document.getElementById("improve").value.trim()
     };
 
+    saving = true;
     submitBtn.disabled = true;
     submitBtn.textContent = "Saving...";
 
-    fetch(ENDPOINT, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ t: token, q1: q1, answers: answers })
-    })
-      .then(function (res) {
-        return res.json().catch(function () { return null; }).then(function (data) {
-          return { status: res.status, ok: res.ok, data: data };
-        });
-      })
+    queue
+      .then(function () { return post({ t: token, q1: q1, answers: answers }); })
       .then(function (result) {
         if (result.ok && result.data && result.data.ok === true) {
+          remember(q1);
           show("done");
           return;
         }
@@ -304,6 +371,7 @@
           return;
         }
         if (result.status === 429) {
+          saving = false;
           submitBtn.disabled = false;
           submitBtn.textContent = "Save my answer";
           showError("You've sent several responses recently. Please wait a little while and try again.");
@@ -312,6 +380,7 @@
         throw new Error("save_failed");
       })
       .catch(function () {
+        saving = false;
         submitBtn.disabled = false;
         submitBtn.textContent = "Save my answer";
         showError("Something went wrong while confirming your save. Please try again in a moment, or email mike@getreps.io.");
