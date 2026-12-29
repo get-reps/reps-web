@@ -12,7 +12,7 @@ function open({ search = '?t=tok&q1=very_disappointed', state = null, visibility
   const calls = [];
   const node = (hidden = false) => ({ hidden, value: '', textContent: '', on: {}, addEventListener(event, fn) { this.on[event] = fn; } });
   const elements = Object.fromEntries(
-    ['form-view', 'done-view', 'invalid-view', 'pmf-form', 'submit-btn', 'error-msg', 'benefit', 'improve']
+    ['form-view', 'done-view', 'invalid-view', 'pmf-form', 'submit-btn', 'error-msg', 'who', 'benefit', 'improve']
       .map(id => [id, node(['done-view', 'invalid-view', 'error-msg'].includes(id))]),
   );
   const radios = ['very_disappointed', 'somewhat_disappointed', 'not_disappointed'].map(value => ({ value, checked: false }));
@@ -81,9 +81,24 @@ test('a blank Save carries answers, a tap does not, and Save does not wait for t
   await settle();
   assert.deepEqual(page.calls, [
     { t: 'tok', q1: 'very_disappointed' },
-    { t: 'tok', q1: 'very_disappointed', answers: { benefit: '', improve: '' } },
+    { t: 'tok', q1: 'very_disappointed', answers: { who: '', benefit: '', improve: '' } },
   ]);
   assert.equal(page.elements['done-view'].hidden, false);
+});
+
+test('the three optional boxes, in order, reach the server under its keys', async () => {
+  const labels = [...html.matchAll(/for="(\w+)">([^<]+)<span class="opt">\(optional\)/g)].map(([, id, text]) => [id, text]);
+  assert.deepEqual(labels, [
+    ['who', 'What type of people do you think would most benefit from REPS?'],
+    ['benefit', 'What is the main benefit you get from REPS?'],
+    ['improve', 'What would make REPS better for you?'],
+  ]);
+  const page = open();
+  await settle();
+  for (const [id] of labels) page.elements[id].value = ` ${id} words `;
+  page.save();
+  await settle();
+  assert.deepEqual(page.calls.at(-1).answers, { who: 'who words', benefit: 'benefit words', improve: 'improve words' });
 });
 
 test('a choice that cannot be stored stays silent and Save still works', async () => {

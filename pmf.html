@@ -153,7 +153,7 @@
   }
   /* same selector as pages.css, which would otherwise paint links red */
   .ask a { color: var(--terra); }
-  /* phones: Save stays in view on a 375 x 667 screen with the browser's bars showing */
+  /* phones: Save stays in view at 390 x 664, an ordinary iPhone with the browser's bars showing */
   @media (max-width: 759px) {
     .top { height: 46px; }
     .ask { padding-top: 12px; }
@@ -168,6 +168,20 @@
     .pmf-form .opt { font-size: 11px; }
     .actions { margin-top: 12px; }
     .btn-primary { padding: 12px 28px; }
+  }
+  /* smallest iPhone: closer spacing, same text and tap sizes */
+  @media (max-width: 380px) {
+    .top { height: 38px; }
+    .ask { padding-top: 6px; }
+    .ask h1 { margin-bottom: 0; }
+    .ask .lede { line-height: 1.2; margin-bottom: 6px; }
+    .q1-group { margin-bottom: 6px; }
+    .q1-group legend { line-height: 1.2; margin-bottom: 4px; }
+    .q1-options { gap: 4px; }
+    .pmf-form .field { gap: 1px; margin-bottom: 4px; }
+    .pmf-form label.field-label { line-height: 1.2; }
+    .actions { margin-top: 6px; }
+    .btn-primary { padding: 11px 28px; }
   }
   @media (prefers-reduced-motion: reduce) {
     .btn-primary, .q1-option { transition: none; }
@@ -205,6 +219,10 @@
         </div>
       </fieldset>
 
+      <div class="field">
+        <label class="field-label" for="who">What type of people do you think would most benefit from REPS?<span class="opt">(optional)</span></label>
+        <textarea id="who" name="who" maxlength="2000" rows="1"></textarea>
+      </div>
       <div class="field">
         <label class="field-label" for="benefit">What is the main benefit you get from REPS?<span class="opt">(optional)</span></label>
         <textarea id="benefit" name="benefit" maxlength="2000" rows="1"></textarea>
@@ -348,6 +366,7 @@
     }
 
     var answers = {
+      who: document.getElementById("who").value.trim(),
       benefit: document.getElementById("benefit").value.trim(),
       improve: document.getElementById("improve").value.trim()
     };
