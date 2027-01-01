@@ -35,9 +35,7 @@ Links ending in `.md` are Markdown copies of getreps.io pages; drop the `.md` fo
 
 ## Know
 
-Fifteen topics, ten ideas each, in plain language with a link to read more. English first, then French (the app itself is English only).
-
-- [Ten ideas worth knowing, on 15 topics](https://www.getreps.io/know.md): the English index
+- [Ten ideas worth knowing, on 15 topics](https://www.getreps.io/know.md): the English index; fifteen topics, ten ideas each, in plain language with a link to read more (the French pages follow; the app itself is English only)
 - [Business: 10 ideas everyone should know](https://www.getreps.io/know/business.md)
 - [Philosophy: 10 ideas everyone should know](https://www.getreps.io/know/philosophy.md)
 - [Health: 10 ideas everyone should know](https://www.getreps.io/know/health.md)

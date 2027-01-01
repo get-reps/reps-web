@@ -186,6 +186,10 @@ The cheapest options are the free ones: REPS, which is free with no paid plan, G
 
 Yes. REPS writes quizzes from what you save and brings them back with spaced repetition. Prismo writes quizzes from short notes you write. RemNote and Recall can generate questions with AI when you ask; Recall's quizzes are on its Plus plan. Readwise itself can quiz you through Mastery cards that you set up from your highlights.
 
+### What is the best Readwise Reader alternative?
+
+It depends on what you used Reader for. Reader is Readwise's read-it-later app for articles, newsletters, RSS, PDFs, EPUBs and YouTube. It comes with Full Readwise at $9.99 a month, billed yearly, or on its own as Reader only at $7.99 a month, billed yearly. For a simple place to save and read, Instapaper saves for free, and Premium is $5.99 a month or $59.99 a year. If the problem is that you forget what you saved, REPS is free and turns the articles, videos, podcast episodes and PDFs you save into quizzes on iPhone and iPad. It is not a reading inbox.
+
 ### Is Readwise worth it?
 
 Yes, if you highlight heavily and want every highlight collected, resurfaced and exported. Readwise has no free plan after its 30-day trial; Full Readwise is $9.99 a month billed yearly. If you rarely highlight, or want to be asked questions rather than shown highlights, another app may fit better.
